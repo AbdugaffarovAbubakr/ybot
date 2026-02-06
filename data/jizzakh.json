@@ -1,0 +1,4009 @@
+{
+  "name": "Jizzax viloyati",
+  "districts": {
+    "Jizzax shahri": {
+      "neighborhoods": {
+        "O‘ratepalik MFY": {
+          "employees": [
+            {
+              "fio": "  ",
+              "location": "40.14331358416649, 67.83506528287802",
+              "phone": "+998",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "O‘ratepalik MFY",
+              "id": "17698440637476059"
+            }
+          ]
+        },
+        "Qassoblik MFY": {
+          "employees": [
+            {
+              "fio": "Rahmonqulov Amirbek Abdusalom o‘g‘li",
+              "location": "40.149318086994654, 67.82328510124782",
+              "phone": "+998933006634",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Qassoblik MFY",
+              "id": "17698440637474084"
+            }
+          ]
+        },
+        "X.Olimjon MFY": {
+          "employees": [
+            {
+              "fio": "Farxodov Xoldorbek Farxodovich ",
+              "location": "40.10584719469301, 67.82665020068723",
+              "phone": "+998901825150",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "X.Olimjon MFY",
+              "id": "17698440637475498"
+            }
+          ]
+        },
+        "Nurliobod MFY": {
+          "employees": [
+            {
+              "fio": "Hasanov Murodqosim Shavkat o‘g‘li",
+              "location": "40.100223,67.862639",
+              "phone": "+998770681212",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Nurliobod MFY",
+              "id": "17698440637475148"
+            }
+          ]
+        },
+        "Madaniyat MFY": {
+          "employees": [
+            {
+              "fio": "Asilbekov Asadbek Shodibek o‘g‘li",
+              "location": "40.109023,67.845048",
+              "phone": "+998955530007",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Madaniyat MFY",
+              "id": "17698440637478623"
+            }
+          ]
+        },
+        "Turon MFY": {
+          "employees": [
+            {
+              "fio": "Qaxramonov Shohjaxon Sherzod o‘g‘li",
+              "location": "40.119785,67.819857",
+              "phone": "+998919434647",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Turon MFY",
+              "id": "17698440637471414"
+            }
+          ]
+        },
+        "Navrоz MFY": {
+          "employees": [
+            {
+              "fio": "Radjabov Radjabov  ",
+              "location": "40.113764,67.822276",
+              "phone": "+998900003060",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Navrоz MFY",
+              "id": "17698440637476264"
+            }
+          ]
+        },
+        "Zilol MFY": {
+          "employees": [
+            {
+              "fio": "Abduvaliev Bekjon Shodiyor o‘g‘li",
+              "location": "40.1650450, 67.8391834",
+              "phone": "+998954907220",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Zilol MFY",
+              "id": "17698440637478871"
+            }
+          ]
+        },
+        "Xalqobod MFY": {
+          "employees": [
+            {
+              "fio": "Suvankulova Dilafro‘z Orziqulovna ",
+              "location": "40.1607330881125, 67.8371664626139",
+              "phone": "+998993555065",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Xalqobod MFY",
+              "id": "17698440637472450"
+            }
+          ]
+        },
+        "Xayrobod MFY": {
+          "employees": [
+            {
+              "fio": "Muminova Nargiza Djuraqulovna ",
+              "location": "40.094563,67.828641",
+              "phone": "+998954907209",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Xayrobod MFY",
+              "id": "17698440637476949"
+            }
+          ]
+        },
+        "Sangzor MFY": {
+          "employees": [
+            {
+              "fio": "Abdalimov Abdalimov  ",
+              "location": "40.110001,67.823136",
+              "phone": "+998915995852",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Sangzor MFY",
+              "id": "17698440637471019"
+            }
+          ]
+        },
+        "A.Temur MFY": {
+          "employees": [
+            {
+              "fio": "Alimov Nuriddin Bo‘riyor o‘g‘li",
+              "location": "40.09806383683579, 67.7788131131667",
+              "phone": "+998934361001",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "A.Temur MFY",
+              "id": "17698440637476603"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Nurmanov Siroj Abdinazarovich ",
+              "location": "40.1157476338018, 67.85456951883566",
+              "phone": "+998973297171",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637471529"
+            }
+          ]
+        },
+        "Tinchlik MFY": {
+          "employees": [
+            {
+              "fio": "Burxonov Jasur Abduvali ",
+              "location": "40.097415,67.835419",
+              "phone": "+998904875656",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Tinchlik MFY",
+              "id": "17698440637476153"
+            }
+          ]
+        },
+        "Yoshliq MFY": {
+          "employees": [
+            {
+              "fio": "Eshonqulov Erkin Minavar o‘g‘li",
+              "location": "40.11404154001154, 67.8658333075275",
+              "phone": "+998911992030",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Yoshliq MFY",
+              "id": "17698440637472772"
+            }
+          ]
+        },
+        "Kimyogar MFY": {
+          "employees": [
+            {
+              "fio": "Muxamatov Anvarjon Farxod O‘g‘li",
+              "location": "40.109247,67.834657",
+              "phone": "+998904891001",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Kimyogar MFY",
+              "id": "17698440637482514"
+            }
+          ]
+        },
+        "Jizzaxlik MFY": {
+          "employees": [
+            {
+              "fio": "Murodov Nodirbek Sharof ugli",
+              "location": "40.14668356681732, 67.81655991937984",
+              "phone": "+998915919147",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Jizzaxlik MFY",
+              "id": "176984406374815"
+            }
+          ]
+        },
+        "M.Ulug‘bek MFY": {
+          "employees": [
+            {
+              "fio": "Baxodirxo‘jaev Iskandar Muxtorovich ",
+              "location": "40.100572,67.849926",
+              "phone": "+998911988890",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "M.Ulug‘bek MFY",
+              "id": "17698440637483002"
+            }
+          ]
+        },
+        "Olmazor MFY": {
+          "employees": [
+            {
+              "fio": "Azimov Jaxongir  ",
+              "location": "40.165246,67.846797",
+              "phone": "+998954907219",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Olmazor MFY",
+              "id": "1769844063748709"
+            }
+          ]
+        },
+        "Bobur MFY": {
+          "employees": [
+            {
+              "fio": "Muxtorov Toxir XXX ",
+              "location": "40.110363, 67.847870",
+              "phone": "+998954907119",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Bobur MFY",
+              "id": "17698440637488514"
+            }
+          ]
+        },
+        "Sayhon MFY": {
+          "employees": [
+            {
+              "fio": "Boyqulov Elyos Turdiqul o‘g‘li",
+              "location": "40.055076, 67.843389",
+              "phone": "+998954907214",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Sayhon MFY",
+              "id": "1769844063748451"
+            }
+          ]
+        },
+        "Bunyodkor MFY": {
+          "employees": [
+            {
+              "fio": "Sindorov Zuxriddin Pardaboy o‘g‘li",
+              "location": "40.11833072215421, 67.87014413845016",
+              "phone": "+998943439661",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Bunyodkor MFY",
+              "id": "17698440637482091"
+            }
+          ]
+        },
+        "Ravalliq MFY": {
+          "employees": [
+            {
+              "fio": "Tursunov Shuxrat Egamberdi o‘g‘lo‘",
+              "location": "40.145200737269676, 67.8523661452176",
+              "phone": "+998954907215",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Ravalliq MFY",
+              "id": "17698440637481606"
+            }
+          ]
+        },
+        "Toshloq MFY": {
+          "employees": [
+            {
+              "fio": "Shaylazimov Shaxzot Ixtiyor ugli",
+              "location": "40.12640816393856, 67.83293237171443",
+              "phone": "+998885232113",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Toshloq MFY",
+              "id": "17698440637485389"
+            }
+          ]
+        },
+        "A.Navoiy MFY": {
+          "employees": [
+            {
+              "fio": "Yarashboev Sharof Axbo‘ta o‘g‘li",
+              "location": "40.109498, 67.828284",
+              "phone": "+998993555290",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "A.Navoiy MFY",
+              "id": "17698440637487422"
+            }
+          ]
+        },
+        "Qaliya MFY": {
+          "employees": [
+            {
+              "fio": "Azimov Bunyod Hayitboy o‘g‘li",
+              "location": "40.1041571, 67.8582446",
+              "phone": "+998954907204",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Qaliya MFY",
+              "id": "17698440637487020"
+            }
+          ]
+        },
+        "Bogishamol MFY": {
+          "employees": [
+            {
+              "fio": "Nematov Sayfiddin Raxmatulla o‘g‘li",
+              "location": "40.09946162446034, 67.7977340451242",
+              "phone": "+998954907229",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Bogishamol MFY",
+              "id": "17698440637483912"
+            }
+          ]
+        },
+        "Uchariq MFY": {
+          "employees": [
+            {
+              "fio": "Omilxonov Sarvarxon Parda o‘g‘li",
+              "location": "40.150517596296936, 67.84864466588883",
+              "phone": "+998954907218",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Uchariq MFY",
+              "id": "17698440637483305"
+            }
+          ]
+        },
+        "Oqqo‘rgonlik MFY": {
+          "employees": [
+            {
+              "fio": "Soliev Javoxir Muqum o‘g‘li",
+              "location": "40.15524176307726, 67.83353445098297",
+              "phone": "+998995540708",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Oqqo‘rgonlik MFY",
+              "id": "17698440637487431"
+            }
+          ]
+        },
+        "Ittifoq MFY": {
+          "employees": [
+            {
+              "fio": "Salimov Nurali Sherali o‘g‘li",
+              "location": "40.11497240857045, 67.85868202306763",
+              "phone": "+998905150330",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Ittifoq MFY",
+              "id": "17698440637484844"
+            }
+          ]
+        },
+        "Obod MFY": {
+          "employees": [
+            {
+              "fio": "Kodirkulov Davrnonbek Rvshvnbek ugli",
+              "location": "40.118670,67.848868",
+              "phone": "+998954907211",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Obod MFY",
+              "id": "17698440637482594"
+            }
+          ]
+        },
+        "Zargarliq MFY": {
+          "employees": [
+            {
+              "fio": "G‘aybullayev Shaxzod Xusan o‘g‘li",
+              "location": "40.13443615596626, 67.82778941556217",
+              "phone": "+998972133555",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Zargarliq MFY",
+              "id": "17698440637487117"
+            }
+          ]
+        },
+        "Shodlik MFY": {
+          "employees": [
+            {
+              "fio": "Hamidov Nuriddin Qodirovich ",
+              "location": "40.11997441571206, 67.80730158205624",
+              "phone": "+998933007698",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Shodlik MFY",
+              "id": "17698440637484375"
+            }
+          ]
+        },
+        "Sayiljoyi MFY": {
+          "employees": [
+            {
+              "fio": "Adilov Otabek Botir o‘g‘li",
+              "location": "40.131061650309896, 67.82127165469765",
+              "phone": "+998915666222",
+              "province": "Jizzax viloyati",
+              "district": "Jizzax shahri",
+              "neighborhood": "Sayiljoyi MFY",
+              "id": "17698440637488824"
+            }
+          ]
+        }
+      }
+    },
+    "Arnasoy tumani": {
+      "neighborhoods": {
+        "Baxtli MFY": {
+          "employees": [
+            {
+              "fio": "Bultakov Zoxidjon Gulmurod o‘g‘li",
+              "location": "40.547812,67.782743",
+              "phone": "+998954907183",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Baxtli MFY",
+              "id": "1769844063748167"
+            }
+          ]
+        },
+        "Bobur MFY": {
+          "employees": [
+            {
+              "fio": "Nazarov Dilshod Toshtemir o‘g‘li",
+              "location": "40.490630, 67.880090",
+              "phone": "+998954907185",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Bobur MFY",
+              "id": "17698440637482790"
+            }
+          ]
+        },
+        "G.G‘ulom MFY": {
+          "employees": [
+            {
+              "fio": "O‘ljaev Sherzod Ashirboevich ",
+              "location": "40.494687,67.864073",
+              "phone": "+998954907187",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "G.G‘ulom MFY",
+              "id": "176984406374814"
+            }
+          ]
+        },
+        "O.Vodiy MFY": {
+          "employees": [
+            {
+              "fio": "Turaboev Dilshod Shavkat o‘g‘li",
+              "location": "40.547812,67.782743",
+              "phone": "+998954907184",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "O.Vodiy MFY",
+              "id": "17698440637485540"
+            }
+          ]
+        },
+        "G‘oliblar MFY": {
+          "employees": [
+            {
+              "fio": "Parpiev Rustam G‘anisherovich ",
+              "location": "40.503646,67.880280",
+              "phone": "+998954907186",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "G‘oliblar MFY",
+              "id": "17698440637485700"
+            }
+          ]
+        },
+        "Cho‘lquvar MFY": {
+          "employees": [
+            {
+              "fio": "Raximov Jaxongir Karim o‘g‘li",
+              "location": "40.701439,67.870820",
+              "phone": "+998954907178",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Cho‘lquvar MFY",
+              "id": "17698440637489268"
+            }
+          ]
+        },
+        "Yangibuston MFY": {
+          "employees": [
+            {
+              "fio": "Omonboev Suxrob Bozorboy o‘g‘li",
+              "location": "40.475401,67.785345",
+              "phone": "+998954907181",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Yangibuston MFY",
+              "id": "17698440637483136"
+            }
+          ]
+        },
+        "Bo‘ston MFY": {
+          "employees": [
+            {
+              "fio": "Axmedov Bobur O‘ktam o‘g‘li",
+              "location": "40.562522,67.894529",
+              "phone": "+998954907188",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Bo‘ston MFY",
+              "id": "17698440637485428"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Xatamov Dilshod Baratovich ",
+              "location": "40.608730,67.788625",
+              "phone": "+998994907180",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637481405"
+            }
+          ]
+        },
+        "Tinchlik MFY": {
+          "employees": [
+            {
+              "fio": "Abdullaev Sharof Xamzaevich ",
+              "location": "40.689003, 67.837505",
+              "phone": "+998954907179",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Tinchlik MFY",
+              "id": "17698440637481898"
+            }
+          ]
+        },
+        "Chinobod MFY": {
+          "employees": [
+            {
+              "fio": "Ibodullaev Oybek Abdumalik o‘g‘li.",
+              "location": "40.466052,67.747644",
+              "phone": "+998954907182",
+              "province": "Jizzax viloyati",
+              "district": "Arnasoy tumani",
+              "neighborhood": "Chinobod MFY",
+              "id": "17698440637486680"
+            }
+          ]
+        }
+      }
+    },
+    "Baxmal tumani": {
+      "neighborhoods": {
+        "Ormonchi MFY": {
+          "employees": [
+            {
+              "fio": "Anarboev Farrux Narqul o‘g‘li",
+              "location": "39.705397, 68.015731",
+              "phone": "+998978720305",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Ormonchi MFY",
+              "id": "17698440637483864"
+            }
+          ]
+        },
+        "Oqtosh QFY": {
+          "employees": [
+            {
+              "fio": "Narzullaev Azizbek Sidiq o‘g‘li",
+              "location": "39.750988, 67.633322",
+              "phone": "+998887803635",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Oqtosh QFY",
+              "id": "17698440637484541"
+            }
+          ]
+        },
+        "Saroy MFY": {
+          "employees": [
+            {
+              "fio": "Xidirov Xayrulla Umirzoq o‘g‘li",
+              "location": "39.851946, 67.675095",
+              "phone": "+998954907286",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Saroy MFY",
+              "id": "17698440637481854"
+            }
+          ]
+        },
+        "Fidokor MFY": {
+          "employees": [
+            {
+              "fio": "Meliboev Otabek Do‘sbek o‘g‘li",
+              "location": "39.759766, 67.514785",
+              "phone": "+998770732511",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Fidokor MFY",
+              "id": "17698440637483858"
+            }
+          ]
+        },
+        "Vatanparvar MFY": {
+          "employees": [
+            {
+              "fio": "Xayitova Gulmira Ulug‘bekovna ",
+              "location": "39.687821, 68.049410",
+              "phone": "+998971286364",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Vatanparvar MFY",
+              "id": "17698440637484793"
+            }
+          ]
+        },
+        "Tongotar QFY": {
+          "employees": [
+            {
+              "fio": "Esirgapov Zuxriddin Mamayusuf o‘g‘li",
+              "location": "39.751679,67.455240",
+              "phone": "+998990262227",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Tongotar QFY",
+              "id": "17698440637489706"
+            }
+          ]
+        },
+        "Baxmal QFY": {
+          "employees": [
+            {
+              "fio": "Amirbekov Zafar Jumaqulovich ",
+              "location": "39.736108, 67.982225",
+              "phone": "+998954907285",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Baxmal QFY",
+              "id": "17698440637487579"
+            }
+          ]
+        },
+        "Navbahor MFY": {
+          "employees": [
+            {
+              "fio": "Turdiqulov Sherali Xolmo‘minovich ",
+              "location": "39.661814, 67.433256",
+              "phone": "+998954907290",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Navbahor MFY",
+              "id": "17698440637482298"
+            }
+          ]
+        },
+        "Sangzor QFY": {
+          "employees": [
+            {
+              "fio": "Abduraximov Sarvar Burliboevich ",
+              "location": "39.795367, 67.806504",
+              "phone": "+998971084800",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Sangzor QFY",
+              "id": "17698440637482034"
+            }
+          ]
+        },
+        "Mo‘g‘ol QFY": {
+          "employees": [
+            {
+              "fio": "Amonqulov Otabek Bozorboevich ",
+              "location": "39.731725, 67.772614",
+              "phone": "+998954907282",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Mo‘g‘ol QFY",
+              "id": "17698440637482176"
+            }
+          ]
+        },
+        "Muzbel MFY": {
+          "employees": [
+            {
+              "fio": "Narimanov Maksudbek  ",
+              "location": "39.791211, 67.483675",
+              "phone": "+998992115048",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Muzbel MFY",
+              "id": "1769844063748266"
+            }
+          ]
+        },
+        "Istiqbol MFY": {
+          "employees": [
+            {
+              "fio": "Umarov Abdulla Abdig‘apparovich ",
+              "location": "39.763667, 67.537084",
+              "phone": "+998954907289",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Istiqbol MFY",
+              "id": "17698440637483854"
+            }
+          ]
+        },
+        "Osmat MFY": {
+          "employees": [
+            {
+              "fio": "Boboqozoqov Diyor Doniyor o‘g‘li",
+              "location": "39.743444, 67.638167",
+              "phone": "+998995589708",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Osmat MFY",
+              "id": "17698440637485297"
+            }
+          ]
+        },
+        "G‘allakon MFY": {
+          "employees": [
+            {
+              "fio": "G‘ayibnazarov Bobur Farxod o‘g‘li",
+              "location": "39.846621, 67.717513",
+              "phone": "+998954907295",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "G‘allakon MFY",
+              "id": "17698440637487396"
+            }
+          ]
+        },
+        "Madaniyat MFY": {
+          "employees": [
+            {
+              "fio": "Axmatov Xikmatulla Muso o‘g‘li",
+              "location": "39.6504242, 67.4983773",
+              "phone": "+998771591007",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Madaniyat MFY",
+              "id": "17698440637483908"
+            }
+          ]
+        },
+        "Muzbuloq MFY": {
+          "employees": [
+            {
+              "fio": "Safarov Zamirbek Sharof o‘g‘li",
+              "location": "39.712132, 68.129252",
+              "phone": "+998993519496",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Muzbuloq MFY",
+              "id": "17698440637481162"
+            }
+          ]
+        },
+        "Barlos QFY": {
+          "employees": [
+            {
+              "fio": "Majidov Jo‘rabek Amir o‘g‘li",
+              "location": "39.785378783998574, 67.481755203478",
+              "phone": "+998954907292",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Barlos QFY",
+              "id": "17698440637486407"
+            }
+          ]
+        },
+        "Gulbuloq QFY": {
+          "employees": [
+            {
+              "fio": "Abdualimov Jasur To‘lqin o‘g‘li",
+              "location": "39.692000, 67.443679",
+              "phone": "+998954907298",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Gulbuloq QFY",
+              "id": "17698440637484699"
+            }
+          ]
+        },
+        "Bunyodkor MFY": {
+          "employees": [
+            {
+              "fio": "Xamraev Xurshidjon Xurram o‘g‘li",
+              "location": "39.653329, 67.425819",
+              "phone": "+998954907291",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Bunyodkor MFY",
+              "id": "17698440637483696"
+            }
+          ]
+        },
+        "Bogishamol QFY": {
+          "employees": [
+            {
+              "fio": "Ibroximov Uyg‘un Akram o‘g‘li",
+              "location": "39.76938,67.53307",
+              "phone": "+998941993266",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Bogishamol QFY",
+              "id": "17698440637487157"
+            }
+          ]
+        },
+        "Novqa MFY": {
+          "employees": [
+            {
+              "fio": "Axrarov Ibodulla Nurullaevich ",
+              "location": "39.755575, 67.719306",
+              "phone": "+998999526747",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Novqa MFY",
+              "id": "17698440637487323"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Ergashev Umirzoq Lapas o‘g‘li",
+              "location": "39.739504,67.651430",
+              "phone": "+998954907297",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637482708"
+            }
+          ]
+        },
+        "Faizobod MFY": {
+          "employees": [
+            {
+              "fio": "Javliev Temur Normamat o‘g‘li",
+              "location": "39.75842,67.63502",
+              "phone": "+998954907275",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Faizobod MFY",
+              "id": "17698440637488733"
+            }
+          ]
+        },
+        "Nurafshon MFY": {
+          "employees": [
+            {
+              "fio": "Rustamov Qilichbek Axmad o‘g‘li",
+              "location": "39.742528, 67.468222",
+              "phone": "+998936694002",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Nurafshon MFY",
+              "id": "17698440637481531"
+            }
+          ]
+        },
+        "Oyqor QFY": {
+          "employees": [
+            {
+              "fio": "Xo‘janov G‘ayrat Mammadin o‘g‘li",
+              "location": "39.723142, 67.904040",
+              "phone": "+998954907302",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Oyqor QFY",
+              "id": "17698440637489484"
+            }
+          ]
+        },
+        "Shodlik MFY": {
+          "employees": [
+            {
+              "fio": "Raximov Manguberdi Abdumalikovich ",
+              "location": "39.708489, 67.447606",
+              "phone": "+998991290407",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Shodlik MFY",
+              "id": "17698440637486633"
+            }
+          ]
+        },
+        "Nurobod MFY": {
+          "employees": [
+            {
+              "fio": "Sattarov Elmurod Qilichmurod o‘g‘li",
+              "location": "39.7390280, 67.6339800",
+              "phone": "+998954907303",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Nurobod MFY",
+              "id": "17698440637488953"
+            }
+          ]
+        },
+        "Nushkent MFY": {
+          "employees": [
+            {
+              "fio": "Toshtemirov Islom Muradulla o‘g‘li",
+              "location": "39.728430, 67.850200",
+              "phone": "+998945774477",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Nushkent MFY",
+              "id": "1769844063748588"
+            }
+          ]
+        },
+        "Davlat MFY": {
+          "employees": [
+            {
+              "fio": "Bozorboev Olimbek Jo‘rabek o‘g‘li",
+              "location": "39.779600,67.874049",
+              "phone": "+998932907722",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Davlat MFY",
+              "id": "17698440637483377"
+            }
+          ]
+        },
+        "Mustaqillik MFY": {
+          "employees": [
+            {
+              "fio": "Gulmurodov Baxrom To‘ylievich ",
+              "location": "39.698057, 67.560131",
+              "phone": "+998974848158",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Mustaqillik MFY",
+              "id": "17698440637489748"
+            }
+          ]
+        },
+        "Qutlug‘obod MFY": {
+          "employees": [
+            {
+              "fio": "Xolmatov Botir Parda o‘g‘li",
+              "location": "39.725319, 67.655291",
+              "phone": "+998997008878",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Qutlug‘obod MFY",
+              "id": "17698440637489105"
+            }
+          ]
+        },
+        "Yangibog‘ MFY": {
+          "employees": [
+            {
+              "fio": "Qurbonov Borodulla O‘razali o‘g‘li",
+              "location": "39.735635,67.405884",
+              "phone": "+998950279802",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Yangibog‘ MFY",
+              "id": "17698440637484077"
+            }
+          ]
+        },
+        "Uzunbuloq QFY": {
+          "employees": [
+            {
+              "fio": "Mustafaev Nazarbek Ummatqul o‘g‘li",
+              "location": "39.669270,67.515944",
+              "phone": "+998954907278",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Uzunbuloq QFY",
+              "id": "17698440637484645"
+            }
+          ]
+        },
+        "Temirqadam MFY": {
+          "employees": [
+            {
+              "fio": "Elmurodov Davlat Olimjon o‘g‘li",
+              "location": "39.71971,67.95920",
+              "phone": "+998338996997",
+              "province": "Jizzax viloyati",
+              "district": "Baxmal tumani",
+              "neighborhood": "Temirqadam MFY",
+              "id": "17698440637487301"
+            }
+          ]
+        }
+      }
+    },
+    "Gʻallaorol tumani": {
+      "neighborhoods": {
+        "Naxroch QFY": {
+          "employees": [
+            {
+              "fio": "Mamatov Javoxir Toir o‘g‘li",
+              "location": "39.962286, 67.153861",
+              "phone": "+998938224401",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Naxroch QFY",
+              "id": "17698440637489586"
+            }
+          ]
+        },
+        "Qo‘y tosh ShFY": {
+          "employees": [
+            {
+              "fio": "Abdug‘aniev Jasur Ikrom o‘g‘li",
+              "location": "40.213900, 67.336997",
+              "phone": "+998932969076",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Qo‘y tosh ShFY",
+              "id": "17698440637486739"
+            }
+          ]
+        },
+        "Ko‘kgumbaz MFY": {
+          "employees": [
+            {
+              "fio": "Arslonqulov Shahzod O‘tkir o‘g‘li",
+              "location": "40.029719, 67.613929",
+              "phone": "+998993555283",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Ko‘kgumbaz MFY",
+              "id": "17698440637484195"
+            }
+          ]
+        },
+        "Savruk QFY": {
+          "employees": [
+            {
+              "fio": "Umarov Otabek Rustam o‘g‘li",
+              "location": "40.181271, 67.293552",
+              "phone": "+998945715544",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Savruk QFY",
+              "id": "1769844063748742"
+            }
+          ]
+        },
+        "Sarbazor MFY": {
+          "employees": [
+            {
+              "fio": "Oqbo‘taeb Diyorjon Anorboy o‘g‘li",
+              "location": "39.994713, 67.591310",
+              "phone": "+998945778936",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Sarbazor MFY",
+              "id": "17698440637488702"
+            }
+          ]
+        },
+        "Alamli MFY": {
+          "employees": [
+            {
+              "fio": "Berdiqulov Elyor O‘ktam o‘g‘li",
+              "location": "40.016097, 67.578084",
+              "phone": "+998995542756",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Alamli MFY",
+              "id": "17698440637486872"
+            }
+          ]
+        },
+        "Ko‘kbuloq QFY": {
+          "employees": [
+            {
+              "fio": "Keldiyorov Xurshid Farhod o‘g‘li",
+              "location": "40.122798, 67.504310",
+              "phone": "+998973271774",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Ko‘kbuloq QFY",
+              "id": "17698440637488390"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Xabibullaev Zafar Aslitdin o‘g‘li",
+              "location": "40.015517,67.586590",
+              "phone": "+998940673069",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637486608"
+            }
+          ]
+        },
+        "Marjonbuloq ShFY": {
+          "employees": [
+            {
+              "fio": "Qasimov Turg‘unjon Bahodir o‘g‘li",
+              "location": "39.933701, 67.425220",
+              "phone": "+998934913641",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Marjonbuloq ShFY",
+              "id": "17698440637482794"
+            }
+          ]
+        },
+        "Moltop MFY": {
+          "employees": [
+            {
+              "fio": "Nodirov Jaxongir Abdumo‘min o‘g‘li",
+              "location": "39.973166,67.503469",
+              "phone": "+998995571215",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Moltop MFY",
+              "id": "17698440637481673"
+            }
+          ]
+        },
+        "Jiydali QFY": {
+          "employees": [
+            {
+              "fio": "Arziqulov Botir Nurali o‘g‘li",
+              "location": "40.027286,67.105165",
+              "phone": "+998995019904",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Jiydali QFY",
+              "id": "1769844063748167"
+            }
+          ]
+        },
+        "Yashnaobod MFY": {
+          "employees": [
+            {
+              "fio": "Abdug‘niev Shaxzod Abdurasul o‘g‘li",
+              "location": "39.934874, 67.442545",
+              "phone": "+998931061227",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Yashnaobod MFY",
+              "id": "1769844063748630"
+            }
+          ]
+        },
+        "Samarqand MFY": {
+          "employees": [
+            {
+              "fio": "Bozorboev Mansur Botir o‘g‘li",
+              "location": "40.027407, 67.587985",
+              "phone": "+998941969922",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Samarqand MFY",
+              "id": "17698440637488544"
+            }
+          ]
+        },
+        "Nurafshon MFY": {
+          "employees": [
+            {
+              "fio": "Tursunqulov Sahobiddin Alisher o‘g‘li",
+              "location": "39.983734, 67.567790",
+              "phone": "+998995584616",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Nurafshon MFY",
+              "id": "17698440637489647"
+            }
+          ]
+        },
+        "Korizquduq QFY": {
+          "employees": [
+            {
+              "fio": "Berdiqulov Farrux Farxod o‘g‘li",
+              "location": "40.078432, 67.190966",
+              "phone": "+998936136272",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Korizquduq QFY",
+              "id": "17698440637485586"
+            }
+          ]
+        },
+        "Oqtosh MFY": {
+          "employees": [
+            {
+              "fio": "Jiyanboev Zohid Abdusaid o‘g‘li",
+              "location": "40.055800, 67.283159",
+              "phone": "+998956621234",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Oqtosh MFY",
+              "id": "17698440637482352"
+            }
+          ]
+        },
+        "Qipchoqsuv QFY": {
+          "employees": [
+            {
+              "fio": "Axmurodov Navro‘z Toshmuxammad o‘g‘li",
+              "location": "39.968581,67.244226",
+              "phone": "+998936136272",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Qipchoqsuv QFY",
+              "id": "17698440637482140"
+            }
+          ]
+        },
+        "Gulchambar QFY": {
+          "employees": [
+            {
+              "fio": "Bobobekov Ismoil Fazliddin o‘g‘li",
+              "location": "40.131112, 67.093339",
+              "phone": "+998942850094",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Gulchambar QFY",
+              "id": "17698440637487801"
+            }
+          ]
+        },
+        "G‘obdin QFY": {
+          "employees": [
+            {
+              "fio": "Do‘stmurotov Eldor  ",
+              "location": "39.938515, 67.455048",
+              "phone": "+998915939584",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "G‘obdin QFY",
+              "id": "17698440637489544"
+            }
+          ]
+        },
+        "Xonimqo‘rg‘on MFY": {
+          "employees": [
+            {
+              "fio": "Donishbekov Jasurbek Alisher o‘g‘li",
+              "location": "39°53'58.6\"N 67°30'15.0\"E",
+              "phone": "+998932979695",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Xonimqo‘rg‘on MFY",
+              "id": "17698440637482450"
+            }
+          ]
+        },
+        "Mulkush MFY": {
+          "employees": [
+            {
+              "fio": "Begbo‘taev Baxriddin Qobul o‘g‘li",
+              "location": "39.966700, 67.552166",
+              "phone": "+998945798119",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Mulkush MFY",
+              "id": "17698440637483810"
+            }
+          ]
+        },
+        "Oqtom MFY": {
+          "employees": [
+            {
+              "fio": "Saidov Jamshid Xamid o‘g‘li",
+              "location": "39.926618, 67.587770",
+              "phone": "+998995253333",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Oqtom MFY",
+              "id": "17698440637481257"
+            }
+          ]
+        },
+        "Tozaurug‘ QFY": {
+          "employees": [
+            {
+              "fio": "Javqonov Ortiqboy Ziyadulla o‘g‘li",
+              "location": "39.864003, 67.597144",
+              "phone": "+998931307722",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Tozaurug‘ QFY",
+              "id": "17698440637489389"
+            }
+          ]
+        },
+        "Mirzabuloq QFY": {
+          "employees": [
+            {
+              "fio": "Elmurotov Oltinbek Ulug‘bek o‘g‘li",
+              "location": "39.999493, 67.562275",
+              "phone": "+998996711613",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Mirzabuloq QFY",
+              "id": "17698440637488431"
+            }
+          ]
+        },
+        "Uzunbuloq QFY": {
+          "employees": [
+            {
+              "fio": "Sodiqov G‘ayrat Abdumavlonovich ",
+              "location": "39.919680, 67.653513",
+              "phone": "+998945729221",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Uzunbuloq QFY",
+              "id": "17698440637487489"
+            }
+          ]
+        },
+        "Olimlar MFY": {
+          "employees": [
+            {
+              "fio": "Jumanov Rashid Almurod o‘g‘li",
+              "location": "40.03421,67.58416",
+              "phone": "+998993555289",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Olimlar MFY",
+              "id": "17698440637489770"
+            }
+          ]
+        },
+        "Buloqboshi QFY": {
+          "employees": [
+            {
+              "fio": "To‘ychiev Sherzod Abduhakil o‘g‘li",
+              "location": "39.916608,67.642108",
+              "phone": "+998946195355",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Buloqboshi QFY",
+              "id": "17698440637483405"
+            }
+          ]
+        },
+        "Madaniyat MFY": {
+          "employees": [
+            {
+              "fio": "Xolmo‘minov Shahriyor Shavkat o‘g‘li",
+              "location": "40°00'38.9\"N 67°36'03.8\"E",
+              "phone": "+998945357672",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Madaniyat MFY",
+              "id": "1769844063748295"
+            }
+          ]
+        },
+        "Guliston QFY": {
+          "employees": [
+            {
+              "fio": "Gulmurodov Zuxriddin Asliddin o‘g‘li",
+              "location": "39.903077,67.619052",
+              "phone": "+998945726167",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Guliston QFY",
+              "id": "17698440637483756"
+            }
+          ]
+        },
+        "Lalmikor MFY": {
+          "employees": [
+            {
+              "fio": "Maxsudov Baxromjon Saydirasul o‘g‘li",
+              "location": "39.942927,67.463146",
+              "phone": "+998901810045",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Lalmikor MFY",
+              "id": "1769844063748685"
+            }
+          ]
+        },
+        "Qangli MFY": {
+          "employees": [
+            {
+              "fio": "Mamarasulov Javohir Zafar o‘g‘li",
+              "location": "40.021641, 67.592946",
+              "phone": "+998997799198",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Qangli MFY",
+              "id": "17698440637489187"
+            }
+          ]
+        },
+        "Baxt MFY": {
+          "employees": [
+            {
+              "fio": "Najmiddinov Bobur Qahramon o‘g‘li",
+              "location": "40.038376, 67.594385",
+              "phone": "+998991215361",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Baxt MFY",
+              "id": "17698440637488796"
+            }
+          ]
+        },
+        "Qashqabuloq QFY": {
+          "employees": [
+            {
+              "fio": "Sadullaev Jaloliddin Ilxom o‘g‘li",
+              "location": "39.989944, 67.614720",
+              "phone": "+998932930698",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "Qashqabuloq QFY",
+              "id": "17698440637483104"
+            }
+          ]
+        },
+        "G.G‘ulom MFY": {
+          "employees": [
+            {
+              "fio": "Maxmudov Akmaljon Sobirjon o‘g‘li",
+              "location": "40.027183, 67.591722",
+              "phone": "+998943405757",
+              "province": "Jizzax viloyati",
+              "district": "Gʻallaorol tumani",
+              "neighborhood": "G.G‘ulom MFY",
+              "id": "17698440637486918"
+            }
+          ]
+        }
+      }
+    },
+    "Doʻstlik tumani": {
+      "neighborhoods": {
+        "Oltin Vodiy MFY": {
+          "employees": [
+            {
+              "fio": "Qo‘shboqov Sodiq Ravshan o‘g‘li",
+              "location": "40.597400,68.055395",
+              "phone": "+998995076367",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Oltin Vodiy MFY",
+              "id": "17698440637481649"
+            }
+          ]
+        },
+        "Saritepa MFY": {
+          "employees": [
+            {
+              "fio": "Rajabov Sohib Shokirboy o‘g‘li",
+              "location": "40.578395,67.983754",
+              "phone": "+998995500734",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Saritepa MFY",
+              "id": "17698440637481246"
+            }
+          ]
+        },
+        "Sanoatchilar MFY": {
+          "employees": [
+            {
+              "fio": "Abdiraxmanov Abror Turdimurot o‘g‘li",
+              "location": "40.538040,68.029165",
+              "phone": "+998900121351",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Sanoatchilar MFY",
+              "id": "17698440637485322"
+            }
+          ]
+        },
+        "Navrоz MFY": {
+          "employees": [
+            {
+              "fio": "Barnoev Rahmon Umar o‘g‘li",
+              "location": "40.460174,68.074901",
+              "phone": "+998941920508",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Navrоz MFY",
+              "id": "17698440637486734"
+            }
+          ]
+        },
+        "Mevazor MFY": {
+          "employees": [
+            {
+              "fio": "Saparov Xikmatulla Xayrullo o‘g‘li",
+              "location": "40.525991,68.018690",
+              "phone": "+998951849477",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Mevazor MFY",
+              "id": "17698440637485541"
+            }
+          ]
+        },
+        "G.G‘ulom MFY": {
+          "employees": [
+            {
+              "fio": "Turatoshov Doston Akbar o‘g‘li",
+              "location": "40.521961,68.030169",
+              "phone": "+998995557270",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "G.G‘ulom MFY",
+              "id": "17698440637482883"
+            }
+          ]
+        },
+        "A.Navoiy MFY": {
+          "employees": [
+            {
+              "fio": "Malikov Shukur Alimkul o‘g‘li",
+              "location": "40.510532,68.031453",
+              "phone": "+998941999890",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "A.Navoiy MFY",
+              "id": "17698440637489410"
+            }
+          ]
+        },
+        "Qahramon MFY": {
+          "employees": [
+            {
+              "fio": "Rashidov Dostonbek Xasan o‘g‘li",
+              "location": "40.530985,68.111939",
+              "phone": "+998941979626",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Qahramon MFY",
+              "id": "17698440637488788"
+            }
+          ]
+        },
+        "Bunyodkor MFY": {
+          "employees": [
+            {
+              "fio": "Abdullaev Javlonbek Nasirullo o‘g‘li",
+              "location": "40.620321,67.915735",
+              "phone": "+998941901998",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Bunyodkor MFY",
+              "id": "17698440637483585"
+            }
+          ]
+        },
+        "Chinobod MFY": {
+          "employees": [
+            {
+              "fio": "Esenqulov Botirbek Jo‘ldiboy o‘g‘li",
+              "location": "40.526056,68.029723",
+              "phone": "+998993555265",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Chinobod MFY",
+              "id": "17698440637483956"
+            }
+          ]
+        },
+        "Manas MFY": {
+          "employees": [
+            {
+              "fio": "Suyunov Ibrohim Rustam o‘g‘li",
+              "location": "40.439209,68.155430",
+              "phone": "+998933034744",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Manas MFY",
+              "id": "17698440637483576"
+            }
+          ]
+        },
+        "Bogzor MFY": {
+          "employees": [
+            {
+              "fio": "Nurmuhammedov Jamshidbek G‘ulomjon o‘g‘li",
+              "location": "40.517913,67.959229",
+              "phone": "+998996279696",
+              "province": "Jizzax viloyati",
+              "district": "Doʻstlik tumani",
+              "neighborhood": "Bogzor MFY",
+              "id": "17698440637482865"
+            }
+          ]
+        }
+      }
+    },
+    "Sh. Rashidov tumani": {
+      "neighborhoods": {
+        "Taraqqiyot MFY": {
+          "employees": [
+            {
+              "fio": "Pardaeva Madina Mamir qizi",
+              "location": "40.167748, 67.802182",
+              "phone": "+998915661322",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Taraqqiyot MFY",
+              "id": "17698440637488250"
+            }
+          ]
+        },
+        "Yangiobod MFY": {
+          "employees": [
+            {
+              "fio": "Toshboev Sobit Mirzaboy o‘g‘li",
+              "location": "40.2158504,67,9127108",
+              "phone": "+998919431080",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Yangiobod MFY",
+              "id": "17698440637489211"
+            }
+          ]
+        },
+        "Kulpisar MFY": {
+          "employees": [
+            {
+              "fio": "Murodjonova Sevinch Zarif kizi",
+              "location": "40,2509536,67,726,1149",
+              "phone": "+998770621262",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Kulpisar MFY",
+              "id": "17698440637481503"
+            }
+          ]
+        },
+        "So‘gdiyona MFY": {
+          "employees": [
+            {
+              "fio": "Akramov Xurshid Arslon o‘g‘li",
+              "location": "40.13282, 67.78737",
+              "phone": "+998337007377",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "So‘gdiyona MFY",
+              "id": "1769844063748961"
+            }
+          ]
+        },
+        "Mulkanlik MFY": {
+          "employees": [
+            {
+              "fio": "Suyarkulov Niyatjon Rustam ugli",
+              "location": "40.166084, 67.821584",
+              "phone": "+998904918482",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Mulkanlik MFY",
+              "id": "17698440637489339"
+            }
+          ]
+        },
+        "Jizzaxlik MFY": {
+          "employees": [
+            {
+              "fio": "Oybekov Elbek Bekjon o‘g‘li",
+              "location": "40.144536, 67.806181",
+              "phone": "+998954908123",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Jizzaxlik MFY",
+              "id": "17698440637486765"
+            }
+          ]
+        },
+        "Istiqbol MFY": {
+          "employees": [
+            {
+              "fio": "Bosimov Xumoyun Yodgor o‘g‘li",
+              "location": "40.17385, 67.86493",
+              "phone": "+998954908113",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Istiqbol MFY",
+              "id": "17698440637485712"
+            }
+          ]
+        },
+        "Qorayantak MFY": {
+          "employees": [
+            {
+              "fio": "Isroilova Shoira Xayitboy qizi",
+              "location": "40.061664, 67.877646",
+              "phone": "+998959609300",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Qorayantak MFY",
+              "id": "17698440637485574"
+            }
+          ]
+        },
+        "Qahramon MFY": {
+          "employees": [
+            {
+              "fio": "Abdusattorov Dilshod Muzaffar o‘g‘li",
+              "location": "40.17385, 67.86493",
+              "phone": "+998954908114",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Qahramon MFY",
+              "id": "17698440637484341"
+            }
+          ]
+        },
+        "Xavastlik MFY": {
+          "employees": [
+            {
+              "fio": "Ulug‘bekov Oybekjon Ulug‘bek o‘g‘li",
+              "location": "40.147994, 67.798662",
+              "phone": "+998954908124",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Xavastlik MFY",
+              "id": "1769844063748544"
+            }
+          ]
+        },
+        "G‘ozgontepa MFY": {
+          "employees": [
+            {
+              "fio": "Ochilov Bobomurod Normupod o‘g‘li",
+              "location": "40.100936,67.975596",
+              "phone": "+998930755705",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "G‘ozgontepa MFY",
+              "id": "17698440637488593"
+            }
+          ]
+        },
+        "Eski Toshkentlik MFY": {
+          "employees": [
+            {
+              "fio": "Esonov Laziz Jasur o‘g‘li",
+              "location": "40.15747034857367, 67",
+              "phone": "+998995546252",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Eski Toshkentlik MFY",
+              "id": "17698440637481966"
+            }
+          ]
+        },
+        "Pastki So‘loqli MFY": {
+          "employees": [
+            {
+              "fio": "Yuldashev Dilmurod Ummatqul o‘g‘li",
+              "location": "40.095516,67.910041",
+              "phone": "+998916309199",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Pastki So‘loqli MFY",
+              "id": "17698440637488893"
+            }
+          ]
+        },
+        "Kattaqishloq MFY": {
+          "employees": [
+            {
+              "fio": "Ravshanov O‘tkirjon Rahmat o‘g‘li",
+              "location": "40,0889890, 67,8521543",
+              "phone": "+998973260206",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Kattaqishloq MFY",
+              "id": "17698440637481817"
+            }
+          ]
+        },
+        "Qo‘shkupik MFY": {
+          "employees": [
+            {
+              "fio": "Anvarov Akbar Adxam o‘g‘li",
+              "location": "40.165778, 67.821409",
+              "phone": "+998993555258",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Qo‘shkupik MFY",
+              "id": "17698440637483234"
+            }
+          ]
+        },
+        "Sovungarlik MFY": {
+          "employees": [
+            {
+              "fio": "Usmonov Jamshidjon Mirzaevich ",
+              "location": "40.137892, 67.805285",
+              "phone": "+998903100506",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Sovungarlik MFY",
+              "id": "17698440637484381"
+            }
+          ]
+        },
+        "Saraylik MFY": {
+          "employees": [
+            {
+              "fio": "Ilashboev Olimjon  ",
+              "location": "40.167748, 67.802182",
+              "phone": "+998915985151",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Saraylik MFY",
+              "id": "17698440637482437"
+            }
+          ]
+        },
+        "Yangidiyor MFY": {
+          "employees": [
+            {
+              "fio": "Begimqulov Sadriddin Qurbonboy o‘g‘li",
+              "location": "40°10'03.8\"N 67°43'24.0\"E",
+              "phone": "+998938542040",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Yangidiyor MFY",
+              "id": "17698440637488834"
+            }
+          ]
+        },
+        "Umar MFY": {
+          "employees": [
+            {
+              "fio": "Xusanov G‘ayrat Shodiyor o‘g‘li",
+              "location": "40.01707, 68.01070",
+              "phone": "+998954908144",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Umar MFY",
+              "id": "17698440637488276"
+            }
+          ]
+        },
+        "Olmachi MFY": {
+          "employees": [
+            {
+              "fio": "Nurmatov Otabek  ",
+              "location": "40.08533,67.88427",
+              "phone": "+998971281991",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Olmachi MFY",
+              "id": "17698440637483821"
+            }
+          ]
+        },
+        "Toqchilik MFY": {
+          "employees": [
+            {
+              "fio": "Qobilov Jamshid Abdunabievich ",
+              "location": "40.136305, 67.864444",
+              "phone": "+998902970140",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Toqchilik MFY",
+              "id": "17698440637488859"
+            }
+          ]
+        },
+        "Samarqand-quduq MFY": {
+          "employees": [
+            {
+              "fio": "Ibadullaev Ilhom Ibadullaevich ",
+              "location": "40.258963,67.867040",
+              "phone": "+998954908128",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Samarqand-quduq MFY",
+              "id": "17698440637481172"
+            }
+          ]
+        },
+        "Bobur MFY": {
+          "employees": [
+            {
+              "fio": "Maxmudov Sanjar Olim o‘g‘li",
+              "location": "40.058755, 67.887928",
+              "phone": "+998954908148",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Bobur MFY",
+              "id": "17698440637484031"
+            }
+          ]
+        },
+        "Yangi Hayot MFY": {
+          "employees": [
+            {
+              "fio": "Sherbekov Islom Xudoynazar o‘g‘li",
+              "location": "40,2095930,67,9149421",
+              "phone": "+998977930913",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Yangi Hayot MFY",
+              "id": "17698440637481682"
+            }
+          ]
+        },
+        "Faizobod MFY": {
+          "employees": [
+            {
+              "fio": "Suyundikov Uygun Abruraxmon ugli",
+              "location": "40.064311, 67.879643",
+              "phone": "+998952478130",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Faizobod MFY",
+              "id": "17698440637486615"
+            }
+          ]
+        },
+        "Yoshliq MFY": {
+          "employees": [
+            {
+              "fio": "Qo‘chqarov Shaxboz Isoq o‘g‘li",
+              "location": "40.073865, 67.860992",
+              "phone": "+998915908816",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Yoshliq MFY",
+              "id": "17698440637483013"
+            }
+          ]
+        },
+        "Rabot MFY": {
+          "employees": [
+            {
+              "fio": "O‘skanov Odiljon Shokirjon o‘g‘li",
+              "location": "39.996812,68.013313",
+              "phone": "+998954908112",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Rabot MFY",
+              "id": "17698440637485261"
+            }
+          ]
+        },
+        "Uchtepa MFY": {
+          "employees": [
+            {
+              "fio": "Raximov Olim Fazliddin o‘g‘li",
+              "location": "40°11'50.8\"N 67°53'42.1\"E",
+              "phone": "+998996529292",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Uchtepa MFY",
+              "id": "17698440637483942"
+            }
+          ]
+        },
+        "Nonisangil MFY": {
+          "employees": [
+            {
+              "fio": "Yangiboev Sadriddin Muxitdin o‘g‘li",
+              "location": "40°00'37.7\"N 67°59'44.4\"E",
+              "phone": "+998954908115",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Nonisangil MFY",
+              "id": "17698440637482979"
+            }
+          ]
+        },
+        "Xalqobod MFY": {
+          "employees": [
+            {
+              "fio": "Narziev Farxod Umarqul o‘g‘li",
+              "location": "40.096717, 67.926046",
+              "phone": "+998954908116",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Xalqobod MFY",
+              "id": "17698440637482579"
+            }
+          ]
+        },
+        "Oqtosh Ota MFY": {
+          "employees": [
+            {
+              "fio": "Mo'minov Sherzod Abdumannonovich ",
+              "location": "40°03'23.6\"N 67°52'37.4\"E",
+              "phone": "+998995538727",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Oqtosh Ota MFY",
+              "id": "17698440637489916"
+            }
+          ]
+        },
+        "Sharillok MFY": {
+          "employees": [
+            {
+              "fio": "Suyuunov Muxriddin Tolib ugli",
+              "location": "40°05'19.0\"N 67°48'24.6\"E",
+              "phone": "+998976424949",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Sharillok MFY",
+              "id": "17698440637486478"
+            }
+          ]
+        },
+        "Qatortol MFY": {
+          "employees": [
+            {
+              "fio": "Nishonov Shohzod Shuxrat o‘g‘li",
+              "location": "40.165841, 67.821786",
+              "phone": "+998995560780",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Qatortol MFY",
+              "id": "17698440637486017"
+            }
+          ]
+        },
+        "Bo‘ston M MFY": {
+          "employees": [
+            {
+              "fio": "Xusanboev Raximjon Xusanboy o‘g‘li",
+              "location": "40,232933,67.826578",
+              "phone": "+998991250701",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Bo‘ston M MFY",
+              "id": "17698440637488841"
+            }
+          ]
+        },
+        "Yakhtanlik MFY": {
+          "employees": [
+            {
+              "fio": "Cho‘liev Bobur Jasur o‘g‘li",
+              "location": "40.158737, 67.810991",
+              "phone": "+998902960420",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Yakhtanlik MFY",
+              "id": "17698440637489851"
+            }
+          ]
+        },
+        "Yoyilma MFY": {
+          "employees": [
+            {
+              "fio": "Jo‘manov Ixtiyor Baxtiyor o‘g‘li",
+              "location": "40.143997,67.946364",
+              "phone": "+998977932919",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Yoyilma MFY",
+              "id": "17698440637488403"
+            }
+          ]
+        },
+        "Kuyovboshi MFY": {
+          "employees": [
+            {
+              "fio": "Muxiddinov Nuriddin Muxiddinovich ",
+              "location": "40.148780, 67.753286",
+              "phone": "+998919410091",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Kuyovboshi MFY",
+              "id": "17698440637483744"
+            }
+          ]
+        },
+        "Madaniyat MFY": {
+          "employees": [
+            {
+              "fio": "Azizqulov Sardor Zokir o‘g‘li",
+              "location": "40,1933524, 67,7402176",
+              "phone": "+998945789796",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Madaniyat MFY",
+              "id": "17698440637486642"
+            }
+          ]
+        },
+        "Toshkentlik MFY": {
+          "employees": [
+            {
+              "fio": "Jumanov Quvonch Ulug‘bek o‘g‘li",
+              "location": "40.165841, 67.821786",
+              "phone": "+998994908142",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Toshkentlik MFY",
+              "id": "17698440637486813"
+            }
+          ]
+        },
+        "Nurafshon MFY": {
+          "employees": [
+            {
+              "fio": "Sarimsoqov Jaloliddin Asqar o‘g‘li",
+              "location": "40.133491,67.911471",
+              "phone": "+998954908119",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Nurafshon MFY",
+              "id": "17698440637481979"
+            }
+          ]
+        },
+        "Xayrobod MFY": {
+          "employees": [
+            {
+              "fio": "Xolbozarov Diyorjon  ",
+              "location": "40.094550, 67.840314",
+              "phone": "+998901810505",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Xayrobod MFY",
+              "id": "17698440637482450"
+            }
+          ]
+        },
+        "Ravallik MFY": {
+          "employees": [
+            {
+              "fio": "Abdumutalov Dilshod Abdunabi o‘g‘li",
+              "location": "40.13967,67.85265",
+              "phone": "+998911940697",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Ravallik MFY",
+              "id": "1769844063748209"
+            }
+          ]
+        },
+        "Ziyokor MFY": {
+          "employees": [
+            {
+              "fio": "Eshboev Shahzod Alisher o‘g‘li",
+              "location": "40.147637, 67.790712",
+              "phone": "+998954908125",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Ziyokor MFY",
+              "id": "17698440637486945"
+            }
+          ]
+        },
+        "Tuyoqli MFY": {
+          "employees": [
+            {
+              "fio": "Egamqulov Shoxrux Botir o‘g‘li",
+              "location": "40,0749246, 67,8470289",
+              "phone": "+998953739403",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Tuyoqli MFY",
+              "id": "17698440637488209"
+            }
+          ]
+        },
+        "Kurpasoy MFY": {
+          "employees": [
+            {
+              "fio": "Musaev Nuritdin Yuldashivich ",
+              "location": "39.915714,67.913402",
+              "phone": "+998954908122",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Kurpasoy MFY",
+              "id": "17698440637481937"
+            }
+          ]
+        },
+        "Yakkakayrag‘och MFY": {
+          "employees": [
+            {
+              "fio": "Sunnatov Eldor Zokir o‘g‘li",
+              "location": "40.13967,67.85265",
+              "phone": "+998999475959",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Yakkakayrag‘och MFY",
+              "id": "17698440637482142"
+            }
+          ]
+        },
+        "Qangli MFY": {
+          "employees": [
+            {
+              "fio": "Yusupov Nuriddin Xayrulla o‘g‘li",
+              "location": "40,1245240,67.8843790",
+              "phone": "+998933036367",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Qangli MFY",
+              "id": "17698440637481226"
+            }
+          ]
+        },
+        "Tinchlik MFY": {
+          "employees": [
+            {
+              "fio": "Po‘latov Inomjon Eshmirzaevich ",
+              "location": "39.966273,67.995840",
+              "phone": "+998954908133",
+              "province": "Jizzax viloyati",
+              "district": "Sh. Rashidov tumani",
+              "neighborhood": "Tinchlik MFY",
+              "id": "17698440637485330"
+            }
+          ]
+        }
+      }
+    },
+    "Zarbdor tumani": {
+      "neighborhoods": {
+        "Sh.Yulduzi MFY": {
+          "employees": [
+            {
+              "fio": "Abduxakimov Rashid Farxod o‘g‘li",
+              "location": "40.170063, 68.161472",
+              "phone": "+998932937505",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Sh.Yulduzi MFY",
+              "id": "17698440637482037"
+            }
+          ]
+        },
+        "Yangikent MFY": {
+          "employees": [
+            {
+              "fio": "Jumanov Anvar Baxtiyorovich ",
+              "location": "40.231622,68.084380",
+              "phone": "+998954907130",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Yangikent MFY",
+              "id": "17698440637489731"
+            }
+          ]
+        },
+        "Tinchlik MFY": {
+          "employees": [
+            {
+              "fio": "Fayziraxmonov Oybek Xudayor o‘g‘li",
+              "location": "40.09779143782721, 68.1667003812122",
+              "phone": "+998954907139",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Tinchlik MFY",
+              "id": "17698440637487369"
+            }
+          ]
+        },
+        "Nurafshon MFY": {
+          "employees": [
+            {
+              "fio": "Juraqulov Muxammad Abdusattor o‘g‘li",
+              "location": "40.245084,68.225812",
+              "phone": "+998954907141",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Nurafshon MFY",
+              "id": "17698440637485231"
+            }
+          ]
+        },
+        "Oqar MFY": {
+          "employees": [
+            {
+              "fio": "O‘razaliyev Zoxidbek Nodir o‘g‘li",
+              "location": "40.182586,68.390897",
+              "phone": "+998954907120",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Oqar MFY",
+              "id": "17698440637484455"
+            }
+          ]
+        },
+        "Yangiobod MFY": {
+          "employees": [
+            {
+              "fio": "Sattorov Dilshod Baxtiyor o‘g‘li",
+              "location": "40.098707,68.095898",
+              "phone": "+998954902771",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Yangiobod MFY",
+              "id": "17698440637481598"
+            }
+          ]
+        },
+        "Mustaqillik MFY": {
+          "employees": [
+            {
+              "fio": "Shonmonqulov Narziqul Erkin o‘g‘li",
+              "location": "40.098371, 68.167533",
+              "phone": "+998954907124",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Mustaqillik MFY",
+              "id": "17698440637489958"
+            }
+          ]
+        },
+        "Taraqqiyot MFY": {
+          "employees": [
+            {
+              "fio": "Ibragimov Faxriddin Iskan o‘g‘li",
+              "location": "40.102206,68.263343",
+              "phone": "+998954907125",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Taraqqiyot MFY",
+              "id": "17698440637489205"
+            }
+          ]
+        },
+        "Lalmikor MFY": {
+          "employees": [
+            {
+              "fio": "Nomozov O‘tkirbek O‘ktam o‘g‘li",
+              "location": "40.088343,68.190033",
+              "phone": "+998954907126",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Lalmikor MFY",
+              "id": "17698440637481273"
+            }
+          ]
+        },
+        "Navoiy MFY": {
+          "employees": [
+            {
+              "fio": "Avalboev Alisher xxx ",
+              "location": "40.077969, 68.165535",
+              "phone": "+998954907137",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Navoiy MFY",
+              "id": "17698440637487495"
+            }
+          ]
+        },
+        "Yoshliq MFY": {
+          "employees": [
+            {
+              "fio": "Shermuxammedov Akmal Yormuxammad o‘g‘di",
+              "location": "40.231161, 68.386566",
+              "phone": "+998954907122",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Yoshliq MFY",
+              "id": "17698440637482338"
+            }
+          ]
+        },
+        "Shodlik MFY": {
+          "employees": [
+            {
+              "fio": "Islamov Dilshodjon Musurmon o‘g‘li",
+              "location": "40.097174, 68.037196",
+              "phone": "+998933098981",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Shodlik MFY",
+              "id": "17698440637487664"
+            }
+          ]
+        },
+        "Oybek MFY": {
+          "employees": [
+            {
+              "fio": "Norboev Sardorbek Nematulla o‘g‘li",
+              "location": "40.092422,68.172218",
+              "phone": "+998954907131",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Oybek MFY",
+              "id": "17698440637485993"
+            }
+          ]
+        },
+        "Nurobod MFY": {
+          "employees": [
+            {
+              "fio": "Xamidov Ozodbek Sarvar o‘g‘li",
+              "location": "40.089232, 68.156035",
+              "phone": "+998954907136",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Nurobod MFY",
+              "id": "17698440637481864"
+            }
+          ]
+        },
+        "Navbahor MFY": {
+          "employees": [
+            {
+              "fio": "Eshqulov Elyor Quvondiq o'g'li",
+              "location": "40.1821618,68.4175492",
+              "phone": "+998954907121",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Navbahor MFY",
+              "id": "17698440637483102"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Soatboev Muxammad Urazboy o‘g‘li",
+              "location": "40.108772,68.039195",
+              "phone": "+998954907133",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637482669"
+            }
+          ]
+        },
+        "Toshkesgan MFY": {
+          "employees": [
+            {
+              "fio": "Joniqulov Baxtiyor Maxmud o‘g‘li",
+              "location": "40.128544, 68.345174",
+              "phone": "+998943473300",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Toshkesgan MFY",
+              "id": "17698440637485675"
+            }
+          ]
+        },
+        "Adirobod MFY": {
+          "employees": [
+            {
+              "fio": "Umarov Sardor Usmonovich ",
+              "location": "40.150860, 68.048046",
+              "phone": "+998996826717",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Adirobod MFY",
+              "id": "17698440637487390"
+            }
+          ]
+        },
+        "Oqbuloq MFY": {
+          "employees": [
+            {
+              "fio": "To‘rabekov Akmal Baxtiyor o‘g‘li",
+              "location": "40.105644,68.165849",
+              "phone": "+998954907129",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Oqbuloq MFY",
+              "id": "17698440637487887"
+            }
+          ]
+        },
+        "Navrоz MFY": {
+          "employees": [
+            {
+              "fio": "Norboev Sanjar O‘razali o‘g‘li",
+              "location": "40.105287, 68.043988",
+              "phone": "+998954907135",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Navrоz MFY",
+              "id": "17698440637488007"
+            }
+          ]
+        },
+        "Andijon MFY": {
+          "employees": [
+            {
+              "fio": "Aliev Jaxongir Olloberdi o‘g‘li",
+              "location": "40.183480,68.257011",
+              "phone": "+998932999490",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Andijon MFY",
+              "id": "1769844063748411"
+            }
+          ]
+        },
+        "Yangihayot MFY": {
+          "employees": [
+            {
+              "fio": "Tursunov Davron Lapas o‘g‘li",
+              "location": "40.078529,68.174359",
+              "phone": "+998954907128",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Yangihayot MFY",
+              "id": "1769844063748287"
+            }
+          ]
+        },
+        "Ravot MFY": {
+          "employees": [
+            {
+              "fio": "Safarboev Islom Sobirjon o‘g‘li",
+              "location": "40.08721,68.15332",
+              "phone": "+998954907123",
+              "province": "Jizzax viloyati",
+              "district": "Zarbdor tumani",
+              "neighborhood": "Ravot MFY",
+              "id": "17698440637482847"
+            }
+          ]
+        }
+      }
+    },
+    "Zafarobod tumani": {
+      "neighborhoods": {
+        "Nurafshon MFY": {
+          "employees": [
+            {
+              "fio": "  ",
+              "location": "40.368504,67.684627",
+              "phone": "+998",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Nurafshon MFY",
+              "id": "17698440637482305"
+            }
+          ]
+        },
+        "Chimqo‘rg‘on QFY": {
+          "employees": [
+            {
+              "fio": "Xosilbekov Madamin Shovqievich ",
+              "location": "40.421720,67.671686",
+              "phone": "+998954907191",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Chimqo‘rg‘on QFY",
+              "id": "17698440637481955"
+            }
+          ]
+        },
+        "Lolazor QFY": {
+          "employees": [
+            {
+              "fio": "Shunkarov Pulat Nomozovich ",
+              "location": "40.286646,67.761872",
+              "phone": "+998954907197",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Lolazor QFY",
+              "id": "17698440637481681"
+            }
+          ]
+        },
+        "Cho‘liguliston QFY": {
+          "employees": [
+            {
+              "fio": "Ismoilov Umidjon Boymurza o‘g‘li",
+              "location": "40.404904,67.763282",
+              "phone": "+998954907194",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Cho‘liguliston QFY",
+              "id": "17698440637482726"
+            }
+          ]
+        },
+        "Yorqin ShFY": {
+          "employees": [
+            {
+              "fio": "Rasulboev Otabek Kamol o‘g‘li",
+              "location": "40.325456, 67.875977",
+              "phone": "+998974384242",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Yorqin ShFY",
+              "id": "17698440637489994"
+            }
+          ]
+        },
+        "Bo‘ston MFY": {
+          "employees": [
+            {
+              "fio": "Nabiev Sardor Baxodir o‘g‘li",
+              "location": "40.394060,67.815913",
+              "phone": "+998954907192",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Bo‘ston MFY",
+              "id": "17698440637487269"
+            }
+          ]
+        },
+        "Uzun QFY": {
+          "employees": [
+            {
+              "fio": "Toshniyozov O‘robek Xakim o‘g‘li",
+              "location": "40.383140,67.811665",
+              "phone": "+998995785398",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Uzun QFY",
+              "id": "17698440637489888"
+            }
+          ]
+        },
+        "Samarqand MFY": {
+          "employees": [
+            {
+              "fio": "G‘afforov Javoxir Shavkat o‘g‘li",
+              "location": "40,3893152, 67,8221692",
+              "phone": "+998953538998",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Samarqand MFY",
+              "id": "17698440637488852"
+            }
+          ]
+        },
+        "Pistalikent ShFY": {
+          "employees": [
+            {
+              "fio": "Jo‘raeva Surayyo Sirojiddin qizi",
+              "location": "40.335412,67.759779",
+              "phone": "+998954907195",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Pistalikent ShFY",
+              "id": "17698440637481179"
+            }
+          ]
+        },
+        "Birlik QFY": {
+          "employees": [
+            {
+              "fio": "Erkinov Raxmatilla Ilxom o‘g‘li",
+              "location": "40.400525, 67.907123",
+              "phone": "+998954907196",
+              "province": "Jizzax viloyati",
+              "district": "Zafarobod tumani",
+              "neighborhood": "Birlik QFY",
+              "id": "17698440637482247"
+            }
+          ]
+        }
+      }
+    },
+    "Zomin tumani": {
+      "neighborhoods": {
+        "Ulug‘bek MFY": {
+          "employees": [
+            {
+              "fio": "Takaboev Isomiddin Husniddin o‘g‘li",
+              "location": "40,1323252, 68,4877774",
+              "phone": "+998900020628",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Ulug‘bek MFY",
+              "id": "17698440637488077"
+            }
+          ]
+        },
+        "Gulshan QFY": {
+          "employees": [
+            {
+              "fio": "O‘rolov Tursunboy Qahramon o‘g‘li",
+              "location": "40.061502, 68.200090",
+              "phone": "+998997147093",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Gulshan QFY",
+              "id": "17698440637489028"
+            }
+          ]
+        },
+        "Guliston MFY": {
+          "employees": [
+            {
+              "fio": "Erbo‘taev Sulton Rahimjon o‘g‘li",
+              "location": "40.231016, 68.565022",
+              "phone": "+998975650300",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Guliston MFY",
+              "id": "17698440637486118"
+            }
+          ]
+        },
+        "X.Olimjon MFY": {
+          "employees": [
+            {
+              "fio": "Majidov Ilyos Zarifjon o‘g‘li",
+              "location": "40.124079, 68.500976",
+              "phone": "+998995523547",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "X.Olimjon MFY",
+              "id": "17698440637489154"
+            }
+          ]
+        },
+        "Chorvador QFY": {
+          "employees": [
+            {
+              "fio": "Norqo‘ziev Javoxir Abdurashid o‘g‘li",
+              "location": "39,9487276, 68,5684030",
+              "phone": "+998999530021",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Chorvador QFY",
+              "id": "1769844063748866"
+            }
+          ]
+        },
+        "Turkman MFY": {
+          "employees": [
+            {
+              "fio": "O‘rozboqov Sunnatulla Erkin o‘g‘li",
+              "location": "39.954662, 68.503173",
+              "phone": "+998331810070",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Turkman MFY",
+              "id": "17698440637483882"
+            }
+          ]
+        },
+        "Bogishamol MFY": {
+          "employees": [
+            {
+              "fio": "Asqarov Shoxruh Shuhrat o‘g‘li",
+              "location": "39.948344,68.382513",
+              "phone": "+998919444564",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Bogishamol MFY",
+              "id": "17698440637485352"
+            }
+          ]
+        },
+        "Taraqqiyot MFY": {
+          "employees": [
+            {
+              "fio": "Niyozmatova Dilnoza Mamurboevna ",
+              "location": "39.956498, 68.411701",
+              "phone": "+998905389180",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Taraqqiyot MFY",
+              "id": "17698440637482092"
+            }
+          ]
+        },
+        "Navbahor MFY": {
+          "employees": [
+            {
+              "fio": "Beknazarov Qodirbek Jo‘raboy o‘g‘li",
+              "location": "39.964367, 68.416047",
+              "phone": "+998993243114",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Navbahor MFY",
+              "id": "17698440637481259"
+            }
+          ]
+        },
+        "O‘zbekiston MFY": {
+          "employees": [
+            {
+              "fio": "Abduraximov Davlat Baxtiyor o‘g‘li",
+              "location": "40.125558, 68.488302",
+              "phone": "+998905164349",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "O‘zbekiston MFY",
+              "id": "17698440637482426"
+            }
+          ]
+        },
+        "Nihol MFY": {
+          "employees": [
+            {
+              "fio": "Abdullaev Sayfiddin Abdumo‘min o‘g‘li",
+              "location": "39.965041, 68.362953",
+              "phone": "+998945799928",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Nihol MFY",
+              "id": "17698440637488785"
+            }
+          ]
+        },
+        "Beruniy MFY": {
+          "employees": [
+            {
+              "fio": "Abdunazarov Ruslan Xayrulla og‘li",
+              "location": "40.131347, 68.480761",
+              "phone": "+998997137997",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Beruniy MFY",
+              "id": "17698440637488822"
+            }
+          ]
+        },
+        "Duoba QFY": {
+          "employees": [
+            {
+              "fio": "Mustafoev Nurbek Muxammadi o‘g‘li",
+              "location": "39.787695, 68.392394",
+              "phone": "+998904881797",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Duoba QFY",
+              "id": "17698440637482960"
+            }
+          ]
+        },
+        "Obihayot MFY": {
+          "employees": [
+            {
+              "fio": "Nurbekov Azamat Mirkarimovich ",
+              "location": "39.971809,68.460919",
+              "phone": "+998976449014",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Obihayot MFY",
+              "id": "1769844063748244"
+            }
+          ]
+        },
+        "Farovon MFY": {
+          "employees": [
+            {
+              "fio": "Xo‘jabekov Adxam Maxmudovich ",
+              "location": "39.976113, 68.377669",
+              "phone": "+998936507005",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Farovon MFY",
+              "id": "17698440637489955"
+            }
+          ]
+        },
+        "Yuksalish MFY": {
+          "employees": [
+            {
+              "fio": "G‘ozibekov Tohir Rashid o‘g‘li",
+              "location": "39.948086, 68.234074",
+              "phone": "+998994119916",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Yuksalish MFY",
+              "id": "17698440637483847"
+            }
+          ]
+        },
+        "Oqtepa MFY": {
+          "employees": [
+            {
+              "fio": "Tojiboev Sirojiddin Erkin o‘g‘li",
+              "location": "39.965361, 68.405222",
+              "phone": "+998911970290",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Oqtepa MFY",
+              "id": "17698440637485103"
+            }
+          ]
+        },
+        "Shirin MFY": {
+          "employees": [
+            {
+              "fio": "Tog‘aev Ikrom Maxmud o‘g‘li",
+              "location": "39.96249142397393, 68.3249391951923",
+              "phone": "+998959220096",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Shirin MFY",
+              "id": "17698440637489590"
+            }
+          ]
+        },
+        "Baxt MFY": {
+          "employees": [
+            {
+              "fio": "Turdiboev Akmal Mamatqobil o‘g‘li",
+              "location": "40.13226845881141, 68.49943325406275",
+              "phone": "+998995563202",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Baxt MFY",
+              "id": "17698440637483299"
+            }
+          ]
+        },
+        "Sh.Rashidov MFY": {
+          "employees": [
+            {
+              "fio": "Aliqulov Islom Anvar o‘g‘li",
+              "location": "39.976519   68.405503",
+              "phone": "+998993577507",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Sh.Rashidov MFY",
+              "id": "17698440637481955"
+            }
+          ]
+        },
+        "Mustaqillik MFY": {
+          "employees": [
+            {
+              "fio": "Xolboev Xosilboy Abduvali o‘g‘li",
+              "location": "39.993539,68.419936",
+              "phone": "+998997515057",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Mustaqillik MFY",
+              "id": "17698440637484374"
+            }
+          ]
+        },
+        "Qo‘rg‘on MFY": {
+          "employees": [
+            {
+              "fio": "Ozodov Madaminjon Umidjon o‘g‘li",
+              "location": "39.96520095240851, 68.38826104214704",
+              "phone": "+998500050940",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Qo‘rg‘on MFY",
+              "id": "17698440637486365"
+            }
+          ]
+        },
+        "G.G‘ulom MFY": {
+          "employees": [
+            {
+              "fio": "Anorboev Bin-Y-Amin  ",
+              "location": "39.961818, 68.394755",
+              "phone": "+998901809690",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "G.G‘ulom MFY",
+              "id": "17698440637486216"
+            }
+          ]
+        },
+        "Xalqobod MFY": {
+          "employees": [
+            {
+              "fio": "Asatov Sardor Xakim o‘g‘li",
+              "location": "39.969607,68.405749",
+              "phone": "+998993555250",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Xalqobod MFY",
+              "id": "1769844063748150"
+            }
+          ]
+        },
+        "Gallakor QFY": {
+          "employees": [
+            {
+              "fio": "Sardorbek Xasanov Qo‘shnazar o‘g‘li",
+              "location": "40.068528, 68.419528",
+              "phone": "+998993555349",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Gallakor QFY",
+              "id": "17698440637481873"
+            }
+          ]
+        },
+        "Navoiy QFY": {
+          "employees": [
+            {
+              "fio": "Mamirov Umid Bozorboy o‘g‘li",
+              "location": "39.962862,68.155569",
+              "phone": "+998990958352",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Navoiy QFY",
+              "id": "17698440637482107"
+            }
+          ]
+        },
+        "Birlik MFY": {
+          "employees": [
+            {
+              "fio": "Berdibekov Shoxruxmirzo Ulug‘bek o‘g‘li",
+              "location": "39.964747, 68.377867",
+              "phone": "+998888387868",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Birlik MFY",
+              "id": "17698440637487915"
+            }
+          ]
+        },
+        "Peshagor MFY": {
+          "employees": [
+            {
+              "fio": "Toshkentboev Jasur abdurashid o‘g‘li",
+              "location": "39.964147, 68.124816",
+              "phone": "+998945771836",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Peshagor MFY",
+              "id": "17698440637488038"
+            }
+          ]
+        },
+        "To‘rttom MFY": {
+          "employees": [
+            {
+              "fio": "Qilichev Bo‘riboy Qutlimurod o‘g‘li",
+              "location": "40.087430,68.342593",
+              "phone": "+998992871593",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "To‘rttom MFY",
+              "id": "17698440637484080"
+            }
+          ]
+        },
+        "Beshkubi QFY": {
+          "employees": [
+            {
+              "fio": "Ergashev Tursunmurod Xudoyberdi o‘g‘li",
+              "location": "39.808333, 68.291667",
+              "phone": "+998997482296",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Beshkubi QFY",
+              "id": "17698440637481327"
+            }
+          ]
+        },
+        "Pahtakor MFY": {
+          "employees": [
+            {
+              "fio": "Mamirov Sarvar Xo‘janazar o‘g‘li",
+              "location": "40.132785, 68.469378",
+              "phone": "+998904017161",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Pahtakor MFY",
+              "id": "17698440637484513"
+            }
+          ]
+        },
+        "Qayirma MFY": {
+          "employees": [
+            {
+              "fio": "Shodmonqulov Sherzod Alisher o‘g‘li",
+              "location": "39.952652, 68.392033",
+              "phone": "+998904939700",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Qayirma MFY",
+              "id": "17698440637482080"
+            }
+          ]
+        },
+        "Bunyodkor MFY": {
+          "employees": [
+            {
+              "fio": "Amalov Abbos Alisher o‘g‘li",
+              "location": "40.135123, 68.490477",
+              "phone": "+998990290049",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Bunyodkor MFY",
+              "id": "17698440637489191"
+            }
+          ]
+        },
+        "Istiqbol QFY": {
+          "employees": [
+            {
+              "fio": "Umirov Maxmud Shirinboevich ",
+              "location": "40.029665, 68.520899",
+              "phone": "+998975245678",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Istiqbol QFY",
+              "id": "17698440637488456"
+            }
+          ]
+        },
+        "Nurafshon MFY": {
+          "employees": [
+            {
+              "fio": "Salimov Jasur Qaxramon o‘g‘li",
+              "location": "40.123191,68.484505",
+              "phone": "+998903112424",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Nurafshon MFY",
+              "id": "17698440637489846"
+            }
+          ]
+        },
+        "Yoshliq MFY": {
+          "employees": [
+            {
+              "fio": "Yarbekov Shahzod Shuxrat o‘g‘li",
+              "location": "39.979540, 68.129298",
+              "phone": "+998883288898",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Yoshliq MFY",
+              "id": "17698440637484500"
+            }
+          ]
+        },
+        "Nurlikent MFY": {
+          "employees": [
+            {
+              "fio": "Bosimov Ilxom Nodirbek o‘g‘li",
+              "location": "40.074307,68.160743",
+              "phone": "+998933007532",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Nurlikent MFY",
+              "id": "1769844063748562"
+            }
+          ]
+        },
+        "Qo‘shtol MFY": {
+          "employees": [
+            {
+              "fio": "Pirmuhammedov Murodulla Maqsud o‘g‘li",
+              "location": "39.971499138785006, 68.09635460799046",
+              "phone": "+998943440972",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Qo‘shtol MFY",
+              "id": "17698440637486536"
+            }
+          ]
+        },
+        "Chilonzor MFY": {
+          "employees": [
+            {
+              "fio": "Mustafoqulov Javlon Xayitboy o‘g‘li",
+              "location": "40.17825834685473, 68.5159051647316",
+              "phone": "+998974845198",
+              "province": "Jizzax viloyati",
+              "district": "Zomin tumani",
+              "neighborhood": "Chilonzor MFY",
+              "id": "17698440637483735"
+            }
+          ]
+        }
+      }
+    },
+    "Mirzachoʻl tumani": {
+      "neighborhoods": {
+        "Galaba MFY": {
+          "employees": [
+            {
+              "fio": "Nomozova Nargiza Qaxramonovna ",
+              "location": "40.658636, 68.167776",
+              "phone": "+998941952333",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Galaba MFY",
+              "id": "17698440637486394"
+            }
+          ]
+        },
+        "Ipak Yo‘li QFY": {
+          "employees": [
+            {
+              "fio": "Ibodullaev Islom Dilshod o‘g‘li",
+              "location": "40.618203, 68.195870",
+              "phone": "+998930048432",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Ipak Yo‘li QFY",
+              "id": "17698440637481026"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Isaev Faxriddin Qodirzoda ",
+              "location": "40.666302,68.164223",
+              "phone": "+998997427274",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637485638"
+            }
+          ]
+        },
+        "Mirzadala ShFY": {
+          "employees": [
+            {
+              "fio": "Namozov Sarvar Musurmon o‘g‘li",
+              "location": "40.663942,68.157819",
+              "phone": "+998990444550",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Mirzadala ShFY",
+              "id": "17698440637486414"
+            }
+          ]
+        },
+        "Bog‘bon QFY": {
+          "employees": [
+            {
+              "fio": "Xakimov Navro‘z Sodiq o‘g‘li",
+              "location": "40.673967, 68.176358",
+              "phone": "+998943600796",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Bog‘bon QFY",
+              "id": "17698440637488494"
+            }
+          ]
+        },
+        "Toshkent QFY": {
+          "employees": [
+            {
+              "fio": "Tashbaev Murod Nurullo o‘g‘li",
+              "location": "40.727015, 68.096741",
+              "phone": "+998993555180",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Toshkent QFY",
+              "id": "17698440637486948"
+            }
+          ]
+        },
+        "Gulzor QFY": {
+          "employees": [
+            {
+              "fio": "Kambarov Javlon Sharif o‘g‘li",
+              "location": "40.749377, 67.914177",
+              "phone": "+998993085182",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Gulzor QFY",
+              "id": "17698440637482754"
+            }
+          ]
+        },
+        "Pahtazor ShFY": {
+          "employees": [
+            {
+              "fio": "Amonqulov Nuriddin Erkin o‘g‘li",
+              "location": "40.698892,68.028876",
+              "phone": "+998953333028",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Pahtazor ShFY",
+              "id": "17698440637487103"
+            }
+          ]
+        },
+        "Mustaqillik MFY": {
+          "employees": [
+            {
+              "fio": "Adanov Davron Ilxomjon o‘g‘li",
+              "location": "40.669461,68.175256",
+              "phone": "+998991241654",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Mustaqillik MFY",
+              "id": "17698440637488929"
+            }
+          ]
+        },
+        "O‘zbekiston QFY": {
+          "employees": [
+            {
+              "fio": "Abduqodirov Alisher Abdurasul o‘g‘li",
+              "location": "40.706154, 67.940027",
+              "phone": "+998941914484",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "O‘zbekiston QFY",
+              "id": "17698440637482710"
+            }
+          ]
+        },
+        "Yangidala QFY": {
+          "employees": [
+            {
+              "fio": "Qo‘ziboev Islom Shirinboy o‘g‘li",
+              "location": "40.764398, 68.025131",
+              "phone": "+998915969772",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Yangidala QFY",
+              "id": "17698440637485283"
+            }
+          ]
+        },
+        "Erjar MFY": {
+          "employees": [
+            {
+              "fio": "Tugalov Sardor Botir o‘g‘li",
+              "location": "40.659923, 68.179131",
+              "phone": "+998993555172",
+              "province": "Jizzax viloyati",
+              "district": "Mirzachoʻl tumani",
+              "neighborhood": "Erjar MFY",
+              "id": "17698440637484280"
+            }
+          ]
+        }
+      }
+    },
+    "Paxtakor tumani": {
+      "neighborhoods": {
+        "Toshkent QFY": {
+          "employees": [
+            {
+              "fio": "Asatullaev Doston Sobirjon o‘g‘li",
+              "location": "40.308669,67.956972",
+              "phone": "+998909495636",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Toshkent QFY",
+              "id": "17698440637481040"
+            }
+          ]
+        },
+        "Buyuk Ipak Yo‘li MFY": {
+          "employees": [
+            {
+              "fio": "Abdunazarov Umarali Xurazovich ",
+              "location": "40.315917,68.084771",
+              "phone": "+998941956389",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Buyuk Ipak Yo‘li MFY",
+              "id": "17698440637483257"
+            }
+          ]
+        },
+        "Nurli Pangat MFY": {
+          "employees": [
+            {
+              "fio": "Xayrullev Samandar O‘tkir o‘g‘li",
+              "location": "40.415114 68.004033",
+              "phone": "+998901979371",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Nurli Pangat MFY",
+              "id": "176984406374878"
+            }
+          ]
+        },
+        "Dilorom MFY": {
+          "employees": [
+            {
+              "fio": "Farmonov Sardor Norbek o‘g‘li",
+              "location": "40.314365,67.949414",
+              "phone": "+998911943107",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Dilorom MFY",
+              "id": "17698440637481432"
+            }
+          ]
+        },
+        "Bogishamol MFY": {
+          "employees": [
+            {
+              "fio": "Omonov Albar Zikrilla o‘g‘li",
+              "location": "40.430508 67.969139",
+              "phone": "+998888799797",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Bogishamol MFY",
+              "id": "17698440637486076"
+            }
+          ]
+        },
+        "Oq Buloq MFY": {
+          "employees": [
+            {
+              "fio": "Davlatov Ilhom Davlat o‘g‘li",
+              "location": "40.3307399 67.9554220",
+              "phone": "+998973275737",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Oq Buloq MFY",
+              "id": "17698440637483012"
+            }
+          ]
+        },
+        "Pahtakor MFY": {
+          "employees": [
+            {
+              "fio": "Karimov Islom Baxtiyor o‘g‘li",
+              "location": "40.314396 67.975771",
+              "phone": "+998973281994",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Pahtakor MFY",
+              "id": "17698440637488355"
+            }
+          ]
+        },
+        "Chamanzor MFY": {
+          "employees": [
+            {
+              "fio": "Yusupov Shunqorbek murod o‘g‘li",
+              "location": "40.236226,67.957997",
+              "phone": "+998974711791",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Chamanzor MFY",
+              "id": "17698440637483278"
+            }
+          ]
+        },
+        "Oltinkul MFY": {
+          "employees": [
+            {
+              "fio": "Qarshiev Turatosh Yo‘ldosh o‘g‘li",
+              "location": "40.299653,67.970697",
+              "phone": "+998993555159",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Oltinkul MFY",
+              "id": "17698440637485931"
+            }
+          ]
+        },
+        "Mingchinor MFY": {
+          "employees": [
+            {
+              "fio": "O‘zbekov Muhammad Musurmon o‘g‘li",
+              "location": "40.400044 68.086683",
+              "phone": "+998941961415",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Mingchinor MFY",
+              "id": "17698440637487334"
+            }
+          ]
+        },
+        "Galaba MFY": {
+          "employees": [
+            {
+              "fio": "Maxmadaliev Jahongir Ashirali o‘g‘li",
+              "location": "40.326553 67.956348",
+              "phone": "+998933071616",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Galaba MFY",
+              "id": "17698440637488029"
+            }
+          ]
+        },
+        "Suvonobod MFY": {
+          "employees": [
+            {
+              "fio": "Suvonov Sherzod Shuxrat o‘g‘li",
+              "location": "40.310091,67.953109",
+              "phone": "+998974714413",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Suvonobod MFY",
+              "id": "17698440637482099"
+            }
+          ]
+        },
+        "Samarqand MFY": {
+          "employees": [
+            {
+              "fio": "Isoqulov Abbos Bo‘riboy o‘g‘li",
+              "location": "40.30209 67.95702",
+              "phone": "+998977007617",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Samarqand MFY",
+              "id": "17698440637489889"
+            }
+          ]
+        },
+        "Olmazor MFY": {
+          "employees": [
+            {
+              "fio": "Ochilov Jasur Abduxoshim o‘g‘lt",
+              "location": "40.3247 67.977022",
+              "phone": "+998945780050",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Olmazor MFY",
+              "id": "1769844063748257"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Rahmatullaev Komiljon Shokirjon o‘g‘li",
+              "location": "40.312634, 67.958635",
+              "phone": "+998933090363",
+              "province": "Jizzax viloyati",
+              "district": "Paxtakor tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637483790"
+            }
+          ]
+        }
+      }
+    },
+    "Forish tumani": {
+      "neighborhoods": {
+        "Qolba MFY": {
+          "employees": [
+            {
+              "fio": "Iskandarov Farid Jamol o‘g‘li",
+              "location": "40.422181, 67.176731",
+              "phone": "+998993555142",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Qolba MFY",
+              "id": "17698440637484834"
+            }
+          ]
+        },
+        "A.Temur MFY": {
+          "employees": [
+            {
+              "fio": "G‘aybullayev Javoxir Mashrab o‘g‘li",
+              "location": "40.399202, 67.178780",
+              "phone": "+998997772030",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "A.Temur MFY",
+              "id": "1769844063748888"
+            }
+          ]
+        },
+        "Uchma MFY": {
+          "employees": [
+            {
+              "fio": "Temirov Abdulaziz Jumaboy o‘g‘li",
+              "location": "40.486974, 67.071020",
+              "phone": "+998990959787",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Uchma MFY",
+              "id": "17698440637485834"
+            }
+          ]
+        },
+        "Narvon MFY": {
+          "employees": [
+            {
+              "fio": "Mirsoliev Ilyos Amir o‘g‘li",
+              "location": "40.244799, 67.195798",
+              "phone": "+998993555135",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Narvon MFY",
+              "id": "17698440637482471"
+            }
+          ]
+        },
+        "Darboza MFY": {
+          "employees": [
+            {
+              "fio": "Ramatov To‘lqin Ixtiyar o‘g‘li",
+              "location": "40.965310, 67.285253",
+              "phone": "+998995735836",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Darboza MFY",
+              "id": "17698440637489459"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Gulmurodzoda Saidalii Farrux ",
+              "location": "40.605220, 66.785292",
+              "phone": "+998959804646",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "1769844063748946"
+            }
+          ]
+        },
+        "Xonbandi MFY": {
+          "employees": [
+            {
+              "fio": "To‘ychiev Azim Rustam o‘g‘li",
+              "location": "40.496664, 67.261931",
+              "phone": "+998919449474",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Xonbandi MFY",
+              "id": "17698440637488571"
+            }
+          ]
+        },
+        "Oq tepa MFY": {
+          "employees": [
+            {
+              "fio": "Keldibekov Suxrob Shavkat o‘g‘li",
+              "location": "40.403386, 67.223315",
+              "phone": "+998993555130",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Oq tepa MFY",
+              "id": "17698440637488172"
+            }
+          ]
+        },
+        "Uchquloch MFY": {
+          "employees": [
+            {
+              "fio": "Ulug‘ov Shaxzod Bozor o‘g‘li",
+              "location": "40.528126, 67.362226",
+              "phone": "+998943459855",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Uchquloch MFY",
+              "id": "17698440637482686"
+            }
+          ]
+        },
+        "Osmonsoy MFY": {
+          "employees": [
+            {
+              "fio": "Xolboev Maruf Raximberdievich ",
+              "location": "40.372411, 67.280102",
+              "phone": "+998935490810",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Osmonsoy MFY",
+              "id": "17698440637487808"
+            }
+          ]
+        },
+        "Sayyod MFY": {
+          "employees": [
+            {
+              "fio": "Bekpo‘latov Abdulaziz Jumabek o‘g‘li",
+              "location": "40.354238, 67.261022",
+              "phone": "+998993555161",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Sayyod MFY",
+              "id": "17698440637489351"
+            }
+          ]
+        },
+        "Ilonli MFY": {
+          "employees": [
+            {
+              "fio": "Qobilov Jasur Tolliboy o‘g‘li",
+              "location": "40.291401, 66.947933",
+              "phone": "+998993555138",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Ilonli MFY",
+              "id": "17698440637483433"
+            }
+          ]
+        },
+        "Uhump MFY": {
+          "employees": [
+            {
+              "fio": "Xamroboev Ibroxim Asalboyzoda ",
+              "location": "40.584987, 66.801069",
+              "phone": "+998993555143",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Uhump MFY",
+              "id": "17698440637487563"
+            }
+          ]
+        },
+        "Bog‘don MFY": {
+          "employees": [
+            {
+              "fio": "Turg‘unov Kamronbek Baxtiyor o‘g‘li",
+              "location": "40.415998, 67.178264",
+              "phone": "+998995939771",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Bog‘don MFY",
+              "id": "17698440637482844"
+            }
+          ]
+        },
+        "Nurak MFY": {
+          "employees": [
+            {
+              "fio": "Sayaqulov Bekzod Ilxom o‘g‘li",
+              "location": "40.346452, 67.403067",
+              "phone": "+998993555133",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Nurak MFY",
+              "id": "17698440637489749"
+            }
+          ]
+        },
+        "Garasha MFY": {
+          "employees": [
+            {
+              "fio": "Umirzoqov Aziz Azam o‘g‘li",
+              "location": "40.336907, 66.915707",
+              "phone": "+998993555139",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Garasha MFY",
+              "id": "17698440637489556"
+            }
+          ]
+        },
+        "Oibek MFY": {
+          "employees": [
+            {
+              "fio": "Jo‘lliev Shaxzod Musabek o‘g‘li",
+              "location": "40.422181, 67.176731",
+              "phone": "+998883250909",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Oibek MFY",
+              "id": "17698440637486331"
+            }
+          ]
+        },
+        "Qoraobdol ota MFY": {
+          "employees": [
+            {
+              "fio": "Shirinbekov Shoxrux Salohiddin o‘g‘li",
+              "location": "40.229067, 67.053914",
+              "phone": "+998889326611",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Qoraobdol ota MFY",
+              "id": "17698440637483442"
+            }
+          ]
+        },
+        "Qizilqum MFY": {
+          "employees": [
+            {
+              "fio": "Shermaxammatov Diyor Zafar o‘g‘li",
+              "location": "40.578138, 67.147144",
+              "phone": "+998993555123",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Qizilqum MFY",
+              "id": "17698440637486897"
+            }
+          ]
+        },
+        "M.Orolov MFY": {
+          "employees": [
+            {
+              "fio": "Ollomuradov Elnur To‘lqin o‘g‘li",
+              "location": "40.288805, 67.040010",
+              "phone": "+998993555134",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "M.Orolov MFY",
+              "id": "176984406374850"
+            }
+          ]
+        },
+        "Mustaqillik MFY": {
+          "employees": [
+            {
+              "fio": "Annaqulov Ro‘zimurod Shirinqul o‘g‘li",
+              "location": "40.303330, 67.015456",
+              "phone": "+998936132398",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Mustaqillik MFY",
+              "id": "1769844063748402"
+            }
+          ]
+        },
+        "Egizbuloq MFY": {
+          "employees": [
+            {
+              "fio": "Maxammatov Xusan G‘ulom o‘g‘li",
+              "location": "40.323445, 67.474340",
+              "phone": "+998949808800",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Egizbuloq MFY",
+              "id": "17698440637485957"
+            }
+          ]
+        },
+        "O‘zbekiston MFY": {
+          "employees": [
+            {
+              "fio": "Nasibbekov Abror Umirzoq o‘g‘li",
+              "location": "40.415516, 67.184541",
+              "phone": "+998993555122",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "O‘zbekiston MFY",
+              "id": "17698440637484075"
+            }
+          ]
+        },
+        "Oq tom MFY": {
+          "employees": [
+            {
+              "fio": "Maxammatov Shoxruz Dilshod o‘g‘li",
+              "location": "40.259947, 67.637014",
+              "phone": "+998993555132",
+              "province": "Jizzax viloyati",
+              "district": "Forish tumani",
+              "neighborhood": "Oq tom MFY",
+              "id": "17698440637481188"
+            }
+          ]
+        }
+      }
+    },
+    "Yangiobod tumani": {
+      "neighborhoods": {
+        "Sovot QFY": {
+          "employees": [
+            {
+              "fio": "Xudoyberdiev Eldor Abdualievich ",
+              "location": "39.980843, 68.665730",
+              "phone": "+998954907260",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Sovot QFY",
+              "id": "17698440637486243"
+            }
+          ]
+        },
+        "Balandchaqir MFY": {
+          "employees": [
+            {
+              "fio": "Sultonmurodov Samandar Doniyor o‘g‘li",
+              "location": "39.887156, 68.795185",
+              "phone": "+998954907261",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Balandchaqir MFY",
+              "id": "17698440637487326"
+            }
+          ]
+        },
+        "Shodlik MFY": {
+          "employees": [
+            {
+              "fio": "Husanboev Muxriddin Turg‘un o‘g‘li",
+              "location": "39.923731, 68.796128",
+              "phone": "+998954907266",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Shodlik MFY",
+              "id": "17698440637483336"
+            }
+          ]
+        },
+        "Yangiobod ShFY": {
+          "employees": [
+            {
+              "fio": "Baratov Dilshodbek Abduqahhor o‘g‘li",
+              "location": "39.914046, 68.781613",
+              "phone": "+998954907259",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Yangiobod ShFY",
+              "id": "17698440637486023"
+            }
+          ]
+        },
+        "Sarmich MFY": {
+          "employees": [
+            {
+              "fio": "Naimjonov Mansurjon Asqar o‘g‘li",
+              "location": "39.909436, 68.872700",
+              "phone": "+998954907265",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Sarmich MFY",
+              "id": "17698440637482941"
+            }
+          ]
+        },
+        "Havotog QFY": {
+          "employees": [
+            {
+              "fio": "Nosirboev Komiljon Kamol o‘g‘li",
+              "location": "40.100712, 68.920981",
+              "phone": "+998954907264",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Havotog QFY",
+              "id": "17698440637483296"
+            }
+          ]
+        },
+        "Do‘stlik MFY": {
+          "employees": [
+            {
+              "fio": "Safarboev Yusufjon Mahamatqul o‘g‘li",
+              "location": "39.920510, 68.772945",
+              "phone": "+998954907263",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Do‘stlik MFY",
+              "id": "17698440637488734"
+            }
+          ]
+        },
+        "Xojamushkent QFY": {
+          "employees": [
+            {
+              "fio": "G‘oibnazarov Hasan Abdunazar o‘g‘li",
+              "location": "39.873496, 68.687470",
+              "phone": "+998954907262",
+              "province": "Jizzax viloyati",
+              "district": "Yangiobod tumani",
+              "neighborhood": "Xojamushkent QFY",
+              "id": "17698440637483736"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

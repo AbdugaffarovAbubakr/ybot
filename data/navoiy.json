@@ -1,0 +1,4079 @@
+{
+  "name": "Navoiy viloyati",
+  "districts": {
+    "Navoiy shahri": {
+      "neighborhoods": {
+        "Tinchlik": {
+          "employees": [
+            {
+              "fio": "Egamov Abbos Maratovich ",
+              "location": "40.086994, 65.321372",
+              "phone": "+998905010215",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Tinchlik",
+              "id": "17698762671137674"
+            }
+          ]
+        },
+        "Ishonch": {
+          "employees": [
+            {
+              "fio": "Toshimboev Baxromjon Ibodillo o‘g‘li",
+              "location": "40.120690,65.357528",
+              "phone": "+998906475717",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Ishonch",
+              "id": "17698762671136066"
+            }
+          ]
+        },
+        "Kimyogar": {
+          "employees": [
+            {
+              "fio": "Ulug‘ov Abbosbek Otabek o‘g‘li",
+              "location": "40.109589, 65.358559",
+              "phone": "+998943752320",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Kimyogar",
+              "id": "17698762671136986"
+            }
+          ]
+        },
+        "Zarafshon": {
+          "employees": [
+            {
+              "fio": "Nasrullaev Islom Safarboy o‘g‘li",
+              "location": "40.092537, 65.375144",
+              "phone": "+998944203353",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Zarafshon",
+              "id": "17698762671134201"
+            }
+          ]
+        },
+        "Orzu": {
+          "employees": [
+            {
+              "fio": "Toshmurodov Quvonchbek Quvondiq o‘g‘li",
+              "location": "40.090366,65.384243",
+              "phone": "+998938303354",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Orzu",
+              "id": "17698762671135270"
+            }
+          ]
+        },
+        "Umid": {
+          "employees": [
+            {
+              "fio": "Fayzieva Umida Olimovna ",
+              "location": "40.102398, 65.381022",
+              "phone": "+998933121108",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Umid",
+              "id": "17698762671139660"
+            }
+          ]
+        },
+        "Istiqlol": {
+          "employees": [
+            {
+              "fio": "Kenjaev Jaxongir Abdurasuljon O‘g‘li",
+              "location": "40.075893, 65.399354",
+              "phone": "+998900996028",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Istiqlol",
+              "id": "17698762671136538"
+            }
+          ]
+        },
+        "Bahor": {
+          "employees": [
+            {
+              "fio": "Xolova Zarina Faxriddinovna ",
+              "location": "40.101032, 65.376295",
+              "phone": "+998907313053",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Bahor",
+              "id": "1769876267113998"
+            }
+          ]
+        },
+        "Xumo": {
+          "employees": [
+            {
+              "fio": "Arzikulova Gulnora Ixtiyor qizi",
+              "location": "40.107101, 65.376207",
+              "phone": "+998770341139",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Xumo",
+              "id": "1769876267113980"
+            }
+          ]
+        },
+        "Yangi Hayot": {
+          "employees": [
+            {
+              "fio": "Abdullaev Ramz Faxriddin o‘g‘li",
+              "location": "40.112964, 65.381701",
+              "phone": "+998910110242",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Yangi Hayot",
+              "id": "17698762671138394"
+            }
+          ]
+        },
+        "Lochin": {
+          "employees": [
+            {
+              "fio": "Najmiddinov Muhriddin Vohobjonovich ",
+              "location": "40.087408, 65.384799",
+              "phone": "+998770103224",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Lochin",
+              "id": "17698762671138133"
+            }
+          ]
+        },
+        "Janubiy": {
+          "employees": [
+            {
+              "fio": "Tojiev Jahongir Rajabboy o‘g‘li",
+              "location": "40.084832, 65.378501",
+              "phone": "+998930859797",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Janubiy",
+              "id": "17698762671137826"
+            }
+          ]
+        },
+        "Mustaqillik": {
+          "employees": [
+            {
+              "fio": "Tursunboev Alisher Utkir ugli",
+              "location": "40.120885, 65.367058",
+              "phone": "+998882613737",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Mustaqillik",
+              "id": "17698762671139800"
+            }
+          ]
+        },
+        "Yoshlik": {
+          "employees": [
+            {
+              "fio": "Xolmuminov Do‘stibek Shernazar o‘g‘li",
+              "location": "40.115928,65.393387",
+              "phone": "+998995956641",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Yoshlik",
+              "id": "17698762671131381"
+            }
+          ]
+        },
+        "Guliston": {
+          "employees": [
+            {
+              "fio": "Sharopov Jahongir Zavqiddin o‘g‘li",
+              "location": "40.080833, 65.401359",
+              "phone": "+998902357770",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Guliston",
+              "id": "17698762671136632"
+            }
+          ]
+        },
+        "Chinor": {
+          "employees": [
+            {
+              "fio": "Ergashev Sirojiddin Rashid ugli",
+              "location": "40.119528, 65.363903",
+              "phone": "+998918303797",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Chinor",
+              "id": "17698762671136889"
+            }
+          ]
+        },
+        "Muruwwat": {
+          "employees": [
+            {
+              "fio": "Urulbaev Azizbek Mamatkarimovich ",
+              "location": "40.098090, 65.379917",
+              "phone": "+998912494004",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Muruwwat",
+              "id": "17698762671134836"
+            }
+          ]
+        },
+        "Taraqqiyot": {
+          "employees": [
+            {
+              "fio": "Aktamov Javohirjon Jasurjon o‘g‘li",
+              "location": "40.090639, 65.393639",
+              "phone": "+998991613360",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Taraqqiyot",
+              "id": "17698762671136875"
+            }
+          ]
+        },
+        "Vatan": {
+          "employees": [
+            {
+              "fio": "Jumakulov Doniyor Abdimukim ugli",
+              "location": "40.115010, 65.360515",
+              "phone": "+998944859800",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Vatan",
+              "id": "1769876267113227"
+            }
+          ]
+        },
+        "Ziyokor": {
+          "employees": [
+            {
+              "fio": "Ibotov Azizxon Avaz o‘g‘li",
+              "location": "40.103154, 65.384499",
+              "phone": "+998913381101",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Ziyokor",
+              "id": "17698762671132167"
+            }
+          ]
+        },
+        "Matonat": {
+          "employees": [
+            {
+              "fio": "Rajabov Aziz Akbarovich ",
+              "location": "40.113756, 65.372945",
+              "phone": "+998913378638",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Matonat",
+              "id": "1769876267113701"
+            }
+          ]
+        },
+        "Yangiariq": {
+          "employees": [
+            {
+              "fio": "Jo‘raev Timur Bahodir o‘g‘li",
+              "location": "40.080540, 65.390166",
+              "phone": "+998934338075",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Yangiariq",
+              "id": "17698762671132720"
+            }
+          ]
+        },
+        "O‘zbekiston": {
+          "employees": [
+            {
+              "fio": "Rustamov Jasur O‘tkir o‘g‘li",
+              "location": "40.098278, 65.369306",
+              "phone": "+998944599107",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "O‘zbekiston",
+              "id": "17698762671137479"
+            }
+          ]
+        },
+        "Ma’rifat": {
+          "employees": [
+            {
+              "fio": "Sayfullaev Abdulla Shosaidovich ",
+              "location": "40.102569, 65.391108",
+              "phone": "+998330649595",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Ma’rifat",
+              "id": "17698762671131231"
+            }
+          ]
+        },
+        "Turon": {
+          "employees": [
+            {
+              "fio": "Zoyirov Faxriddin Zaynitdinovich ",
+              "location": "40.120194, 65.369417",
+              "phone": "+998913381048",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Turon",
+              "id": "17698762671133748"
+            }
+          ]
+        },
+        "Hayot": {
+          "employees": [
+            {
+              "fio": "Turdiev Feruz Mustafo o‘g‘li",
+              "location": "40.074303, 65.404360",
+              "phone": "+998912515323",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Hayot",
+              "id": "1769876267113888"
+            }
+          ]
+        },
+        "Binokor": {
+          "employees": [
+            {
+              "fio": "Idiqurbonov Shahzod  ",
+              "location": "40.084167, 65.384806",
+              "phone": "+998913321868",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Binokor",
+              "id": "1769876267113377"
+            }
+          ]
+        },
+        "Bunyodkor": {
+          "employees": [
+            {
+              "fio": "Ibragimov Oybek Nasiriddin o‘g‘li",
+              "location": "40.084889, 65.365222",
+              "phone": "+998934334818",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Bunyodkor",
+              "id": "17698762671133229"
+            }
+          ]
+        },
+        "Farovon": {
+          "employees": [
+            {
+              "fio": "Toshniyozov Alisher Mardi o‘g‘li",
+              "location": "40.114944, 65.386167",
+              "phone": "+998887977745",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Farovon",
+              "id": "17698762671134708"
+            }
+          ]
+        },
+        "Oltin Vodiy": {
+          "employees": [
+            {
+              "fio": "Ikromov Elyor Esanovich ",
+              "location": "40.112517, 65.371659",
+              "phone": "+998943770507",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Oltin Vodiy",
+              "id": "17698762671134681"
+            }
+          ]
+        },
+        "Me’mor": {
+          "employees": [
+            {
+              "fio": "Rajabov Abbos Akbarovich ",
+              "location": "40.114169, 65.378700",
+              "phone": "+998912512227",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Me’mor",
+              "id": "17698762671137659"
+            }
+          ]
+        },
+        "Xoncharbog‘": {
+          "employees": [
+            {
+              "fio": "Toshpo‘latov Baxtiyor Bahodir o‘g‘li",
+              "location": "40.125650,65.383294",
+              "phone": "+998906465255",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Xoncharbog‘",
+              "id": "17698762671134472"
+            }
+          ]
+        },
+        "Yangiobod": {
+          "employees": [
+            {
+              "fio": "Arzimurodov Suxrob Safarboy ugli",
+              "location": "40.088918, 65.377550",
+              "phone": "+998990926637",
+              "province": "Navoiy viloyati",
+              "district": "Navoiy shahri",
+              "neighborhood": "Yangiobod",
+              "id": "17698762671138969"
+            }
+          ]
+        }
+      }
+    },
+    "Zarafshon shahri": {
+      "neighborhoods": {
+        "Muruntau": {
+          "employees": [
+            {
+              "fio": "Qalandarov Sardor G‘ulom o‘g‘li",
+              "location": "41.527593, 64.600944",
+              "phone": "+998931101113",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Muruntau",
+              "id": "17698762671132776"
+            }
+          ]
+        },
+        "Oltin Vodiy": {
+          "employees": [
+            {
+              "fio": "Asadova Dildora Sadriddinovna ",
+              "location": "41.575102, 64.201481",
+              "phone": "+998934608866",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Oltin Vodiy",
+              "id": "17698762671139238"
+            }
+          ]
+        },
+        "Geolog": {
+          "employees": [
+            {
+              "fio": "Abdullaev Doston Ravshan o‘g‘li",
+              "location": "41.577499, 64.213795",
+              "phone": "+998933163505",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Geolog",
+              "id": "17698762671135998"
+            }
+          ]
+        },
+        "Konchilar": {
+          "employees": [
+            {
+              "fio": "Ergashev Umidjon Xayitmurod o‘g‘li",
+              "location": "41.564891, 64.203856",
+              "phone": "+998934372731",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Konchilar",
+              "id": "17698762671132210"
+            }
+          ]
+        },
+        "Istiqlol": {
+          "employees": [
+            {
+              "fio": "Saidov Azam Qobil o‘g‘li",
+              "location": "41.575763, 64.209086",
+              "phone": "+998940009988",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Istiqlol",
+              "id": "17698762671137448"
+            }
+          ]
+        },
+        "Daugiztau": {
+          "employees": [
+            {
+              "fio": "Quvondiqov Farrux Tulqin o‘g‘li",
+              "location": "41.176822, 64.243675",
+              "phone": "+998933163960",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Daugiztau",
+              "id": "1769876267113456"
+            }
+          ]
+        },
+        "Quruvchi": {
+          "employees": [
+            {
+              "fio": "Sobirov Muxammad Sobir o‘g‘li",
+              "location": "41.564906, 64.212723",
+              "phone": "+998934359600",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Quruvchi",
+              "id": "17698762671134993"
+            }
+          ]
+        },
+        "Alisher Navoiy": {
+          "employees": [
+            {
+              "fio": "Raximov Behruz Sobirovich ",
+              "location": "41.567392, 64.198332",
+              "phone": "+998942588866",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Alisher Navoiy",
+              "id": "17698762671132521"
+            }
+          ]
+        },
+        "O‘zbekiston": {
+          "employees": [
+            {
+              "fio": "Dilshodov Normurod Dilshod o‘g‘li",
+              "location": "41.572874, 64.199954",
+              "phone": "+998913399669",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "O‘zbekiston",
+              "id": "17698762671135588"
+            }
+          ]
+        },
+        "Yulduz": {
+          "employees": [
+            {
+              "fio": "Sayfiddinov Jafar Komil o‘g‘li",
+              "location": "41.570321, 64.223848",
+              "phone": "+998934380055",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Yulduz",
+              "id": "17698762671137537"
+            }
+          ]
+        },
+        "Navruz": {
+          "employees": [
+            {
+              "fio": "Raxmatov Bobur Nurulla o‘g‘li",
+              "location": "41.569952, 64.223444",
+              "phone": "+998994116164",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Navruz",
+              "id": "17698762671138561"
+            }
+          ]
+        },
+        "Tinchlik": {
+          "employees": [
+            {
+              "fio": "Subxonov Hoshim Mirxon o‘g‘li",
+              "location": "41.569958, 64.218670",
+              "phone": "+998900351115",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Tinchlik",
+              "id": "17698762671131947"
+            }
+          ]
+        },
+        "Yoshlik": {
+          "employees": [
+            {
+              "fio": "Baxriddinov Azizjon Zokir o‘g‘li",
+              "location": "41.573984, 64.211811",
+              "phone": "+998934356576",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Yoshlik",
+              "id": "17698762671131468"
+            }
+          ]
+        },
+        "Bahor": {
+          "employees": [
+            {
+              "fio": "Ochilov Sanjar Saidovich ",
+              "location": "41.577362, 64.217088",
+              "phone": "+998934322338",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Bahor",
+              "id": "17698762671139202"
+            }
+          ]
+        },
+        "Yangi Zarafshon": {
+          "employees": [
+            {
+              "fio": "Majidov Sulton Maidovich ",
+              "location": "41.568657, 64.170806",
+              "phone": "+998997507993",
+              "province": "Navoiy viloyati",
+              "district": "Zarafshon shahri",
+              "neighborhood": "Yangi Zarafshon",
+              "id": "17698762671139728"
+            }
+          ]
+        }
+      }
+    },
+    "Gʻozgʻon shahri": {
+      "neighborhoods": {
+        "Tumar": {
+          "employees": [
+            {
+              "fio": "Ibrohimov Zuhriddin Zohir o‘g‘li",
+              "location": "40.585214,65.492611",
+              "phone": "+998883661234",
+              "province": "Navoiy viloyati",
+              "district": "Gʻozgʻon shahri",
+              "neighborhood": "Tumar",
+              "id": "1769876267113306"
+            }
+          ]
+        },
+        "Marmarobod": {
+          "employees": [
+            {
+              "fio": "Sadullaev Ergash Ilhom o‘g‘li",
+              "location": "40.585707,65.485513",
+              "phone": "+998913362626",
+              "province": "Navoiy viloyati",
+              "district": "Gʻozgʻon shahri",
+              "neighborhood": "Marmarobod",
+              "id": "17698762671134058"
+            }
+          ]
+        },
+        "Guliston": {
+          "employees": [
+            {
+              "fio": "Ortiqov Mahmadiyor Sodiq o‘g‘li",
+              "location": "40.595121,65.491946",
+              "phone": "+998907308701",
+              "province": "Navoiy viloyati",
+              "district": "Gʻozgʻon shahri",
+              "neighborhood": "Guliston",
+              "id": "17698762671136534"
+            }
+          ]
+        },
+        "Shayxon": {
+          "employees": [
+            {
+              "fio": "Boboqulov Temur Alisher o‘g‘li",
+              "location": "40.594726,65.499993",
+              "phone": "+998880683113",
+              "province": "Navoiy viloyati",
+              "district": "Gʻozgʻon shahri",
+              "neighborhood": "Shayxon",
+              "id": "17698762671136073"
+            }
+          ]
+        }
+      }
+    },
+    "Karmana tumani": {
+      "neighborhoods": {
+        "Yangiobod": {
+          "employees": [
+            {
+              "fio": "Jumaev Otabek  ",
+              "location": "40.148922, 65.287799",
+              "phone": "+998981432202",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Yangiobod",
+              "id": "17698762671133174"
+            }
+          ]
+        },
+        "Varq": {
+          "employees": [
+            {
+              "fio": "Murodullaev Jasur To‘lqin o‘g‘li",
+              "location": "40.131976, 65.424490",
+              "phone": "+998977582809",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Varq",
+              "id": "17698762671138629"
+            }
+          ]
+        },
+        "Yangi Hayot": {
+          "employees": [
+            {
+              "fio": "Oripova Gulchexra  ",
+              "location": "40.052982, 65.437961",
+              "phone": "+998994145722",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Yangi Hayot",
+              "id": "17698762671139216"
+            }
+          ]
+        },
+        "Sardoba": {
+          "employees": [
+            {
+              "fio": "Shotkomov Doniyor O‘lmas o‘g‘li",
+              "location": "40.129719, 65.179055",
+              "phone": "+998994145708",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Sardoba",
+              "id": "17698762671131372"
+            }
+          ]
+        },
+        "Arg‘un": {
+          "employees": [
+            {
+              "fio": "Rayimov Bahromjon Isom o‘g‘li",
+              "location": "40.129187, 65.352961",
+              "phone": "+998972977171",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Arg‘un",
+              "id": "17698762671138563"
+            }
+          ]
+        },
+        "Hazara": {
+          "employees": [
+            {
+              "fio": "Rahmonov Mamur Hamroevich ",
+              "location": "40.162212, 65.051994",
+              "phone": "+998996231903",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Hazara",
+              "id": "17698762671133155"
+            }
+          ]
+        },
+        "Shibzon": {
+          "employees": [
+            {
+              "fio": "Rayimov Farhod Sunnatovich ",
+              "location": "40.156688, 65.491539",
+              "phone": "+998919884140",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Shibzon",
+              "id": "17698762671133090"
+            }
+          ]
+        },
+        "Degaron": {
+          "employees": [
+            {
+              "fio": "Mardonov O‘lmasbek Ulug‘bek o‘g‘li",
+              "location": "40.163595, 65.010186",
+              "phone": "+998997510095",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Degaron",
+              "id": "1769876267113385"
+            }
+          ]
+        },
+        "Arabxona": {
+          "employees": [
+            {
+              "fio": "Ikromov Elmurod Inoyatillo o‘g‘li",
+              "location": "40.155154, 65.465182",
+              "phone": "+998930973263",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Arabxona",
+              "id": "17698762671139625"
+            }
+          ]
+        },
+        "Allon": {
+          "employees": [
+            {
+              "fio": "Jamolov Anvar To‘lqin o‘g‘li",
+              "location": "40.151475, 65.435611",
+              "phone": "+998943716969",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Allon",
+              "id": "17698762671131893"
+            }
+          ]
+        },
+        "Azamat": {
+          "employees": [
+            {
+              "fio": "Suyunov Avaz Isomiddin o‘g‘li",
+              "location": "40.136480, 65.281960",
+              "phone": "+998970866363",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Azamat",
+              "id": "17698762671132525"
+            }
+          ]
+        },
+        "Nurafshon": {
+          "employees": [
+            {
+              "fio": "Razzoqov Jahongir Asqar o‘g‘li",
+              "location": "40.151620, 65.426409",
+              "phone": "+998992932112",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Nurafshon",
+              "id": "17698762671139443"
+            }
+          ]
+        },
+        "Kalovot": {
+          "employees": [
+            {
+              "fio": "Zayniddinov Bekzod Muxiddin o‘g‘li",
+              "location": "40.142004, 65.385578",
+              "phone": "+998933200555",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Kalovot",
+              "id": "17698762671135362"
+            }
+          ]
+        },
+        "Dehqon": {
+          "employees": [
+            {
+              "fio": "Davronqulov Shaxzod Axtam o‘g‘li",
+              "location": "39.637591, 67.006092",
+              "phone": "+998994145741",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Dehqon",
+              "id": "17698762671132113"
+            }
+          ]
+        },
+        "Uyrot": {
+          "employees": [
+            {
+              "fio": "Ochilov Sanat Nodirbek o‘g‘li",
+              "location": "40.141438, 65.298515",
+              "phone": "+998933190071",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Uyrot",
+              "id": "17698762671135998"
+            }
+          ]
+        },
+        "Pahlavon": {
+          "employees": [
+            {
+              "fio": "Axmedov Mirjalol Farhod o‘g‘li",
+              "location": "40.163930, 65.021985",
+              "phone": "+998882283834",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Pahlavon",
+              "id": "17698762671135001"
+            }
+          ]
+        },
+        "Navro‘z": {
+          "employees": [
+            {
+              "fio": "Radjabov Shohruh Buron o‘g‘li",
+              "location": "40.094128, 65.423902",
+              "phone": "+998994145726",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Navro‘z",
+              "id": "17698762671132241"
+            }
+          ]
+        },
+        "Do‘rman": {
+          "employees": [
+            {
+              "fio": "Tog‘aev Salohiddin Soyibjon o‘g‘li",
+              "location": "40.136180, 65.260680",
+              "phone": "+998995786767",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Do‘rman",
+              "id": "17698762671135106"
+            }
+          ]
+        },
+        "Paxtaobod": {
+          "employees": [
+            {
+              "fio": "Yuldoshev Ozodjon Erkin o‘g‘li",
+              "location": "40.096097, 65.462525",
+              "phone": "+998994145724",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Paxtaobod",
+              "id": "17698762671131138"
+            }
+          ]
+        },
+        "Jaloyir": {
+          "employees": [
+            {
+              "fio": "Boboqulov Maqsud Husen o‘g‘li",
+              "location": "40.152287, 65.451092",
+              "phone": "+998944830304",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Jaloyir",
+              "id": "1769876267113261"
+            }
+          ]
+        },
+        "Ziyokor": {
+          "employees": [
+            {
+              "fio": "Ergashov Sardor Dilmurod o‘g‘li",
+              "location": "40.138281, 65.373820",
+              "phone": "+998913398787",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Ziyokor",
+              "id": "1769876267113177"
+            }
+          ]
+        },
+        "Malik": {
+          "employees": [
+            {
+              "fio": "Qo‘ldoshov Maruf Ilhom o‘g‘li",
+              "location": "40.107152, 65.065978",
+              "phone": "+998994145704",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Malik",
+              "id": "17698762671139250"
+            }
+          ]
+        },
+        "Katta Masjid": {
+          "employees": [
+            {
+              "fio": "Xolbekov To‘lqin Xatam o‘g‘li",
+              "location": "40.147857, 65.327197",
+              "phone": "+998994145743",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Katta Masjid",
+              "id": "17698762671132763"
+            }
+          ]
+        },
+        "Kumushkon": {
+          "employees": [
+            {
+              "fio": "Aliev Ulmas Sattarovich ",
+              "location": "40.147222, 65.216550",
+              "phone": "+998994145707",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Kumushkon",
+              "id": "17698762671136220"
+            }
+          ]
+        },
+        "Do‘stlik": {
+          "employees": [
+            {
+              "fio": "To‘raqulov Javohir Ilhom o‘g‘li",
+              "location": "40.145587, 65.183961",
+              "phone": "+998994145706",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Do‘stlik",
+              "id": "17698762671139818"
+            }
+          ]
+        },
+        "Ayronchi": {
+          "employees": [
+            {
+              "fio": "Murodullaev Shahboz Jo‘rabek o‘g‘li",
+              "location": "40.138142, 65.302504",
+              "phone": "+998942207737",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Ayronchi",
+              "id": "17698762671134325"
+            }
+          ]
+        },
+        "Xonchorbog‘": {
+          "employees": [
+            {
+              "fio": "Jo‘raev Obidjon Rahmatullaevich ",
+              "location": "40.131256, 65.302118",
+              "phone": "+998936897671",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Xonchorbog‘",
+              "id": "17698762671137196"
+            }
+          ]
+        },
+        "Narpay": {
+          "employees": [
+            {
+              "fio": "Raxmonov Sirojiddin Aktam o‘g‘li",
+              "location": "40.092503, 65.440367",
+              "phone": "+998934318181",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Narpay",
+              "id": "17698762671133173"
+            }
+          ]
+        },
+        "O‘zbekiston": {
+          "employees": [
+            {
+              "fio": "Gadaev Shavkat Shokirovich ",
+              "location": "40.083663, 65.422153",
+              "phone": "+998994145723",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "O‘zbekiston",
+              "id": "17698762671131165"
+            }
+          ]
+        },
+        "Ko‘hna Qo‘rg‘on": {
+          "employees": [
+            {
+              "fio": "Ismatullaev Ravshan Raxmatullo o‘g‘li",
+              "location": "40.148723, 65.368495",
+              "phone": "+998942225242",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Ko‘hna Qo‘rg‘on",
+              "id": "17698762671134048"
+            }
+          ]
+        },
+        "Yangiariq": {
+          "employees": [
+            {
+              "fio": "Muhammadieva Gullola Olimjon qizi",
+              "location": "40.130722, 65.340083",
+              "phone": "+998887978085",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Yangiariq",
+              "id": "17698762671131506"
+            }
+          ]
+        },
+        "Mirsaid Bahrom": {
+          "employees": [
+            {
+              "fio": "Ramazonov Sanjar Dilmurod o‘g‘li",
+              "location": "40.141289, 65.362802",
+              "phone": "+998943797447",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Mirsaid Bahrom",
+              "id": "17698762671134539"
+            }
+          ]
+        },
+        "Farhod": {
+          "employees": [
+            {
+              "fio": "G‘ulomov Ozodbek Soib o‘g‘li",
+              "location": "40.133617, 65.352695",
+              "phone": "+998906658929",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Farhod",
+              "id": "1769876267113645"
+            }
+          ]
+        },
+        "Bog‘ishamol": {
+          "employees": [
+            {
+              "fio": "Ismatullaev O‘tkir  ",
+              "location": "40.069304, 65.440251",
+              "phone": "+998942252424",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Bog‘ishamol",
+              "id": "1769876267113577"
+            }
+          ]
+        },
+        "Xo‘ja Xisrav": {
+          "employees": [
+            {
+              "fio": "Hamidov Sherzod Faxritdin o‘g‘li",
+              "location": "40.130147, 65.366479",
+              "phone": "+998994145733",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Xo‘ja Xisrav",
+              "id": "1769876267113240"
+            }
+          ]
+        },
+        "Beshkent": {
+          "employees": [
+            {
+              "fio": "Islomqulov Bekzod Farxod o‘g‘li",
+              "location": "40.145443, 65.352160",
+              "phone": "+998997588699",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Beshkent",
+              "id": "17698762671134910"
+            }
+          ]
+        },
+        "Yangivarq": {
+          "employees": [
+            {
+              "fio": "Rahmatov Elyor Ixtiyor o‘g‘li",
+              "location": "40.146224, 65.391636",
+              "phone": "+998994107999",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Yangivarq",
+              "id": "17698762671135021"
+            }
+          ]
+        },
+        "Talqoq": {
+          "employees": [
+            {
+              "fio": "Xaitov Xakimjon Xamit o‘g‘li",
+              "location": "40.145011, 65.343106",
+              "phone": "+998994145732",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Talqoq",
+              "id": "17698762671132443"
+            }
+          ]
+        },
+        "Qahramon": {
+          "employees": [
+            {
+              "fio": "Qayumov Shohruh Muzaffarovich ",
+              "location": "40.134446, 65.255394",
+              "phone": "+998994145709",
+              "province": "Navoiy viloyati",
+              "district": "Karmana tumani",
+              "neighborhood": "Qahramon",
+              "id": "17698762671135537"
+            }
+          ]
+        }
+      }
+    },
+    "Konimex tumani": {
+      "neighborhoods": {
+        "Karakata": {
+          "employees": [
+            {
+              "fio": "Jeldirbaev Baxtjan Nurlibek uli",
+              "location": "41.020108, 64.383767",
+              "phone": "+998942262920",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Karakata",
+              "id": "1769876267113649"
+            }
+          ]
+        },
+        "Zafarobod": {
+          "employees": [
+            {
+              "fio": "Imomqulov Sanjar G‘ofur o‘g‘li",
+              "location": "40.529570, 65.017050",
+              "phone": "+998943751555",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Zafarobod",
+              "id": "17698762671134309"
+            }
+          ]
+        },
+        "Yuksalish": {
+          "employees": [
+            {
+              "fio": "Suanova Nigora Olimjonovna ",
+              "location": "40.279588, 65.118354",
+              "phone": "+998939585095",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Yuksalish",
+              "id": "17698762671135532"
+            }
+          ]
+        },
+        "Baymurat": {
+          "employees": [
+            {
+              "fio": "Almuratov Narbay Abdullaevich ",
+              "location": "41.140091, 66.422982",
+              "phone": "+998933155094",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Baymurat",
+              "id": "17698762671136438"
+            }
+          ]
+        },
+        "Guliston": {
+          "employees": [
+            {
+              "fio": "Karimov Temur Muxiddinovich ",
+              "location": "40.273279, 65.137694",
+              "phone": "+998934269696",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Guliston",
+              "id": "17698762671131321"
+            }
+          ]
+        },
+        "Navro‘z": {
+          "employees": [
+            {
+              "fio": "Nodirov Chingiz Ikromovich ",
+              "location": "40.276129, 65.152777",
+              "phone": "+998994148522",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Navro‘z",
+              "id": "17698762671138253"
+            }
+          ]
+        },
+        "To‘qqiztepa": {
+          "employees": [
+            {
+              "fio": "Maxammatov Murodjon Maxmudovich ",
+              "location": "40.284125, 65.029928",
+              "phone": "+998931280094",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "To‘qqiztepa",
+              "id": "17698762671132675"
+            }
+          ]
+        },
+        "Uchtepa": {
+          "employees": [
+            {
+              "fio": "Jaubasarogv Bag‘lan Muxtarovich ",
+              "location": "41.499230, 66.154276",
+              "phone": "+998942222969",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Uchtepa",
+              "id": "17698762671134295"
+            }
+          ]
+        },
+        "Yangiqazg‘on": {
+          "employees": [
+            {
+              "fio": "Qazaqbaev Eseng‘ali Jusipovich ",
+              "location": "40.924668, 65.632095",
+              "phone": "+998939563034",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Yangiqazg‘on",
+              "id": "17698762671135642"
+            }
+          ]
+        },
+        "Kukcha": {
+          "employees": [
+            {
+              "fio": "Turapov Abror Dilmuratovich ",
+              "location": "40.538115, 65.001141",
+              "phone": "+998934300979",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Kukcha",
+              "id": "17698762671132702"
+            }
+          ]
+        },
+        "Sho‘rtepa": {
+          "employees": [
+            {
+              "fio": "Xatamov Dilshod Tinchlikovich ",
+              "location": "40.268549, 65.156899",
+              "phone": "+998943725505",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Sho‘rtepa",
+              "id": "17698762671134462"
+            }
+          ]
+        },
+        "Sarjal": {
+          "employees": [
+            {
+              "fio": "Berdibekov Oralxan Bolisbekovich ",
+              "location": "40.796047, 65.420856",
+              "phone": "+998970869191",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Sarjal",
+              "id": "17698762671139226"
+            }
+          ]
+        },
+        "Birlik": {
+          "employees": [
+            {
+              "fio": "Maulenov Ernur Nurjan uli",
+              "location": "40.280919, 65.143613",
+              "phone": "+998944883300",
+              "province": "Navoiy viloyati",
+              "district": "Konimex tumani",
+              "neighborhood": "Birlik",
+              "id": "17698762671133531"
+            }
+          ]
+        }
+      }
+    },
+    "Qiziltepa tumani": {
+      "neighborhoods": {
+        "Xo‘jaqo‘rg‘on": {
+          "employees": [
+            {
+              "fio": "Nazarova Sanobar Ixtiyor qizi",
+              "location": "40.171292,64.928166",
+              "phone": "+998991574307",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Xo‘jaqo‘rg‘on",
+              "id": "17698762671136997"
+            }
+          ]
+        },
+        "Malikobod": {
+          "employees": [
+            {
+              "fio": "Rustamov Javoxir Ikromjon o‘g‘li",
+              "location": "40.077778,64.882747",
+              "phone": "+998942263707",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Malikobod",
+              "id": "17698762671132764"
+            }
+          ]
+        },
+        "Bashir": {
+          "employees": [
+            {
+              "fio": "Axadov Asliddin Fasliddin o‘g‘li",
+              "location": "40.024104, 64.746851",
+              "phone": "+998918480917",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Bashir",
+              "id": "17698762671131390"
+            }
+          ]
+        },
+        "Kulolon": {
+          "employees": [
+            {
+              "fio": "To‘rakulov Anvar Alisher o‘g‘li",
+              "location": "40.096645, 64.817815",
+              "phone": "+998902363601",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Kulolon",
+              "id": "17698762671137300"
+            }
+          ]
+        },
+        "Oqsotch": {
+          "employees": [
+            {
+              "fio": "Raxmonov Ozodbek Ravshan o‘g‘li",
+              "location": "40.014256, 64.813376",
+              "phone": "+998936215543",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Oqsotch",
+              "id": "17698762671137980"
+            }
+          ]
+        },
+        "Uzilishkent": {
+          "employees": [
+            {
+              "fio": "Shokirov Sherzod Bahodir o‘g‘li",
+              "location": "40.155257, 64.923084",
+              "phone": "+998930862646",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Uzilishkent",
+              "id": "17698762671135001"
+            }
+          ]
+        },
+        "G‘oibon": {
+          "employees": [
+            {
+              "fio": "Kamolov Karimjon Komil o‘g‘li",
+              "location": "40.055935, 64.825287",
+              "phone": "+998944849919",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "G‘oibon",
+              "id": "17698762671133205"
+            }
+          ]
+        },
+        "Varozun": {
+          "employees": [
+            {
+              "fio": "Elmurodov Dilshod Dilmurod o‘g‘li",
+              "location": "39.964382, 64.699031",
+              "phone": "+998937726626",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Varozun",
+              "id": "17698762671134657"
+            }
+          ]
+        },
+        "Ziyokor": {
+          "employees": [
+            {
+              "fio": "Saydullaev Samar Sanjar o‘g‘li",
+              "location": "40.125828, 64.834962",
+              "phone": "+998882984040",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Ziyokor",
+              "id": "17698762671135905"
+            }
+          ]
+        },
+        "Tojikon": {
+          "employees": [
+            {
+              "fio": "Bo‘ronova Iroda Habibullaevna ",
+              "location": "40.014827, 64.756019",
+              "phone": "+998991526110",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Tojikon",
+              "id": "17698762671137429"
+            }
+          ]
+        },
+        "Furqat": {
+          "employees": [
+            {
+              "fio": "Teshaeva Gulnora G‘ulomovna ",
+              "location": "40.035456, 64.849094",
+              "phone": "+998905005228",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Furqat",
+              "id": "17698762671134359"
+            }
+          ]
+        },
+        "A.Navoiy": {
+          "employees": [
+            {
+              "fio": "Fayzieva Moxisitora Maxmud qizi",
+              "location": "40.033222, 64.842111",
+              "phone": "+998910851292",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "A.Navoiy",
+              "id": "17698762671134083"
+            }
+          ]
+        },
+        "O‘zbekiston": {
+          "employees": [
+            {
+              "fio": "Muqimova Nafosat  ",
+              "location": "40.041474, 64.847382",
+              "phone": "+998949224700",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "O‘zbekiston",
+              "id": "17698762671131670"
+            }
+          ]
+        },
+        "Bo‘lakrabot": {
+          "employees": [
+            {
+              "fio": "Amonova Mehriniso Nurullaevna ",
+              "location": "40.058565,64.798113",
+              "phone": "+998919908484",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Bo‘lakrabot",
+              "id": "17698762671138595"
+            }
+          ]
+        },
+        "Ayronchi": {
+          "employees": [
+            {
+              "fio": "Yavqochtieva Dilnoza Qahramonovna ",
+              "location": "39.976319, 64.783774",
+              "phone": "+998771977475",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Ayronchi",
+              "id": "1769876267113863"
+            }
+          ]
+        },
+        "G‘amxo‘r": {
+          "employees": [
+            {
+              "fio": "Hotamova Ozoda Azimovna ",
+              "location": "40.196083, 64.893722",
+              "phone": "+998957770215",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "G‘amxo‘r",
+              "id": "17698762671138700"
+            }
+          ]
+        },
+        "Saroy": {
+          "employees": [
+            {
+              "fio": "Boltaeva Dilobar Abdurazzoqovna ",
+              "location": "40.173801, 64.953132",
+              "phone": "+998995787702",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Saroy",
+              "id": "17698762671139323"
+            }
+          ]
+        },
+        "Qalai Azizon": {
+          "employees": [
+            {
+              "fio": "Lutfullaev Toshpo‘lot Qamariddin o‘g‘li",
+              "location": "40.175055,64.943687",
+              "phone": "+998997137968",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Qalai Azizon",
+              "id": "17698762671136260"
+            }
+          ]
+        },
+        "Xusharti": {
+          "employees": [
+            {
+              "fio": "Usmonov G‘olibjon Usmon o‘g‘li",
+              "location": "40.100678, 64.814670",
+              "phone": "+998886850700",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Xusharti",
+              "id": "17698762671132665"
+            }
+          ]
+        },
+        "Madaniyat": {
+          "employees": [
+            {
+              "fio": "G‘aybullaev Raxmiddin Mehriddin o‘g‘li",
+              "location": "40.014393, 64.783834",
+              "phone": "+998912531202",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Madaniyat",
+              "id": "17698762671138028"
+            }
+          ]
+        },
+        "Tavois": {
+          "employees": [
+            {
+              "fio": "Adizov Odiljon Orzi o‘g‘li",
+              "location": "40.059840, 64.826263",
+              "phone": "+998336939999",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Tavois",
+              "id": "1769876267113521"
+            }
+          ]
+        },
+        "Oqmachit": {
+          "employees": [
+            {
+              "fio": "Umarov Jonibek Abdujabbor o‘g‘li",
+              "location": "40.008467, 64.746427",
+              "phone": "+998952144131",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Oqmachit",
+              "id": "17698762671136871"
+            }
+          ]
+        },
+        "Nurafshon": {
+          "employees": [
+            {
+              "fio": "Mirsaidov Laziz Alisher o‘g‘li",
+              "location": "40.189806,64.904644",
+              "phone": "+998913389617",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Nurafshon",
+              "id": "17698762671133108"
+            }
+          ]
+        },
+        "Paxtaobod": {
+          "employees": [
+            {
+              "fio": "Shodiev Shoxrux Bunyod o‘g‘li",
+              "location": "39.992199, 64.763387",
+              "phone": "+998906371126",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Paxtaobod",
+              "id": "17698762671137338"
+            }
+          ]
+        },
+        "Konsurun": {
+          "employees": [
+            {
+              "fio": "Qurbonov Sunnatillo Ismat o‘g‘li",
+              "location": "39.933676, 64.658754",
+              "phone": "+998907173718",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Konsurun",
+              "id": "17698762671138451"
+            }
+          ]
+        },
+        "Bobod‘g‘i": {
+          "employees": [
+            {
+              "fio": "Axmedov Akbar Alisher o‘g‘li",
+              "location": "40.181801, 64.980286",
+              "phone": "+998990145624",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Bobod‘g‘i",
+              "id": "17698762671137059"
+            }
+          ]
+        },
+        "Yashnaobod": {
+          "employees": [
+            {
+              "fio": "Ibragimov Jahongir Isomiddin o‘g‘li",
+              "location": "40.028873, 64.831612",
+              "phone": "+998995022955",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Yashnaobod",
+              "id": "17698762671139452"
+            }
+          ]
+        },
+        "Azizobod": {
+          "employees": [
+            {
+              "fio": "G‘iyosov Shuxrat G‘ayrat o‘g‘li",
+              "location": "39.987033, 64.699272",
+              "phone": "+998958805787",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Azizobod",
+              "id": "17698762671134594"
+            }
+          ]
+        },
+        "Yangi Hayot": {
+          "employees": [
+            {
+              "fio": "Temirov Behruz Umid o‘g‘li",
+              "location": "39.883413, 65.059317",
+              "phone": "+998507767774",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Yangi Hayot",
+              "id": "17698762671135263"
+            }
+          ]
+        },
+        "Arabxona": {
+          "employees": [
+            {
+              "fio": "Kamolov Sarvar Ulug‘bek o‘g‘li",
+              "location": "40,011363,64,723604",
+              "phone": "+998912508822",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Arabxona",
+              "id": "17698762671131284"
+            }
+          ]
+        },
+        "Husbuddin": {
+          "employees": [
+            {
+              "fio": "Yarashev Mexriddin Komil o‘g‘li",
+              "location": "39.962553, 64.671004",
+              "phone": "+998934017510",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Husbuddin",
+              "id": "17698762671131149"
+            }
+          ]
+        },
+        "Mustaqillik": {
+          "employees": [
+            {
+              "fio": "To‘xtaev Jamshid Akbar o‘g‘li",
+              "location": "39.989152,64.719671",
+              "phone": "+998914382928",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Mustaqillik",
+              "id": "17698762671134451"
+            }
+          ]
+        },
+        "Gulzor": {
+          "employees": [
+            {
+              "fio": "To‘raev Azizbek Raxmon o‘g‘li",
+              "location": "40.036638,64.855157",
+              "phone": "+998936589610",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Gulzor",
+              "id": "17698762671138638"
+            }
+          ]
+        },
+        "Demas": {
+          "employees": [
+            {
+              "fio": "Sirojiddinov Mironshoh Ravshan o‘g‘li",
+              "location": "39.962586, 64.670979",
+              "phone": "+998900879797",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Demas",
+              "id": "17698762671137465"
+            }
+          ]
+        },
+        "Gulbog‘": {
+          "employees": [
+            {
+              "fio": "Aslonov Akobir Akbar o‘g‘li",
+              "location": "39.927335, 64.625413",
+              "phone": "+998913310298",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Gulbog‘",
+              "id": "17698762671131459"
+            }
+          ]
+        },
+        "Xumo": {
+          "employees": [
+            {
+              "fio": "Xalilov Azamat Lutfullo o‘g‘li",
+              "location": "40.158242,64.906441",
+              "phone": "+998997006900",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Xumo",
+              "id": "17698762671133492"
+            }
+          ]
+        },
+        "Xomrabot": {
+          "employees": [
+            {
+              "fio": "G‘aybullaev Farrux Islomovich ",
+              "location": "40.076845, 64.836360",
+              "phone": "+998883216676",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Xomrabot",
+              "id": "17698762671132757"
+            }
+          ]
+        },
+        "Gumbaz": {
+          "employees": [
+            {
+              "fio": "Turobov Farxod Faxriddin o‘g‘li",
+              "location": "40.057728,64.806102",
+              "phone": "+998906191719",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Gumbaz",
+              "id": "17698762671135219"
+            }
+          ]
+        },
+        "Hafqoriyon": {
+          "employees": [
+            {
+              "fio": "Narzullaev Yorqin To‘lqinovich ",
+              "location": "39.991346, 64.750785",
+              "phone": "+998900898814",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Hafqoriyon",
+              "id": "17698762671135900"
+            }
+          ]
+        },
+        "Bo‘ston": {
+          "employees": [
+            {
+              "fio": "Shukurullaev Rustamjon Zohid o‘g‘li",
+              "location": "40.067637, 64.814030",
+              "phone": "+998907321114",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Bo‘ston",
+              "id": "17698762671131811"
+            }
+          ]
+        },
+        "Sheykhon": {
+          "employees": [
+            {
+              "fio": "Sayfiev Farhod Nasullaevich ",
+              "location": "39.971083,64.733069",
+              "phone": "+998919917878",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Sheykhon",
+              "id": "17698762671138576"
+            }
+          ]
+        },
+        "Toshmachit": {
+          "employees": [
+            {
+              "fio": "Davronov Davlat Doniyor o‘g‘li",
+              "location": "40.033440, 64.760906",
+              "phone": "+998913377722",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Toshmachit",
+              "id": "17698762671131385"
+            }
+          ]
+        },
+        "O‘rtaqo‘rg‘on": {
+          "employees": [
+            {
+              "fio": "Odilov Otabek Orif o‘g‘li",
+              "location": "40.177774, 64.921506",
+              "phone": "+998913083242",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "O‘rtaqo‘rg‘on",
+              "id": "1769876267113583"
+            }
+          ]
+        },
+        "Vang‘ozi": {
+          "employees": [
+            {
+              "fio": "Fayzullaev Erkin Yorqin o‘g‘li",
+              "location": "40.026827, 64.763682",
+              "phone": "+998913388887",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Vang‘ozi",
+              "id": "17698762671133242"
+            }
+          ]
+        },
+        "Oqrabot": {
+          "employees": [
+            {
+              "fio": "Turobov Joxongir Yunus o‘g‘li",
+              "location": "40.178625, 64.955786",
+              "phone": "+998905017454",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Oqrabot",
+              "id": "17698762671131296"
+            }
+          ]
+        },
+        "Oboddiyor": {
+          "employees": [
+            {
+              "fio": "Eshonqulov Doston Hidoyat o‘g‘li",
+              "location": "40.110588, 64.825838",
+              "phone": "+998972835444",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Oboddiyor",
+              "id": "17698762671136877"
+            }
+          ]
+        },
+        "Sofiyon": {
+          "employees": [
+            {
+              "fio": "Murodov Og‘abek Yo‘ldosh o‘g‘li",
+              "location": "40.065181, 64.803381",
+              "phone": "+998907315151",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Sofiyon",
+              "id": "17698762671132078"
+            }
+          ]
+        },
+        "Zarmetan": {
+          "employees": [
+            {
+              "fio": "Hamroev Akmal Hakimovich ",
+              "location": "39.993231, 64.698630",
+              "phone": "+998917788484",
+              "province": "Navoiy viloyati",
+              "district": "Qiziltepa tumani",
+              "neighborhood": "Zarmetan",
+              "id": "17698762671138093"
+            }
+          ]
+        }
+      }
+    },
+    "Navbahor tumani": {
+      "neighborhoods": {
+        "Yangi Obod": {
+          "employees": [
+            {
+              "fio": "Rasulov Xamdamjon Xusniddin o‘g‘li",
+              "location": "40.235886,65.274616",
+              "phone": "+998999484945",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Yangi Obod",
+              "id": "17698762671134434"
+            }
+          ]
+        },
+        "Keskanterak": {
+          "employees": [
+            {
+              "fio": "Bahriddinov Nodirbek Nuralievich ",
+              "location": "40.246833,65.225701",
+              "phone": "+998952770233",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Keskanterak",
+              "id": "1769876267113405"
+            }
+          ]
+        },
+        "O‘zbekiston": {
+          "employees": [
+            {
+              "fio": "Xolbo‘taev Shokir Xakimovich ",
+              "location": "40.202599, 65.368298",
+              "phone": "+998930880376",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "O‘zbekiston",
+              "id": "17698762671139405"
+            }
+          ]
+        },
+        "Oq Oltin": {
+          "employees": [
+            {
+              "fio": "Raximov Ortiqjon MAnsur o‘g‘li",
+              "location": "40.235886,65.274613",
+              "phone": "+998952770236",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Oq Oltin",
+              "id": "17698762671139610"
+            }
+          ]
+        },
+        "Mehnat": {
+          "employees": [
+            {
+              "fio": "Temirov Nodir Abduraupovich ",
+              "location": "40.194424, 65.452401",
+              "phone": "+998952770247",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Mehnat",
+              "id": "17698762671135255"
+            }
+          ]
+        },
+        "Sovungar": {
+          "employees": [
+            {
+              "fio": "Islomov Izzat Narzullo o‘g‘li",
+              "location": "40.186762, 65.186896",
+              "phone": "+998930880368",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Sovungar",
+              "id": "17698762671139629"
+            }
+          ]
+        },
+        "Xashman": {
+          "employees": [
+            {
+              "fio": "Qilichev Akbar Jamshid o‘g‘li",
+              "location": "40.169798,65.152629",
+              "phone": "+998970862858",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Xashman",
+              "id": "17698762671131477"
+            }
+          ]
+        },
+        "Arabxona": {
+          "employees": [
+            {
+              "fio": "Mardonqulov Fayozjon Aminjon o‘g‘li",
+              "location": "40.200250, 65.287938",
+              "phone": "+998943773255",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Arabxona",
+              "id": "17698762671131864"
+            }
+          ]
+        },
+        "Toshrabot": {
+          "employees": [
+            {
+              "fio": "Barnoev Islombek Azamat o‘g‘li",
+              "location": "40.211701,65.401711",
+              "phone": "+998997508595",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Toshrabot",
+              "id": "1769876267113869"
+            }
+          ]
+        },
+        "Chorvoqguzar": {
+          "employees": [
+            {
+              "fio": "Eshqulova Gulhayo Mustafoevna ",
+              "location": "40.195908,65.232034",
+              "phone": "+998952770240",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Chorvoqguzar",
+              "id": "17698762671134685"
+            }
+          ]
+        },
+        "Qiziloy": {
+          "employees": [
+            {
+              "fio": "Tolipova Shaxzoda Akbar kizi",
+              "location": "40.243050,65.254539",
+              "phone": "+998931580098",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Qiziloy",
+              "id": "17698762671132272"
+            }
+          ]
+        },
+        "Yuqori Beshrabot": {
+          "employees": [
+            {
+              "fio": "Axtamova Elmira Umirzok qizi",
+              "location": "40.236009, 65.291596",
+              "phone": "+998932773913",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Yuqori Beshrabot",
+              "id": "17698762671131737"
+            }
+          ]
+        },
+        "Xalovattepa": {
+          "employees": [
+            {
+              "fio": "Sharopov Ulug‘bek Nematulloyivich ",
+              "location": "40.207810,65.402622",
+              "phone": "+998997513411",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Xalovattepa",
+              "id": "17698762671138314"
+            }
+          ]
+        },
+        "Beshrabot": {
+          "employees": [
+            {
+              "fio": "To‘raev Akbar G‘anisher o‘g‘li",
+              "location": "40.220922, 65.311869",
+              "phone": "+998930880363",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Beshrabot",
+              "id": "17698762671135422"
+            }
+          ]
+        },
+        "Saroy": {
+          "employees": [
+            {
+              "fio": "Raxmatov Sayyotjon Sharif o‘g‘li",
+              "location": "40.186627,65.181755",
+              "phone": "+998997579553",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Saroy",
+              "id": "17698762671135677"
+            }
+          ]
+        },
+        "Qiziltepa": {
+          "employees": [
+            {
+              "fio": "Karimov Umidjon Farxod o‘g‘li",
+              "location": "40.187573, 65.542983",
+              "phone": "+998952770241",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Qiziltepa",
+              "id": "17698762671139527"
+            }
+          ]
+        },
+        "Qorajon": {
+          "employees": [
+            {
+              "fio": "Shodiqulov Talantjon Mahmudjon o‘g‘li",
+              "location": "40.230801,65.200722",
+              "phone": "+998930880365",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Qorajon",
+              "id": "17698762671134154"
+            }
+          ]
+        },
+        "Yosh Kuch": {
+          "employees": [
+            {
+              "fio": "Xoliqov Aktam Olimovich ",
+              "location": "40.181910, 65.515465",
+              "phone": "+998952770258",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Yosh Kuch",
+              "id": "17698762671135221"
+            }
+          ]
+        },
+        "Armijon": {
+          "employees": [
+            {
+              "fio": "Bobnazarov Maruf Yusuf o‘g‘li",
+              "location": "40.172100,65.128502",
+              "phone": "+998930878763",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Armijon",
+              "id": "17698762671132714"
+            }
+          ]
+        },
+        "Yangi-Kuch": {
+          "employees": [
+            {
+              "fio": "Soliev Akbarjon Norqulovich ",
+              "location": "40.176396, 65.570386",
+              "phone": "+998952770250",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Yangi-Kuch",
+              "id": "17698762671136068"
+            }
+          ]
+        },
+        "Burqut": {
+          "employees": [
+            {
+              "fio": "Maxmudov Mansur Rustamovich ",
+              "location": "40.224450, 65.328218",
+              "phone": "+998952770251",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Burqut",
+              "id": "17698762671131758"
+            }
+          ]
+        },
+        "G‘ujbog‘tepa": {
+          "employees": [
+            {
+              "fio": "Karimov Jasur G‘ulom o‘g‘li",
+              "location": "40.206258,65.359410",
+              "phone": "+998997379303",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "G‘ujbog‘tepa",
+              "id": "17698762671136608"
+            }
+          ]
+        },
+        "Arabsaroy": {
+          "employees": [
+            {
+              "fio": "Badirov Jo‘rabek Sultonovich ",
+              "location": "40.188502, 65.180568",
+              "phone": "+998930880370",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Arabsaroy",
+              "id": "1769876267113522"
+            }
+          ]
+        },
+        "Yangi Hayot": {
+          "employees": [
+            {
+              "fio": "Mahmudov Sultonbek Yusufjonovich ",
+              "location": "40.245758, 65.229545",
+              "phone": "+998952770255",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Yangi Hayot",
+              "id": "17698762671135655"
+            }
+          ]
+        },
+        "Navkar": {
+          "employees": [
+            {
+              "fio": "Dilshodov Bexzod Dilshod o‘g‘li",
+              "location": "40.190384,65.245833",
+              "phone": "+998930880375",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Navkar",
+              "id": "17698762671134013"
+            }
+          ]
+        },
+        "Karvon": {
+          "employees": [
+            {
+              "fio": "Odilov Akbar Akram o‘g‘li",
+              "location": "40.176737, 65.202650",
+              "phone": "+998930880369",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Karvon",
+              "id": "17698762671131955"
+            }
+          ]
+        },
+        "Qizilrabot": {
+          "employees": [
+            {
+              "fio": "Pardaev Dostonjon Azizjon o‘g‘li",
+              "location": "40.167413, 65.600245",
+              "phone": "+998952774466",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Qizilrabot",
+              "id": "17698762671132427"
+            }
+          ]
+        },
+        "Guliston": {
+          "employees": [
+            {
+              "fio": "Yuldashov G‘iyos Xasanovich ",
+              "location": "40.261951, 65.193891",
+              "phone": "+998930880364",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Guliston",
+              "id": "17698762671134200"
+            }
+          ]
+        },
+        "Uch Tut": {
+          "employees": [
+            {
+              "fio": "Quvondiqov O‘lmasbek Hamit o‘g‘li",
+              "location": "40.191699, 65.491078",
+              "phone": "+998952770259",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Uch Tut",
+              "id": "17698762671134305"
+            }
+          ]
+        },
+        "Qalqon Ota": {
+          "employees": [
+            {
+              "fio": "Boboqulov Dilshod Sheramat o‘g‘li",
+              "location": "40.212469,65.392117",
+              "phone": "+998952770243",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Qalqon Ota",
+              "id": "17698762671137095"
+            }
+          ]
+        },
+        "Qorovultepa": {
+          "employees": [
+            {
+              "fio": "Komilov Shahzodjon Baxriddin o‘g‘li",
+              "location": "40.182737, 65.362388",
+              "phone": "+998970936747",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Qorovultepa",
+              "id": "17698762671131553"
+            }
+          ]
+        },
+        "Sarbazor": {
+          "employees": [
+            {
+              "fio": "Nematov Soxib Sobir o‘g‘li",
+              "location": "40.188653,65.240279",
+              "phone": "+998997553664",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Sarbazor",
+              "id": "17698762671139962"
+            }
+          ]
+        },
+        "Ko‘hron": {
+          "employees": [
+            {
+              "fio": "Islomov Shahboz To‘lqin o‘g‘li",
+              "location": "40.224581,65.297520",
+              "phone": "+998999479701",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Ko‘hron",
+              "id": "17698762671132851"
+            }
+          ]
+        },
+        "Yaltirobod": {
+          "employees": [
+            {
+              "fio": "Xudoyarov Dilmuhammad Sobirovich ",
+              "location": "40,143581,65.595647",
+              "phone": "+998997598906",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Yaltirobod",
+              "id": "17698762671139459"
+            }
+          ]
+        },
+        "Paxtakor": {
+          "employees": [
+            {
+              "fio": "Xudoyqulov Olimjon Odilovich ",
+              "location": "40.174839,65.299525",
+              "phone": "+998952770253",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Paxtakor",
+              "id": "17698762671132970"
+            }
+          ]
+        },
+        "Yangi Yo‘l": {
+          "employees": [
+            {
+              "fio": "Karimov Farrux Norqulovich ",
+              "location": "40.197775, 65.332085",
+              "phone": "+998952770256",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Yangi Yo‘l",
+              "id": "1769876267113881"
+            }
+          ]
+        },
+        "Kelachi": {
+          "employees": [
+            {
+              "fio": "Sharipov Sardor Fahriddin o‘g‘li",
+              "location": "40.228809,65.302096",
+              "phone": "+998952770231",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Kelachi",
+              "id": "17698762671134249"
+            }
+          ]
+        },
+        "Navbahor": {
+          "employees": [
+            {
+              "fio": "Otamurodov Laziz Bobomurotovich ",
+              "location": "40.216233,65.337005",
+              "phone": "+998952770254",
+              "province": "Navoiy viloyati",
+              "district": "Navbahor tumani",
+              "neighborhood": "Navbahor",
+              "id": "17698762671135940"
+            }
+          ]
+        }
+      }
+    },
+    "Nurota tumani": {
+      "neighborhoods": {
+        "Tinchlik": {
+          "employees": [
+            {
+              "fio": "Hoshimov Nursulton Shukur o‘g‘li",
+              "location": "40.727518, 66.106910",
+              "phone": "+998943890925",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Tinchlik",
+              "id": "17698762671135282"
+            }
+          ]
+        },
+        "Bo‘diq": {
+          "employees": [
+            {
+              "fio": "Asatov Timurbek Suratjon o‘g‘li",
+              "location": "40.567062, 65.687842",
+              "phone": "+998992218745",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Bo‘diq",
+              "id": "17698762671132372"
+            }
+          ]
+        },
+        "Kattasoy": {
+          "employees": [
+            {
+              "fio": "Mirzoev Hayot Murodovich ",
+              "location": "40.669704, 66.580746",
+              "phone": "+998997813712",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Kattasoy",
+              "id": "17698762671131320"
+            }
+          ]
+        },
+        "Sentob": {
+          "employees": [
+            {
+              "fio": "Maqsudov Ilyos Mustafoqulovich ",
+              "location": "40.619639, 66.674781",
+              "phone": "+998884557468",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Sentob",
+              "id": "17698762671134403"
+            }
+          ]
+        },
+        "Yangiturmush": {
+          "employees": [
+            {
+              "fio": "Buranov Rashid Sadullaevich ",
+              "location": "40.496660, 66.164877",
+              "phone": "+998936692485",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Yangiturmush",
+              "id": "17698762671132734"
+            }
+          ]
+        },
+        "Mustaqillik": {
+          "employees": [
+            {
+              "fio": "Amonov Bobir Nasilloevich ",
+              "location": "40.575983, 65.698517",
+              "phone": "+998994148791",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Mustaqillik",
+              "id": "17698762671137357"
+            }
+          ]
+        },
+        "Nurfakhr": {
+          "employees": [
+            {
+              "fio": "Qudratilloev Asliddin Shavkatilloevich ",
+              "location": "40.550115, 65.715179",
+              "phone": "+998994148785",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Nurfakhr",
+              "id": "17698762671136307"
+            }
+          ]
+        },
+        "Yangi Hayot": {
+          "employees": [
+            {
+              "fio": "Toshjo‘raev Zavqiddin Rahmat o‘g‘li",
+              "location": "40.568021,65.763041",
+              "phone": "+998994148776",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Yangi Hayot",
+              "id": "17698762671132532"
+            }
+          ]
+        },
+        "Bo‘ston": {
+          "employees": [
+            {
+              "fio": "Shirinov Jasur To‘ramurodovich ",
+              "location": "40.367327, 66.162207",
+              "phone": "+998940064046",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Bo‘ston",
+              "id": "17698762671134992"
+            }
+          ]
+        },
+        "G‘afur G‘ulom": {
+          "employees": [
+            {
+              "fio": "Hakimqulov Sherzod Obloqulovich ",
+              "location": "40.551806, 65.697462",
+              "phone": "+998992218748",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "G‘afur G‘ulom",
+              "id": "17698762671132374"
+            }
+          ]
+        },
+        "Mirishkor": {
+          "employees": [
+            {
+              "fio": "Ro‘ziboev Furqat Xoliq o‘g‘li",
+              "location": "40.557165, 65.697408",
+              "phone": "+998994148781",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Mirishkor",
+              "id": "17698762671138473"
+            }
+          ]
+        },
+        "Ibn Sino": {
+          "employees": [
+            {
+              "fio": "Rasulov Jonibek Furqatovich ",
+              "location": "40.560657, 65.709526",
+              "phone": "+998994148775",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Ibn Sino",
+              "id": "17698762671134865"
+            }
+          ]
+        },
+        "Saydato": {
+          "employees": [
+            {
+              "fio": "Sirochev Sirojiddin Sharofitdinovich ",
+              "location": "40.560961, 65.681317",
+              "phone": "+998934630202",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Saydato",
+              "id": "17698762671139080"
+            }
+          ]
+        },
+        "Istiqlol": {
+          "employees": [
+            {
+              "fio": "Pardaboev Mamanazar Pardaboy o‘g‘li",
+              "location": "40.513426, 66.122506",
+              "phone": "+998994148788",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Istiqlol",
+              "id": "17698762671138419"
+            }
+          ]
+        },
+        "Temirqovuq": {
+          "employees": [
+            {
+              "fio": "Boboev Bobobek Irezqul o‘g‘li",
+              "location": "40.728900, 66.408673",
+              "phone": "+998997790966",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Temirqovuq",
+              "id": "1769876267113556"
+            }
+          ]
+        },
+        "Nurobod": {
+          "employees": [
+            {
+              "fio": "Ro‘ziqulov Nurali Shavkatovich ",
+              "location": "40.574618, 65.716569",
+              "phone": "+998880680404",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Nurobod",
+              "id": "17698762671138809"
+            }
+          ]
+        },
+        "Alisher Navoiy": {
+          "employees": [
+            {
+              "fio": "Ibroximov Aminjon Aslamovich ",
+              "location": "40.558668, 65.688337",
+              "phone": "+998973655656",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Alisher Navoiy",
+              "id": "17698762671131586"
+            }
+          ]
+        },
+        "Avazsoy": {
+          "employees": [
+            {
+              "fio": "Bo‘riev Ravshan G‘ulom o‘g‘li",
+              "location": "40.381922,65.707340",
+              "phone": "+998994148773",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Avazsoy",
+              "id": "17698762671133502"
+            }
+          ]
+        },
+        "Suvliq": {
+          "employees": [
+            {
+              "fio": "Tursinmuratov Jasur Alim o‘g‘li",
+              "location": "40.668616, 66.239546",
+              "phone": "+998940964000",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Suvliq",
+              "id": "17698762671136858"
+            }
+          ]
+        },
+        "Jarma": {
+          "employees": [
+            {
+              "fio": "Qambarov Mirzohid Shuhrat o‘g‘li",
+              "location": "40.544619, 66.022976",
+              "phone": "+998942289795",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Jarma",
+              "id": "17698762671132843"
+            }
+          ]
+        },
+        "Oqmachit": {
+          "employees": [
+            {
+              "fio": "Bahromov Muhammadqul Muzaffar o‘g‘li",
+              "location": "40.565913, 65.675762",
+              "phone": "+998933151994",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Oqmachit",
+              "id": "17698762671137342"
+            }
+          ]
+        },
+        "Amir Temur": {
+          "employees": [
+            {
+              "fio": "Axatov Elyor Husenovich ",
+              "location": "40.595035 65.710788",
+              "phone": "+998994148774",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Amir Temur",
+              "id": "17698762671139531"
+            }
+          ]
+        },
+        "Qizilcha": {
+          "employees": [
+            {
+              "fio": "Eshpo‘latov Firdavs Erali o‘g‘li",
+              "location": "40.727466,66.112077",
+              "phone": "+998992218746",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Qizilcha",
+              "id": "17698762671136546"
+            }
+          ]
+        },
+        "Dehibaland": {
+          "employees": [
+            {
+              "fio": "Jabborov Mexriddin Murtazoevich ",
+              "location": "40.508008, 65.568126",
+              "phone": "+998994148772",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Dehibaland",
+              "id": "17698762671139358"
+            }
+          ]
+        },
+        "Qadoq": {
+          "employees": [
+            {
+              "fio": "Mahmudov Xurshid Abdullo o‘g‘li",
+              "location": "40.391134,66.137920",
+              "phone": "+998953290098",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Qadoq",
+              "id": "17698762671137589"
+            }
+          ]
+        },
+        "Chuya": {
+          "employees": [
+            {
+              "fio": "Tojimurodov Shoxrux Uralmurod o‘g‘li",
+              "location": "40.451946, 66.046214",
+              "phone": "+998942526212",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Chuya",
+              "id": "1769876267113345"
+            }
+          ]
+        },
+        "Eshon Sudur": {
+          "employees": [
+            {
+              "fio": "Rahimov Bektosh Hasanbekovich ",
+              "location": "40.567871, 65.698403",
+              "phone": "+998995072020",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Eshon Sudur",
+              "id": "17698762671135236"
+            }
+          ]
+        },
+        "Orasoy": {
+          "employees": [
+            {
+              "fio": "Temirov Zavqiddin Xolmurodovich ",
+              "location": "40.468468, 65.594855",
+              "phone": "+998994148771",
+              "province": "Navoiy viloyati",
+              "district": "Nurota tumani",
+              "neighborhood": "Orasoy",
+              "id": "17698762671136313"
+            }
+          ]
+        }
+      }
+    },
+    "Uchquduq tumani": {
+      "neighborhoods": {
+        "Altintau": {
+          "employees": [
+            {
+              "fio": "  ",
+              "location": "42.539206, 63.298003",
+              "phone": "+998",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Altintau",
+              "id": "17698762671133992"
+            }
+          ]
+        },
+        "Bozdun": {
+          "employees": [
+            {
+              "fio": "  ",
+              "location": "42.497263, 63.773571",
+              "phone": "+998",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Bozdun",
+              "id": "17698762671135982"
+            }
+          ]
+        },
+        "Uzunquduq": {
+          "employees": [
+            {
+              "fio": "Serikbaeva Roza  ",
+              "location": "41.088484, 63.223869",
+              "phone": "+998949930187",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Uzunquduq",
+              "id": "17698762671132314"
+            }
+          ]
+        },
+        "Yo‘lchilar": {
+          "employees": [
+            {
+              "fio": "Irnazarova Anora  ",
+              "location": "42.170513, 63.583864",
+              "phone": "+998991569303",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Yo‘lchilar",
+              "id": "17698762671131590"
+            }
+          ]
+        },
+        "Ko‘kpatas": {
+          "employees": [
+            {
+              "fio": "Menlibaeva Gauxar  ",
+              "location": "42.225051, 63.895702",
+              "phone": "+998993830992",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Ko‘kpatas",
+              "id": "17698762671132360"
+            }
+          ]
+        },
+        "Iftixor": {
+          "employees": [
+            {
+              "fio": "Nurmanova Marxabo  ",
+              "location": "42.149655, 63.573901",
+              "phone": "+998942923200",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Iftixor",
+              "id": "17698762671132415"
+            }
+          ]
+        },
+        "Ko‘kayaz": {
+          "employees": [
+            {
+              "fio": "Toshmamatov Sharif  ",
+              "location": "43.455792, 64.170671",
+              "phone": "+998993612469",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Ko‘kayaz",
+              "id": "1769876267113988"
+            }
+          ]
+        },
+        "Shalkhar": {
+          "employees": [
+            {
+              "fio": "Menlibaev Toribek  ",
+              "location": "42.115228, 63.654949",
+              "phone": "+998990591095",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Shalkhar",
+              "id": "17698762671132835"
+            }
+          ]
+        },
+        "Do‘stlik": {
+          "employees": [
+            {
+              "fio": "Ravshanov Rustam  ",
+              "location": "42.151050, 63.554436",
+              "phone": "+998995555461",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Do‘stlik",
+              "id": "17698762671137999"
+            }
+          ]
+        },
+        "Abay": {
+          "employees": [
+            {
+              "fio": "Sevdiyor Vassiev ",
+              "location": "42.158716, 63.574932",
+              "phone": "+998972981313",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Abay",
+              "id": "17698762671135567"
+            }
+          ]
+        },
+        "Aytim": {
+          "employees": [
+            {
+              "fio": "Xamraev Axror  ",
+              "location": "42.160855, 63.558798",
+              "phone": "+998942224999",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Aytim",
+              "id": "17698762671132586"
+            }
+          ]
+        },
+        "Mingbuloq": {
+          "employees": [
+            {
+              "fio": "Saduaxasov Nurqasim  ",
+              "location": "42.254338, 62.860336",
+              "phone": "+998942251440",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Mingbuloq",
+              "id": "1769876267113102"
+            }
+          ]
+        },
+        "Mustaqillik": {
+          "employees": [
+            {
+              "fio": "Bekpo‘latov Sobitjon  ",
+              "location": "42.156170, 63.554539",
+              "phone": "+998990710812",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Mustaqillik",
+              "id": "17698762671133374"
+            }
+          ]
+        },
+        "Navoiy": {
+          "employees": [
+            {
+              "fio": "Xazratov Farrux  ",
+              "location": "42.152074, 63.569033",
+              "phone": "+998993839707",
+              "province": "Navoiy viloyati",
+              "district": "Uchquduq tumani",
+              "neighborhood": "Navoiy",
+              "id": "17698762671132684"
+            }
+          ]
+        }
+      }
+    },
+    "Tomdi tumani": {
+      "neighborhoods": {
+        "Keregetov": {
+          "employees": [
+            {
+              "fio": "Alimkulov Arman Serik uli",
+              "location": "42.019699, 65.340460",
+              "phone": "+998333933304",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Keregetov",
+              "id": "17698762671139373"
+            }
+          ]
+        },
+        "Ayakquduq": {
+          "employees": [
+            {
+              "fio": "Djapbarov Arken Erikovich ",
+              "location": "41.203169, 65.202299",
+              "phone": "+998934343091",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Ayakquduq",
+              "id": "1769876267113631"
+            }
+          ]
+        },
+        "Aqtov": {
+          "employees": [
+            {
+              "fio": "Seytmuratov Oljas Alipbekovich ",
+              "location": "41.732168, 64.565313",
+              "phone": "+998933181801",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Aqtov",
+              "id": "17698762671134900"
+            }
+          ]
+        },
+        "Tomdibuloq": {
+          "employees": [
+            {
+              "fio": "Abdraxmanov Murat Shalkarbaevich ",
+              "location": "41.750201,64.623767",
+              "phone": "+998946462600",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Tomdibuloq",
+              "id": "17698762671134860"
+            }
+          ]
+        },
+        "Shieli": {
+          "employees": [
+            {
+              "fio": "Xaydarov Shaymerden Muxammedjanovich ",
+              "location": "42.109530, 65.841499",
+              "phone": "+998992331011",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Shieli",
+              "id": "17698762671139992"
+            }
+          ]
+        },
+        "Sharq": {
+          "employees": [
+            {
+              "fio": "Joldasov Seri Jalgasovich ",
+              "location": "41.540047, 64.140967",
+              "phone": "+998997009681",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Sharq",
+              "id": "17698762671132918"
+            }
+          ]
+        },
+        "Suketti": {
+          "employees": [
+            {
+              "fio": "Alikulov Meyrjan Alimovich ",
+              "location": "41.976348, 65.001213",
+              "phone": "+998994141604",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Suketti",
+              "id": "17698762671137736"
+            }
+          ]
+        },
+        "Keriz": {
+          "employees": [
+            {
+              "fio": "Karibaev Serjan Kudaybergenovich ",
+              "location": "41.998505, 65.234243",
+              "phone": "+998995151323",
+              "province": "Navoiy viloyati",
+              "district": "Tomdi tumani",
+              "neighborhood": "Keriz",
+              "id": "1769876267113364"
+            }
+          ]
+        }
+      }
+    },
+    "Xatirchi tumani": {
+      "neighborhoods": {
+        "Tasmachi": {
+          "employees": [
+            {
+              "fio": "  ",
+              "location": "40.052469, 66.091183",
+              "phone": "+998",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Tasmachi",
+              "id": "17698762671134109"
+            }
+          ]
+        },
+        "Xo‘jaqo‘rg‘on": {
+          "employees": [
+            {
+              "fio": "  ",
+              "location": "40.065594, 65.998924",
+              "phone": "+998",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Xo‘jaqo‘rg‘on",
+              "id": "17698762671132882"
+            }
+          ]
+        },
+        "Kuksaroy": {
+          "employees": [
+            {
+              "fio": "  ",
+              "location": "40.157466, 65.815401",
+              "phone": "+998",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Kuksaroy",
+              "id": "17698762671137866"
+            }
+          ]
+        },
+        "Sangijuman": {
+          "employees": [
+            {
+              "fio": "Rizaqulov Baxodir Apsayitovich ",
+              "location": "40.266861, 66.120333",
+              "phone": "+998995382188",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Sangijuman",
+              "id": "1769876267113728"
+            }
+          ]
+        },
+        "Damariq1": {
+          "employees": [
+            {
+              "fio": "Ruziqulov Fayyoz Akbar o‘g‘li",
+              "location": "40.021208, 65.959067",
+              "phone": "+998939538555",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Damariq1",
+              "id": "1769876267113672"
+            }
+          ]
+        },
+        "Jaloyir": {
+          "employees": [
+            {
+              "fio": "Madatov Sardor Shuxrat o‘g‘li",
+              "location": "40.084453, 65.873923",
+              "phone": "+998943739101",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Jaloyir",
+              "id": "17698762671131872"
+            }
+          ]
+        },
+        "Qoracha": {
+          "employees": [
+            {
+              "fio": "Boboqulova Madina Mirzohit qizi",
+              "location": "40.085022, 65.970553",
+              "phone": "+998936434772",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Qoracha",
+              "id": "17698762671133033"
+            }
+          ]
+        },
+        "Istiqlol": {
+          "employees": [
+            {
+              "fio": "Tursunov Husan Normurod o‘g‘li",
+              "location": "40.097079, 65.769558",
+              "phone": "+998942273197",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Istiqlol",
+              "id": "17698762671137749"
+            }
+          ]
+        },
+        "Dehqonobod": {
+          "employees": [
+            {
+              "fio": " Rasulov Xutshid Xolmuminovich",
+              "location": "40.079275, 65.908687",
+              "phone": "+998943760405",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Dehqonobod",
+              "id": "17698762671134624"
+            }
+          ]
+        },
+        "Xujaqulobod": {
+          "employees": [
+            {
+              "fio": "Begdullaev Bektimir Begdulla o‘g‘li",
+              "location": "40.099199,65.790272",
+              "phone": "+998936844435",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Xujaqulobod",
+              "id": "17698762671133790"
+            }
+          ]
+        },
+        "Bog‘chakalon": {
+          "employees": [
+            {
+              "fio": "Ergashev Ulug‘bek Mustafaevich ",
+              "location": "40.099337, 65.718158",
+              "phone": "+998942599959",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Bog‘chakalon",
+              "id": "17698762671134946"
+            }
+          ]
+        },
+        "Navbahor": {
+          "employees": [
+            {
+              "fio": "Karimov Shoxijaxon Akmal o‘g‘li",
+              "location": "40.031662, 65.973046",
+              "phone": "+998942516400",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Navbahor",
+              "id": "17698762671138590"
+            }
+          ]
+        },
+        "Oltinsoy": {
+          "employees": [
+            {
+              "fio": "Xasanov Zafar Sunnatillaevich ",
+              "location": "40.167189, 66.014094",
+              "phone": "+998993032789",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Oltinsoy",
+              "id": "1769876267113116"
+            }
+          ]
+        },
+        "Fidokor": {
+          "employees": [
+            {
+              "fio": "Qarshiev Ruslan Toshtemirovich ",
+              "location": "40.088133, 65.852307",
+              "phone": "+998943808050",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Fidokor",
+              "id": "17698762671135714"
+            }
+          ]
+        },
+        "Samarqand": {
+          "employees": [
+            {
+              "fio": "Oydinov Abdulaziz Shuhrat o‘g‘li",
+              "location": "40.031603, 65.957982",
+              "phone": "+998338790007",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Samarqand",
+              "id": "17698762671136081"
+            }
+          ]
+        },
+        "Toshquloq": {
+          "employees": [
+            {
+              "fio": "Sobirov Jamshid Alisherovich ",
+              "location": "40.097554, 65.783308",
+              "phone": "+998933186331",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Toshquloq",
+              "id": "17698762671136290"
+            }
+          ]
+        },
+        "Mustaqillik": {
+          "employees": [
+            {
+              "fio": "Vohidov Xolmirza Hamidullo o‘g‘li",
+              "location": "40.043319, 65.954814",
+              "phone": "+998880330126",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Mustaqillik",
+              "id": "17698762671131463"
+            }
+          ]
+        },
+        "Bo‘g‘irdoq": {
+          "employees": [
+            {
+              "fio": "Ismatov Jaxongir Juraqul o‘g‘li",
+              "location": "40.050948, 66.023643",
+              "phone": "+998946110007",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Bo‘g‘irdoq",
+              "id": "17698762671136428"
+            }
+          ]
+        },
+        "Bunyodkor": {
+          "employees": [
+            {
+              "fio": "Nishonov Dadaxon Muxtor o‘g‘li",
+              "location": "40.077149, 65.840089",
+              "phone": "+998942228586",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Bunyodkor",
+              "id": "17698762671133273"
+            }
+          ]
+        },
+        "Qo‘rg‘oncha": {
+          "employees": [
+            {
+              "fio": "Tursunov Davronbek Toshturdi o‘g‘li",
+              "location": "40.037566, 65.858680",
+              "phone": "+998934326633",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Qo‘rg‘oncha",
+              "id": "17698762671131604"
+            }
+          ]
+        },
+        "Oltinobod": {
+          "employees": [
+            {
+              "fio": "Xushvaqov Sanjar Amirdn o‘g‘li",
+              "location": "40.066083, 66.118500",
+              "phone": "+998997424207",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Oltinobod",
+              "id": "17698762671134069"
+            }
+          ]
+        },
+        "A.Navoiy": {
+          "employees": [
+            {
+              "fio": "Murodov Valijoni Hamzaevich ",
+              "location": "40.077204, 65.999109",
+              "phone": "+998946482300",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "A.Navoiy",
+              "id": "17698762671132210"
+            }
+          ]
+        },
+        "Baxshijar": {
+          "employees": [
+            {
+              "fio": "Farmonov Ulug‘bek Raxmat o‘g‘li",
+              "location": "40.198955, 66.034329",
+              "phone": "+998997498872",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Baxshijar",
+              "id": "1769876267113703"
+            }
+          ]
+        },
+        "Bog‘ishamol": {
+          "employees": [
+            {
+              "fio": "Ibodullaev Furqat Dilshod o‘g‘li",
+              "location": "40.065128, 65.931788",
+              "phone": "+998942441060",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Bog‘ishamol",
+              "id": "176987626711360"
+            }
+          ]
+        },
+        "Yangi": {
+          "employees": [
+            {
+              "fio": "Maxmudov Marufjon G‘aybullo o‘g‘li",
+              "location": "40.055777, 66.017887",
+              "phone": "+998912543554",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Yangi",
+              "id": "1769876267113700"
+            }
+          ]
+        },
+        "Qucchi": {
+          "employees": [
+            {
+              "fio": "Ro‘ziev Baxtiyorjon Umirqul o‘g‘li",
+              "location": "40.086099, 65.972626",
+              "phone": "+998942523242",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Qucchi",
+              "id": "17698762671136123"
+            }
+          ]
+        },
+        "Galabek": {
+          "employees": [
+            {
+              "fio": "Shomurodov Husan Nurali o‘g‘li",
+              "location": "40.078652,65.907607",
+              "phone": "+998943727502",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Galabek",
+              "id": "17698762671137685"
+            }
+          ]
+        },
+        "Chagatoy": {
+          "employees": [
+            {
+              "fio": "Sag‘dullaev Yo‘ldosh Sherali o‘g‘li",
+              "location": "40.061367, 66.049195",
+              "phone": "+998972831444",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Chagatoy",
+              "id": "17698762671137993"
+            }
+          ]
+        },
+        "Zarafshon": {
+          "employees": [
+            {
+              "fio": "Xamrayev Temur Sobirjonovich ",
+              "location": "40.117208,65.664035",
+              "phone": "+998943749222",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Zarafshon",
+              "id": "17698762671133280"
+            }
+          ]
+        },
+        "Mirdosh": {
+          "employees": [
+            {
+              "fio": "Asatov Zafar Kaxramon ugli",
+              "location": "40.152500, 66.182203",
+              "phone": "+998997553155",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Mirdosh",
+              "id": "17698762671134250"
+            }
+          ]
+        },
+        "Parahun": {
+          "employees": [
+            {
+              "fio": "Umarova Maftuna Husan qizi",
+              "location": "40.032720, 65.966288",
+              "phone": "+998942225535",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Parahun",
+              "id": "17698762671139563"
+            }
+          ]
+        },
+        "Miyonqol": {
+          "employees": [
+            {
+              "fio": "Tuychiev Jasurbek Sherali o‘g‘li",
+              "location": "40.072671, 66.006612",
+              "phone": "+998881388882",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Miyonqol",
+              "id": "176987626711343"
+            }
+          ]
+        },
+        "Maydon": {
+          "employees": [
+            {
+              "fio": "Totliev Ilxom Uktam o‘g‘li",
+              "location": "40.253338, 66.054829",
+              "phone": "+998997565613",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Maydon",
+              "id": "17698762671132505"
+            }
+          ]
+        },
+        "Tamabaxrin": {
+          "employees": [
+            {
+              "fio": "Saidov Orif Boboqul o‘g‘li",
+              "location": "40.092855,65.736190",
+              "phone": "+998973666160",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Tamabaxrin",
+              "id": "17698762671139776"
+            }
+          ]
+        },
+        "Amir Temur": {
+          "employees": [
+            {
+              "fio": "Ochilov Sardor Yuldosh o‘g‘li",
+              "location": "40.057190, 65.876705",
+              "phone": "+998943711719",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Amir Temur",
+              "id": "17698762671138299"
+            }
+          ]
+        },
+        "Uyshun": {
+          "employees": [
+            {
+              "fio": "Railov Farxod Rashid o‘g‘li",
+              "location": "40.063005, 66.046663",
+              "phone": "+998883309200",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Uyshun",
+              "id": "17698762671135101"
+            }
+          ]
+        },
+        "Olmazor": {
+          "employees": [
+            {
+              "fio": "Ibragimov Jaloliddin Ulug‘bek o‘g‘li",
+              "location": "40.097652, 65.842261",
+              "phone": "+998942224004",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Olmazor",
+              "id": "17698762671133571"
+            }
+          ]
+        },
+        "Naiman": {
+          "employees": [
+            {
+              "fio": "Muhammadiev Anvarjon Baxriddin o‘g‘li",
+              "location": "40.092883,65.937603",
+              "phone": "+998943794497",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Naiman",
+              "id": "17698762671137538"
+            }
+          ]
+        },
+        "Novja": {
+          "employees": [
+            {
+              "fio": "Xayriev Jaloliddin Jamoliddin o‘g‘li",
+              "location": "40.096045, 65.799781",
+              "phone": "+998997501015",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Novja",
+              "id": "17698762671133921"
+            }
+          ]
+        },
+        "Avoqli": {
+          "employees": [
+            {
+              "fio": "Ahmedov Xusniddin Abdihakim o‘g‘li",
+              "location": "40.089524, 65.732859",
+              "phone": "+998937212003",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Avoqli",
+              "id": "17698762671138579"
+            }
+          ]
+        },
+        "Binokor": {
+          "employees": [
+            {
+              "fio": " Xoshimov Baxodir Sunnatovich",
+              "location": "40.045840, 65.969299",
+              "phone": "+998906208067",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Binokor",
+              "id": "17698762671136916"
+            }
+          ]
+        },
+        "Madaniyat": {
+          "employees": [
+            {
+              "fio": "Elmurodov Yunus Ramazon o‘g‘li",
+              "location": "40.054593, 65.792794",
+              "phone": "+998942562888",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Madaniyat",
+              "id": "17698762671131678"
+            }
+          ]
+        },
+        "Koriz-Arab": {
+          "employees": [
+            {
+              "fio": "Ibragimov Sarvar O‘ral o‘g‘li",
+              "location": "40.104309,65.886027",
+              "phone": "+998943773212",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Koriz-Arab",
+              "id": "17698762671138964"
+            }
+          ]
+        },
+        "Farovon": {
+          "employees": [
+            {
+              "fio": "Imomov Ulug‘bek Akbarovich ",
+              "location": "40.042660, 65.964411",
+              "phone": "+998997586536",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Farovon",
+              "id": "17698762671137273"
+            }
+          ]
+        },
+        "Xonaqa": {
+          "employees": [
+            {
+              "fio": "Shoimov Akmal Bashir o‘g‘li",
+              "location": "40.061421, 66.042667",
+              "phone": "+998958274737",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Xonaqa",
+              "id": "17698762671132263"
+            }
+          ]
+        },
+        "Changir": {
+          "employees": [
+            {
+              "fio": "Abdixoliqov Navruzjon Abdixamid o‘g‘li",
+              "location": "40.090968, 65.949991",
+              "phone": "+998942533646",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Changir",
+              "id": "17698762671139888"
+            }
+          ]
+        },
+        "Damariq": {
+          "employees": [
+            {
+              "fio": "Iskandarov Nurid Maxmutovich ",
+              "location": "40.042449, 65.988398",
+              "phone": "+998913398834",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Damariq",
+              "id": "17698762671132895"
+            }
+          ]
+        },
+        "Saroy": {
+          "employees": [
+            {
+              "fio": "Isomiddinov Sardor Shavkat o‘g‘li",
+              "location": "40.102212,65.918219",
+              "phone": "+998904466199",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Saroy",
+              "id": "17698762671135317"
+            }
+          ]
+        },
+        "Yangirabod": {
+          "employees": [
+            {
+              "fio": "Shaymanov Akmal G‘aybulla o‘g‘li",
+              "location": "40.036326, 65.957257",
+              "phone": "+998990780041",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Yangirabod",
+              "id": "17698762671134637"
+            }
+          ]
+        },
+        "Polvonota": {
+          "employees": [
+            {
+              "fio": "Hakimov Avazbek Bahodir o‘g‘li",
+              "location": "40.111081, 65.745415",
+              "phone": "+998933127755",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Polvonota",
+              "id": "17698762671133024"
+            }
+          ]
+        },
+        "Ikrom Karvon": {
+          "employees": [
+            {
+              "fio": "Kamoliddinov Fazliddin Kamoliddin o‘g‘li",
+              "location": "40.097721,65.784331",
+              "phone": "+998997314141",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Ikrom Karvon",
+              "id": "17698762671136580"
+            }
+          ]
+        },
+        "Navruz": {
+          "employees": [
+            {
+              "fio": "Murtazaev Nurtosh Sayfi o‘g‘li",
+              "location": "40.134049, 65.700489",
+              "phone": "+998943779596",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Navruz",
+              "id": "17698762671131657"
+            }
+          ]
+        },
+        "Tinchlik": {
+          "employees": [
+            {
+              "fio": "Baxronov Sobir Suyunboy o‘g‘li",
+              "location": "40.108193, 65.664653",
+              "phone": "+998936124095",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Tinchlik",
+              "id": "17698762671138727"
+            }
+          ]
+        },
+        "Oq-Oltin": {
+          "employees": [
+            {
+              "fio": "Avazov Sardor Qilich o‘g‘li",
+              "location": "40.105417, 65.860215",
+              "phone": "+998934333638",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Oq-Oltin",
+              "id": "17698762671136926"
+            }
+          ]
+        },
+        "Yangi Qurilish": {
+          "employees": [
+            {
+              "fio": "Tursunov Mirsaid Aliqulovich ",
+              "location": "40.138515, 65.670639",
+              "phone": "+998934387548",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Yangi Qurilish",
+              "id": "17698762671132100"
+            }
+          ]
+        },
+        "Uchqora": {
+          "employees": [
+            {
+              "fio": "Umirzoqov Boborahim Abdurahim o‘g‘li",
+              "location": "40.101734, 66.051042",
+              "phone": "+998973681016",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Uchqora",
+              "id": "17698762671138559"
+            }
+          ]
+        },
+        "Chinobod": {
+          "employees": [
+            {
+              "fio": "Nabiev Bekzod Alisherovich ",
+              "location": "40.037862, 65.976162",
+              "phone": "+998991760700",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Chinobod",
+              "id": "17698762671134416"
+            }
+          ]
+        },
+        "Mirishkor": {
+          "employees": [
+            {
+              "fio": "Qudratov Sherzod Istam o‘g‘li",
+              "location": "40.048054, 65.920091",
+              "phone": "+998945879998",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Mirishkor",
+              "id": "17698762671136978"
+            }
+          ]
+        },
+        "Do‘stlik": {
+          "employees": [
+            {
+              "fio": "Sanaev Obidjon Odiljon o‘g‘li",
+              "location": "40.042660, 65.964411",
+              "phone": "+998992080068",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Do‘stlik",
+              "id": "17698762671135927"
+            }
+          ]
+        },
+        "Qo‘shchinor": {
+          "employees": [
+            {
+              "fio": "Miyliev Kamoliddin Yoqub o‘g‘li",
+              "location": "40.069728, 66.030283",
+              "phone": "+998882840099",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Qo‘shchinor",
+              "id": "17698762671134614"
+            }
+          ]
+        },
+        "M.Ulug‘bek": {
+          "employees": [
+            {
+              "fio": "Mardonov Sardor Alisher o‘g‘li",
+              "location": "40.093312, 65.828212",
+              "phone": "+998883779502",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "M.Ulug‘bek",
+              "id": "17698762671137083"
+            }
+          ]
+        },
+        "Kattasoy": {
+          "employees": [
+            {
+              "fio": "Mardonov Barot Bekpulat o‘g‘li",
+              "location": "40.140230, 66.007293",
+              "phone": "+998886410398",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Kattasoy",
+              "id": "17698762671139130"
+            }
+          ]
+        },
+        "Uchtepa": {
+          "employees": [
+            {
+              "fio": "Mamadiyorov Asliddin Xudoyqulovich ",
+              "location": "40.037566, 65.858680",
+              "phone": "+998973225453",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Uchtepa",
+              "id": "1769876267113341"
+            }
+          ]
+        },
+        "Zarbdor": {
+          "employees": [
+            {
+              "fio": "Saxadinov Suxrobjon Xusniddin o‘g‘li",
+              "location": "40.102212,65.918219",
+              "phone": "+998934632492",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Zarbdor",
+              "id": "17698762671139407"
+            }
+          ]
+        },
+        "Oqtepa": {
+          "employees": [
+            {
+              "fio": "Nurmamatov Abdulaziz Nurmamat o‘g‘li",
+              "location": "40.274808, 66.018849",
+              "phone": "+998990295695",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Oqtepa",
+              "id": "17698762671138320"
+            }
+          ]
+        },
+        "Chechakota": {
+          "employees": [
+            {
+              "fio": "Abdikarimov Umrzoqjon Abduxalil o‘g‘li",
+              "location": "40.062525, 65.929654",
+              "phone": "+998770150252",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Chechakota",
+              "id": "17698762671136616"
+            }
+          ]
+        },
+        "Angidon": {
+          "employees": [
+            {
+              "fio": "Shirinov Qamariddin Mamarajab o‘g‘li",
+              "location": "40.290383, 65.882465",
+              "phone": "+998772029191",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Angidon",
+              "id": "17698762671137042"
+            }
+          ]
+        },
+        "Qo‘rg‘ontepa": {
+          "employees": [
+            {
+              "fio": "Hayitmurodov Zuhriddin Zafar o‘g‘li",
+              "location": "40.271580, 66.059972",
+              "phone": "+998993826391",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Qo‘rg‘ontepa",
+              "id": "17698762671137088"
+            }
+          ]
+        },
+        "Langar": {
+          "employees": [
+            {
+              "fio": "Kushimov Erkin Norbobevich ",
+              "location": "40.402000, 65.977236",
+              "phone": "+998935405033",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Langar",
+              "id": "17698762671139899"
+            }
+          ]
+        },
+        "Paxtakor": {
+          "employees": [
+            {
+              "fio": "Nazarov Ilyosjon Nasriddin o‘g‘li",
+              "location": "40.095713, 65.813678",
+              "phone": "+998949140099",
+              "province": "Navoiy viloyati",
+              "district": "Xatirchi tumani",
+              "neighborhood": "Paxtakor",
+              "id": "17698762671135971"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
