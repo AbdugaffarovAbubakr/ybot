@@ -14,9 +14,16 @@ const SUPER_ADMINS = (process.env.SUPER_ADMINS || '')
   .map((s) => s.trim())
   .filter(Boolean);
 
+const MONGO_URL = process.env.MONGO_URL || '';
+const MONGO_COLLECTION = process.env.MONGO_COLLECTION || 'regions';
+const MONGO_ADMINS_COLLECTION = process.env.MONGO_ADMINS_COLLECTION || 'admins';
+
 module.exports = {
   ROOT,
   DATA_DIR,
   ADMINS_FILE,
   SUPER_ADMINS,
+  MONGO_URL,
+  MONGO_COLLECTION,
+  MONGO_ADMINS_COLLECTION,
 };
