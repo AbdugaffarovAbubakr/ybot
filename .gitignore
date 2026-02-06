@@ -7,7 +7,7 @@ pnpm-debug.log*
 dist/
 build/
 coverage/
-
+data/
 # Env
 .env
 .env.*.local
