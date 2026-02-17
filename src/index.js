@@ -97,7 +97,7 @@ const USER_WELCOME = `👤 XUSH KELIBSIZ, FOYDALANUVCHI! 👤
 🇺🇿 YOSHLAR ISHLARI AGENTLIGI
 
 💻 Mahalladagi yoshlar yetakchilari faoliyatini muvofiqlashtirish 
-va metodologik ta’minlash bo‘limi
+va metodologik ta’minlash bo‘limi.
 
 ━━━━━━━━━━━━━━━━━━━━━━━
 👤 Bo‘lim boshlig‘i:
