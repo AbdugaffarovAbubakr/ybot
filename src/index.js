@@ -1,5 +1,11 @@
 require('dotenv').config();
 
+const MONGO_URL = process.env.MONGO_URL;
+if (!MONGO_URL) {
+  console.error('MONGO_URL is missing. Set it in .env');
+  process.exit(1);
+}
+
 const { Telegraf, Markup, session } = require('telegraf');
 const dataStore = require('./dataStore');
 const adminStore = require('./adminStore');
@@ -26,6 +32,12 @@ const BACK_LABEL = '\u{1F519} Orqaga';
 const PREV_LABEL = '\u2B05\uFE0F Oldingi';
 const NEXT_LABEL = 'Keyingi \u27A1\uFE0F';
 const ADMIN_PANEL_LABEL = '\u{1F451} Admin panel';
+const ROLE_MAHALLA = 'Mahalla raisi';
+const ROLE_YOSHLAR = 'Yoshlar yetakchisi';
+const ROLE_BY_KEY = {
+  mahalla_rais: ROLE_MAHALLA,
+  yoshlar_yetakchisi: ROLE_YOSHLAR,
+};
 
 const bot = new Telegraf(BOT_TOKEN);
 bot.use(
@@ -82,12 +94,12 @@ va metodologik ta’minlash bo‘limi
 ▫️ Qayumov Shahzod Erkin o‘g‘li
 📞 +998952207090
 
-💼 Texnik xodimlar
+▫️Davronbek Meliqo'ziyev Qurbonboyevich
+📞 +998999445777
+
+💼 Yordamchi xodim
 ▫️ Abdug'apparov Abubakir Abduqahhor o'g'li
 📞 +998913553122
-
-▫️ Fayziyev Ma'ruf To'lqin o'g'li
-📞 +998900973730
 
 ⚙️ Admin huquqlari faol`;
 
@@ -114,12 +126,12 @@ va metodologik ta’minlash bo‘limi.
 ▫️ Qayumov Shahzod Erkin o‘g‘li
 📞 +998952207090
 
-💼 Texnik xodimlar
+▫️Davronbek Meliqo'ziyev Qurbonboyevich
+📞 +998999445777
+
+💼 Yordamchi xodim
 ▫️ Abdug'apparov Abubakir Abduqahhor o'g'li
 📞 +998913553122
-
-▫️ Fayziyev Ma'ruf To'lqin o'g'li
-📞 +998900973730
 
 ⚙️ Foydalanuvchi huquqlari faol`;
 
@@ -235,6 +247,17 @@ function buildTwoColumnKeyboard(labels, cbPrefix, backCb, extraRows) {
   return Markup.inlineKeyboard(rows);
 }
 
+function buildRoleKeyboard(includeSkip) {
+  const rows = [
+    [Markup.button.callback(ROLE_MAHALLA, 'emp:role:mahalla_rais')],
+    [Markup.button.callback(ROLE_YOSHLAR, 'emp:role:yoshlar_yetakchisi')],
+  ];
+  if (includeSkip) {
+    rows.push([Markup.button.callback('O\'zgarmasin', 'emp:role:skip')]);
+  }
+  return Markup.inlineKeyboard(rows);
+}
+
 function escapeHtml(value) {
   return String(value || '')
     .replace(/&/g, '&amp;')
@@ -328,34 +351,55 @@ function formatEmployee(emp, index) {
   return lines.join('\n');
 }
 
-function formatEmployeeCard(emp, ctxInfo, options) {
-  const showId = options && options.showId;
+function formatEmployeeCard(emp) {
+  const lavozimi = escapeHtml(normalizeText(emp.lavozimi, ROLE_YOSHLAR));
   const fio = escapeHtml(normalizeText(emp.fio, 'Nomalum'));
   const phone = escapeHtml(normalizePhone(emp.phone));
-  const location = parseLatLon(emp.location);
-  const mapsLink = location ? buildMapsLink(location.lat, location.lon) : '';
-  const locationValue = mapsLink ? `(<a href="${mapsLink}">Lokatsiya</a>)` : 'Nomalum';
 
-  const province = escapeHtml(normalizeText(ctxInfo.province, 'Nomalum'));
-  const district = escapeHtml(normalizeText(ctxInfo.district, 'Nomalum'));
-  const neighborhood = escapeHtml(ensureMfy(ctxInfo.neighborhood));
   const lines = [
-    '<b>\u{1F3E2} Lavozimi:</b> Yoshlar Yetakchisi',
-    `<b>\u{1F464} FIO:</b> ${fio}`,
-    `<b>\u{1F4CD} Joylashivi:</b> ${locationValue}`,
-    `<b>\u{1F4DE} Tel:</b> ${phone}`,
-    '',
-    `<b>\u{1F3E2} Viloyat:</b> ${province}`,
-    `<b>\u{1F3DB}\u{FE0F} Tuman/Shahar:</b> ${district}`,
-    `<b>\u{1F3D8}\u{FE0F} Mahalla:</b> ${neighborhood}`,
+    `🏢 Lavozimi: ${lavozimi}`,
+    `👤 FIO: ${fio}`,
+    `📞 Tel: ${phone}`,
   ];
 
-  if (showId) {
-    const id = escapeHtml(normalizeText(emp.id, 'Nomalum'));
-    lines.push(`<b>ID:</b> ${id}`);
+  return lines.join('\n');
+}
+
+function formatNeighborhoodLocation(neighborhood, employees) {
+  const rawNeighborhood = normalizeText(neighborhood && neighborhood.location, '');
+
+  const formatRaw = (raw) => {
+    const location = parseLatLon(raw);
+    if (location) {
+      const mapsLink = buildMapsLink(location.lat, location.lon);
+      if (mapsLink) {
+        return `📍 Mahalla joylashuvi: <a href="${mapsLink}">Lokatsiya</a>`;
+      }
+    }
+    return `📍 Mahalla joylashuvi: ${escapeHtml(raw)}`;
+  };
+
+  if (rawNeighborhood) {
+    return formatRaw(rawNeighborhood);
   }
 
-  return lines.join('\n');
+  if (!Array.isArray(employees) || !employees.length) return '';
+
+  let fallbackRaw = '';
+  for (const emp of employees) {
+    const raw = normalizeText(emp && emp.location, '');
+    if (!raw) continue;
+    const location = parseLatLon(raw);
+    if (location) {
+      const mapsLink = buildMapsLink(location.lat, location.lon);
+      if (mapsLink) {
+        return `📍 Mahalla joylashuvi: <a href="${mapsLink}">Lokatsiya</a>`;
+      }
+    }
+    if (!fallbackRaw) fallbackRaw = raw;
+  }
+
+  return fallbackRaw ? formatRaw(fallbackRaw) : '';
 }
 
 function generateId() {
@@ -379,11 +423,19 @@ async function loadEmployeesFromSession(ctx) {
   if (!regionKey || !districtName || !neighborhoodName) return null;
 
   const region = await dataStore.readRegion(regionKey);
-  const district = region.districts && region.districts[districtName];
-  const neighborhood = district && district.neighborhoods && district.neighborhoods[neighborhoodName];
-  const employees = neighborhood && Array.isArray(neighborhood.employees) ? neighborhood.employees : [];
+  const districtData = region.districts && region.districts[districtName];
+  const neighborhoodData = districtData && districtData.neighborhoods && districtData.neighborhoods[neighborhoodName];
+  const employees = neighborhoodData && Array.isArray(neighborhoodData.employees) ? neighborhoodData.employees : [];
 
-  return { regionKey, districtName, neighborhoodName, region, district, neighborhood, employees };
+  return {
+    regionKey,
+    districtName,
+    neighborhoodName,
+    region,
+    district: districtData,
+    neighborhood: neighborhoodData,
+    employees,
+  };
 }
 
 async function showRegions(ctx) {
@@ -407,6 +459,7 @@ async function showDistricts(ctx, regionKey) {
   ctx.session.regionName = region.name || regionKey;
   ctx.session.districtName = null;
   ctx.session.neighborhoodName = null;
+  const canManage = await canManageRegion(ctx, regionKey);
 
   if (!districtNames.length) {
     const kb = Markup.inlineKeyboard([[Markup.button.callback(BACK_LABEL, 'back:regions')]]);
@@ -420,7 +473,13 @@ Tuman/shaharni tanlang:`;
     const count = district && district.neighborhoods ? Object.keys(district.neighborhoods).length : 0;
     return { label: `${name} (${count})`, value: i };
   });
-  const keyboard = buildTwoColumnKeyboard(labels, 'd', 'back:regions');
+  const actionRow = canManage
+    ? [
+        Markup.button.callback(BACK_LABEL, 'back:regions'),
+        Markup.button.callback('Tuman nomi', 'district:rename_menu'),
+      ]
+    : [Markup.button.callback(BACK_LABEL, 'back:regions')];
+  const keyboard = buildTwoColumnKeyboard(labels, 'd', null, [actionRow]);
   return safeEditOrReply(ctx, text, keyboard);
 }
 
@@ -449,41 +508,135 @@ async function showNeighborhoods(ctx, page) {
   const text = `${region.name}
 ${districtName}
 Mahallani tanlang (${neighborhoodNames.length} ta):`;
+  const canManage = await canManageRegion(ctx, regionKey);
+  const isSuper = await adminStore.isSuperAdmin(normalizeId(ctx.from && ctx.from.id));
+  const actionRow = canManage
+    ? [
+        Markup.button.callback(BACK_LABEL, 'back:districts'),
+        Markup.button.callback('Mahalla nomi', 'neigh:rename_menu'),
+      ]
+    : [Markup.button.callback(BACK_LABEL, 'back:districts')];
+  const extraRows = [];
+  if (isSuper) {
+    extraRows.push([
+      Markup.button.callback('Mahalla qo\'shish', 'neigh:add'),
+      Markup.button.callback('Mahalla o\'chirish', 'neigh:delete_menu'),
+    ]);
+  }
+  extraRows.push(actionRow);
   const keyboard = buildPagedTwoColumnKeyboard(neighborhoodNames, {
     page: page || 0,
     pageSize: PAGE_SIZE,
     itemPrefix: 'n',
     pagePrefix: 'npage',
-    backCb: 'back:districts',
+    extraRows,
   });
 
   return safeEditOrReply(ctx, text, keyboard);
 }
 
+async function showNeighborhoodRenameList(ctx, page) {
+  const regionKey = ctx.session.regionKey;
+  const districtName = ctx.session.districtName;
+
+  if (!regionKey || !districtName) {
+    return showRegions(ctx);
+  }
+
+  if (!(await canManageRegion(ctx, regionKey))) {
+    return ctx.reply('Sizda ruxsat yoq.');
+  }
+
+  const region = await dataStore.readRegion(regionKey);
+  const district = region.districts && region.districts[districtName];
+  if (!district) {
+    return showDistricts(ctx, regionKey);
+  }
+
+  const neighborhoodNames = Object.keys(district.neighborhoods || {});
+  if (!neighborhoodNames.length) {
+    const kb = Markup.inlineKeyboard([[Markup.button.callback(BACK_LABEL, 'back:neighborhoods')]]);
+    return safeEditOrReply(ctx, 'Mahalla topilmadi.', kb);
+  }
+
+  const keyboard = buildPagedTwoColumnKeyboard(neighborhoodNames, {
+    page: page || 0,
+    pageSize: PAGE_SIZE,
+    itemPrefix: 'nrename',
+    pagePrefix: 'nrename_page',
+    extraRows: [[Markup.button.callback(BACK_LABEL, 'back:neighborhoods')]],
+  });
+
+  return safeEditOrReply(ctx, 'Qaysi mahalla nomini o\'zgartirasiz?', keyboard);
+}
+
+async function showNeighborhoodDeleteList(ctx, page) {
+  const regionKey = ctx.session.regionKey;
+  const districtName = ctx.session.districtName;
+
+  if (!regionKey || !districtName) {
+    return showRegions(ctx);
+  }
+
+  if (!(await adminStore.isSuperAdmin(normalizeId(ctx.from && ctx.from.id)))) {
+    return ctx.reply('Sizda ruxsat yoq.');
+  }
+
+  const region = await dataStore.readRegion(regionKey);
+  const district = region.districts && region.districts[districtName];
+  if (!district) {
+    return showDistricts(ctx, regionKey);
+  }
+
+  const neighborhoodNames = Object.keys(district.neighborhoods || {});
+  if (!neighborhoodNames.length) {
+    const kb = Markup.inlineKeyboard([[Markup.button.callback(BACK_LABEL, 'back:neighborhoods')]]);
+    return safeEditOrReply(ctx, 'Mahalla topilmadi.', kb);
+  }
+
+  const keyboard = buildPagedTwoColumnKeyboard(neighborhoodNames, {
+    page: page || 0,
+    pageSize: PAGE_SIZE,
+    itemPrefix: 'ndel',
+    pagePrefix: 'ndel_page',
+    extraRows: [[Markup.button.callback(BACK_LABEL, 'back:neighborhoods')]],
+  });
+
+  return safeEditOrReply(ctx, 'O\'chirish uchun mahallani tanlang:', keyboard);
+}
+
 async function showEmployees(ctx, regionKey, districtName, neighborhoodName) {
   const region = await dataStore.readRegion(regionKey);
   const district = region.districts && region.districts[districtName];
-  const neighborhood = district && district.neighborhoods && district.neighborhoods[neighborhoodName];
-  const employees = neighborhood && Array.isArray(neighborhood.employees) ? neighborhood.employees : [];
+  const neighborhoodData = district && district.neighborhoods && district.neighborhoods[neighborhoodName];
+  const employees = neighborhoodData && Array.isArray(neighborhoodData.employees) ? neighborhoodData.employees : [];
 
   ctx.session.neighborhoodName = neighborhoodName;
 
-  const header = `<b>${escapeHtml(region.name)} > ${escapeHtml(districtName)} > ${escapeHtml(neighborhoodName)}</b>`;
-  let text = `${header}\n\n`;
+  const province = escapeHtml(normalizeText(region.name, 'Nomalum'));
+  const districtLabel = escapeHtml(normalizeText(districtName, 'Nomalum'));
+  const neighborhoodRaw = escapeHtml(normalizeText(neighborhoodName, 'Nomalum'));
+  const neighborhoodLabel = escapeHtml(ensureMfy(normalizeText(neighborhoodName, 'Nomalum')));
+  const header = `${province} > ${districtLabel} > ${neighborhoodRaw}`;
+  const locationLines = [
+    `🏢 Viloyat: ${province}`,
+    `🏛 Tuman/Shahar: ${districtLabel}`,
+    `🏘 Mahalla: ${neighborhoodLabel}`,
+  ];
+
+  const neighborhoodLocation = formatNeighborhoodLocation(neighborhoodData, employees);
+  if (neighborhoodLocation) {
+    locationLines.push(neighborhoodLocation);
+  }
+
+  let text = `${header}\n${locationLines.join('\n')}\n\n`;
   const canManage = await canManageRegion(ctx, regionKey);
 
   if (!employees.length) {
     text += 'Xodim topilmadi.';
   } else {
     const limit = 10;
-    const ctxInfo = {
-      province: region.name,
-      district: districtName,
-      neighborhood: neighborhoodName,
-    };
-    const blocks = employees
-      .slice(0, limit)
-      .map((emp) => formatEmployeeCard(emp, ctxInfo, { showId: canManage }));
+    const blocks = employees.slice(0, limit).map((emp) => formatEmployeeCard(emp));
     text += blocks.join('\n\n');
     if (employees.length > limit) {
       text += `\n\nYana ${employees.length - limit} ta xodim bor.`;
@@ -523,6 +676,7 @@ function buildEmployeeSelectKeyboard(employees, actionPrefix, backCb) {
 
 async function showAdminPanel(ctx) {
   const userId = normalizeId(ctx.from && ctx.from.id);
+  const isRoot = await adminStore.isRootSuperAdmin(userId);
   const isSuper = await adminStore.isSuperAdmin(userId);
   const adminRegion = await adminStore.getAdminRegion(userId);
 
@@ -535,8 +689,12 @@ async function showAdminPanel(ctx) {
       [Markup.button.callback('Admin tayinlash', 'admin:set')],
       [Markup.button.callback('Admin olib tashlash', 'admin:remove')],
       [Markup.button.callback('Adminlar royxati', 'admin:list')],
-      [Markup.button.callback(BACK_LABEL, 'back:regions')],
     ];
+    if (isRoot) {
+      rows.unshift([Markup.button.callback('Super admin qo\'shish', 'superadmin:set')]);
+      rows.unshift([Markup.button.callback('Super admin olib tashlash', 'superadmin:remove')]);
+    }
+    rows.push([Markup.button.callback(BACK_LABEL, 'back:regions')]);
     return safeEditOrReply(ctx, 'Admin panel:', Markup.inlineKeyboard(rows));
   }
 
@@ -637,6 +795,168 @@ bot.action('back:neighborhoods', async (ctx) => {
   return showNeighborhoods(ctx, 0);
 });
 
+bot.action('district:rename_menu', async (ctx) => {
+  await answerCb(ctx);
+  const regionKey = ctx.session.regionKey;
+  if (!regionKey) return showRegions(ctx);
+  if (!(await canManageRegion(ctx, regionKey))) return ctx.reply('Sizda ruxsat yoq.');
+
+  const region = await dataStore.readRegion(regionKey);
+  const districtNames = Object.keys(region.districts || {});
+  if (!districtNames.length) {
+    return ctx.reply('Tuman/shahar topilmadi.');
+  }
+
+  const labels = districtNames.map((name, i) => ({ label: name, value: i }));
+  const keyboard = buildTwoColumnKeyboard(labels, 'drename', null, [
+    [Markup.button.callback(BACK_LABEL, 'back:districts')],
+  ]);
+  return safeEditOrReply(ctx, 'Qaysi tuman nomini o\'zgartirasiz?', keyboard);
+});
+
+bot.action(/^drename:(\d+)$/, async (ctx) => {
+  await answerCb(ctx);
+  const regionKey = ctx.session.regionKey;
+  if (!regionKey) return showRegions(ctx);
+  if (!(await canManageRegion(ctx, regionKey))) return ctx.reply('Sizda ruxsat yoq.');
+
+  const region = await dataStore.readRegion(regionKey);
+  const districtNames = Object.keys(region.districts || {});
+  const index = parseInt(ctx.match[1], 10);
+  const oldName = districtNames[index];
+  if (!oldName) return ctx.reply('Tuman topilmadi.');
+
+  ctx.session.flow = {
+    type: 'rename_district',
+    step: 'name',
+    regionKey,
+    oldName,
+  };
+  return ctx.reply(`Yangi tuman/shahar nomini yuboring:`);
+});
+
+bot.action('neigh:rename_menu', async (ctx) => {
+  await answerCb(ctx);
+  return showNeighborhoodRenameList(ctx, 0);
+});
+
+bot.action('neigh:add', async (ctx) => {
+  await answerCb(ctx);
+  const regionKey = ctx.session.regionKey;
+  const districtName = ctx.session.districtName;
+  if (!regionKey || !districtName) return showRegions(ctx);
+  if (!(await adminStore.isSuperAdmin(normalizeId(ctx.from && ctx.from.id)))) return ctx.reply('Sizda ruxsat yoq.');
+
+  ctx.session.flow = {
+    type: 'add_neighborhood',
+    step: 'name',
+    regionKey,
+    districtName,
+  };
+  return ctx.reply('Yangi mahalla nomini yuboring:');
+});
+
+bot.action('neigh:delete_menu', async (ctx) => {
+  await answerCb(ctx);
+  return showNeighborhoodDeleteList(ctx, 0);
+});
+
+bot.action(/^ndel_page:(\d+)$/, async (ctx) => {
+  await answerCb(ctx);
+  const page = parseInt(ctx.match[1], 10);
+  return showNeighborhoodDeleteList(ctx, page);
+});
+
+bot.action(/^nrename_page:(\d+)$/, async (ctx) => {
+  await answerCb(ctx);
+  const page = parseInt(ctx.match[1], 10);
+  return showNeighborhoodRenameList(ctx, page);
+});
+
+bot.action(/^nrename:(\d+)$/, async (ctx) => {
+  await answerCb(ctx);
+  const regionKey = ctx.session.regionKey;
+  const districtName = ctx.session.districtName;
+  if (!regionKey || !districtName) return showRegions(ctx);
+  if (!(await canManageRegion(ctx, regionKey))) return ctx.reply('Sizda ruxsat yoq.');
+
+  const region = await dataStore.readRegion(regionKey);
+  const district = region.districts && region.districts[districtName];
+  if (!district) return showDistricts(ctx, regionKey);
+
+  const neighborhoodNames = Object.keys(district.neighborhoods || {});
+  const index = parseInt(ctx.match[1], 10);
+  const oldName = neighborhoodNames[index];
+  if (!oldName) return ctx.reply('Mahalla topilmadi.');
+
+  ctx.session.flow = {
+    type: 'rename_neighborhood',
+    step: 'name',
+    regionKey,
+    districtName,
+    oldName,
+  };
+  return ctx.reply('Yangi mahalla nomini yuboring:');
+});
+
+bot.action(/^ndel:(\d+)$/, async (ctx) => {
+  await answerCb(ctx);
+  const regionKey = ctx.session.regionKey;
+  const districtName = ctx.session.districtName;
+  if (!regionKey || !districtName) return showRegions(ctx);
+  if (!(await adminStore.isSuperAdmin(normalizeId(ctx.from && ctx.from.id)))) return ctx.reply('Sizda ruxsat yoq.');
+
+  const region = await dataStore.readRegion(regionKey);
+  const district = region.districts && region.districts[districtName];
+  if (!district) return showDistricts(ctx, regionKey);
+
+  const neighborhoodNames = Object.keys(district.neighborhoods || {});
+  const index = parseInt(ctx.match[1], 10);
+  const oldName = neighborhoodNames[index];
+  if (!oldName) return ctx.reply('Mahalla topilmadi.');
+
+  ctx.session.flow = {
+    type: 'delete_neighborhood',
+    step: 'confirm',
+    regionKey,
+    districtName,
+    name: oldName,
+  };
+
+  const kb = Markup.inlineKeyboard([
+    [Markup.button.callback('Ha, o\'chir', 'ndel_confirm')],
+    [Markup.button.callback('Bekor', 'back:neighborhoods')],
+  ]);
+  return safeEditOrReply(ctx, `Mahallani o\'chirishni tasdiqlaysizmi?\n${oldName}`, kb);
+});
+
+bot.action('ndel_confirm', async (ctx) => {
+  await answerCb(ctx);
+  const flow = ctx.session.flow;
+  if (!flow || flow.type !== 'delete_neighborhood' || flow.step !== 'confirm') {
+    return ctx.reply('Avval mahallani tanlang.');
+  }
+  if (!(await adminStore.isSuperAdmin(normalizeId(ctx.from && ctx.from.id)))) return ctx.reply('Sizda ruxsat yoq.');
+
+  const region = await dataStore.readRegion(flow.regionKey);
+  const district = region.districts && region.districts[flow.districtName];
+  if (!district || !district.neighborhoods || !district.neighborhoods[flow.name]) {
+    ctx.session.flow = null;
+    return ctx.reply('Mahalla topilmadi.');
+  }
+
+  delete district.neighborhoods[flow.name];
+
+  if (ctx.session.neighborhoodName === flow.name) {
+    ctx.session.neighborhoodName = null;
+  }
+
+  await dataStore.writeRegion(flow.regionKey, region);
+  ctx.session.flow = null;
+  await ctx.reply('Mahalla o\'chirildi.');
+  return showNeighborhoods(ctx, 0);
+});
+
 bot.action('emp:add', async (ctx) => {
   await answerCb(ctx);
   const regionKey = ctx.session.regionKey;
@@ -653,12 +973,35 @@ bot.action('emp:add', async (ctx) => {
 
   ctx.session.flow = {
     type: 'add_employee',
-    step: 'fio',
+    step: 'role',
     regionKey,
     districtName,
     neighborhoodName,
   };
-  return ctx.reply('FIO yuboring:');
+  return ctx.reply('Lavozimini tanlang:', buildRoleKeyboard(false));
+});
+
+bot.action(/^emp:role:(.+)$/, async (ctx) => {
+  await answerCb(ctx);
+  const flow = ctx.session.flow;
+  if (!flow || (flow.type !== 'add_employee' && flow.type !== 'edit_employee') || flow.step !== 'role') {
+    return ctx.reply('Avval xodim qo\'shish yoki tahrirlashni boshlang.');
+  }
+
+  const key = ctx.match[1];
+  if (key === 'skip') {
+    flow.lavozimi = null;
+  } else {
+    const role = ROLE_BY_KEY[key];
+    if (!role) return ctx.reply('Lavozim topilmadi.');
+    flow.lavozimi = role;
+  }
+
+  flow.step = 'phone';
+  if (flow.type === 'edit_employee') {
+    return ctx.reply('Yangi telefon nomer (namuna: +998913553122) yuboring yoki - yozing (o\'zgarmaydi):');
+  }
+  return ctx.reply('Phone yuboring (masalan +998901234567) yoki - yozing:');
 });
 
 bot.action('emp:edit_list', async (ctx) => {
@@ -693,14 +1036,14 @@ bot.action(/^emp:edit:(.+)$/, async (ctx) => {
 
   ctx.session.flow = {
     type: 'edit_employee',
-    step: 'fio',
+    step: 'role',
     regionKey: data.regionKey,
     districtName: data.districtName,
     neighborhoodName: data.neighborhoodName,
     id,
   };
 
-  return ctx.reply('Yangi FIO yuboring yoki - yozing (o\'zgarmaydi):');
+  return ctx.reply('Lavozimini tanlang:', buildRoleKeyboard(true));
 });
 
 bot.action(/^emp:del:(.+)$/, async (ctx) => {
@@ -752,6 +1095,15 @@ bot.action('admin:set', async (ctx) => {
   return ctx.reply('Admin qilish uchun Telegram user ID yuboring:');
 });
 
+bot.action('superadmin:set', async (ctx) => {
+  await answerCb(ctx);
+  const userId = normalizeId(ctx.from && ctx.from.id);
+  if (!(await adminStore.isRootSuperAdmin(userId))) return ctx.reply('Sizda ruxsat yoq.');
+
+  ctx.session.flow = { type: 'set_superadmin', step: 'userId' };
+  return ctx.reply('Super admin qilish uchun Telegram user ID yuboring:');
+});
+
 bot.action('admin:remove', async (ctx) => {
   await answerCb(ctx);
   const userId = normalizeId(ctx.from && ctx.from.id);
@@ -759,6 +1111,15 @@ bot.action('admin:remove', async (ctx) => {
 
   ctx.session.flow = { type: 'remove_admin', step: 'userId' };
   return ctx.reply('Adminni olib tashlash uchun user ID yuboring:');
+});
+
+bot.action('superadmin:remove', async (ctx) => {
+  await answerCb(ctx);
+  const userId = normalizeId(ctx.from && ctx.from.id);
+  if (!(await adminStore.isRootSuperAdmin(userId))) return ctx.reply('Sizda ruxsat yoq.');
+
+  ctx.session.flow = { type: 'remove_superadmin', step: 'userId' };
+  return ctx.reply('Super adminni olib tashlash uchun user ID yuboring:');
 });
 
 bot.action('admin:list', async (ctx) => {
@@ -785,7 +1146,8 @@ bot.action('admin:list', async (ctx) => {
     for (let i = 0; i < superAdmins.length; i += 1) {
       const id = superAdmins[i];
       const label = await resolveUserLabel(ctx, id);
-      lines.push(`${i + 1}. ${formatIdLabel(id, label)}`);
+      const rootTag = (await adminStore.isRootSuperAdmin(id)) ? ' (root)' : '';
+      lines.push(`${i + 1}. ${formatIdLabel(id, label)}${rootTag}`);
     }
   } else {
     lines.push('— yo‘q');
@@ -837,6 +1199,141 @@ bot.on('text', async (ctx) => {
     return ctx.reply('Bekor qilindi.');
   }
 
+  if (flow.type === 'set_superadmin' && flow.step === 'userId') {
+    const userIdMatch = text.match(/\d+/);
+    if (!userIdMatch) return ctx.reply('User ID topilmadi. Faqat raqam yuboring.');
+
+    if (!(await adminStore.isRootSuperAdmin(ctx.from && ctx.from.id))) {
+      ctx.session.flow = null;
+      return ctx.reply('Sizda ruxsat yoq.');
+    }
+
+    const added = await adminStore.setSuperAdmin(userIdMatch[0]);
+    ctx.session.flow = null;
+    if (added) return ctx.reply('Super admin tayinlandi.');
+    return ctx.reply('Super admin allaqachon mavjud yoki ruxsat yoq.');
+  }
+
+  if (flow.type === 'remove_superadmin' && flow.step === 'userId') {
+    const userIdMatch = text.match(/\d+/);
+    if (!userIdMatch) return ctx.reply('User ID topilmadi. Faqat raqam yuboring.');
+
+    if (!(await adminStore.isRootSuperAdmin(ctx.from && ctx.from.id))) {
+      ctx.session.flow = null;
+      return ctx.reply('Sizda ruxsat yoq.');
+    }
+
+    const removed = await adminStore.removeSuperAdmin(userIdMatch[0]);
+    ctx.session.flow = null;
+    if (removed) return ctx.reply('Super admin olib tashlandi.');
+    return ctx.reply('Super admin topilmadi yoki root adminni olib tashlab bo‘lmaydi.');
+  }
+
+  if (flow.type === 'rename_district' && flow.step === 'name') {
+    const newName = text.trim();
+    if (!newName) return ctx.reply('Yangi nom bo\'sh bo\'lmasligi kerak.');
+    if (!(await canManageRegion(ctx, flow.regionKey))) return ctx.reply('Sizda ruxsat yoq.');
+
+    const region = await dataStore.readRegion(flow.regionKey);
+    const districtData = region.districts && region.districts[flow.oldName];
+    if (!districtData) {
+      ctx.session.flow = null;
+      return ctx.reply('Tuman topilmadi.');
+    }
+    if (flow.oldName !== newName && region.districts && region.districts[newName]) {
+      return ctx.reply('Bunday tuman nomi allaqachon mavjud.');
+    }
+
+    if (flow.oldName !== newName) {
+      region.districts[newName] = districtData;
+      delete region.districts[flow.oldName];
+
+      const neighborhoods = districtData.neighborhoods || {};
+      Object.values(neighborhoods).forEach((neighborhood) => {
+        if (!neighborhood || !Array.isArray(neighborhood.employees)) return;
+        neighborhood.employees.forEach((emp) => {
+          emp.district = newName;
+        });
+      });
+    }
+
+    if (ctx.session.districtName === flow.oldName) {
+      ctx.session.districtName = newName;
+    }
+
+    await dataStore.writeRegion(flow.regionKey, region);
+    ctx.session.flow = null;
+    await ctx.reply('Tuman nomi yangilandi.');
+    return showDistricts(ctx, flow.regionKey);
+  }
+
+  if (flow.type === 'rename_neighborhood' && flow.step === 'name') {
+    const newName = text.trim();
+    if (!newName) return ctx.reply('Yangi nom bo\'sh bo\'lmasligi kerak.');
+    if (!(await canManageRegion(ctx, flow.regionKey))) return ctx.reply('Sizda ruxsat yoq.');
+
+    const region = await dataStore.readRegion(flow.regionKey);
+    const district = region.districts && region.districts[flow.districtName];
+    if (!district || !district.neighborhoods) {
+      ctx.session.flow = null;
+      return ctx.reply('Mahalla topilmadi.');
+    }
+
+    const neighborhoodData = district.neighborhoods[flow.oldName];
+    if (!neighborhoodData) {
+      ctx.session.flow = null;
+      return ctx.reply('Mahalla topilmadi.');
+    }
+
+    if (flow.oldName !== newName && district.neighborhoods[newName]) {
+      return ctx.reply('Bunday mahalla nomi allaqachon mavjud.');
+    }
+
+    if (flow.oldName !== newName) {
+      district.neighborhoods[newName] = neighborhoodData;
+      delete district.neighborhoods[flow.oldName];
+
+      if (Array.isArray(neighborhoodData.employees)) {
+        neighborhoodData.employees.forEach((emp) => {
+          emp.neighborhood = newName;
+        });
+      }
+    }
+
+    if (ctx.session.neighborhoodName === flow.oldName) {
+      ctx.session.neighborhoodName = newName;
+    }
+
+    await dataStore.writeRegion(flow.regionKey, region);
+    ctx.session.flow = null;
+    await ctx.reply('Mahalla nomi yangilandi.');
+    return showNeighborhoods(ctx, 0);
+  }
+
+  if (flow.type === 'add_neighborhood' && flow.step === 'name') {
+    const newName = text.trim();
+    if (!newName) return ctx.reply('Yangi nom bo\'sh bo\'lmasligi kerak.');
+    if (!(await adminStore.isSuperAdmin(normalizeId(ctx.from && ctx.from.id)))) return ctx.reply('Sizda ruxsat yoq.');
+
+    const region = await dataStore.readRegion(flow.regionKey);
+    const district = region.districts && region.districts[flow.districtName];
+    if (!district) {
+      ctx.session.flow = null;
+      return ctx.reply('Tuman topilmadi.');
+    }
+    if (!district.neighborhoods) district.neighborhoods = {};
+    if (district.neighborhoods[newName]) {
+      return ctx.reply('Bunday mahalla nomi allaqachon mavjud.');
+    }
+
+    district.neighborhoods[newName] = { employees: [] };
+
+    await dataStore.writeRegion(flow.regionKey, region);
+    ctx.session.flow = null;
+    await ctx.reply('Mahalla qo\'shildi.');
+    return showNeighborhoods(ctx, 0);
+  }
+
   if (flow.type === 'set_admin' && flow.step === 'userId') {
     const userIdMatch = text.match(/\d+/);
     if (!userIdMatch) return ctx.reply('User ID topilmadi. Faqat raqam yuboring.');
@@ -862,20 +1359,20 @@ bot.on('text', async (ctx) => {
   }
 
   if (flow.type === 'add_employee') {
-    if (flow.step === 'fio') {
-      flow.fio = text;
-      flow.step = 'phone';
-      return ctx.reply('Phone yuboring (masalan +998901234567) yoki - yozing:');
-    }
-
     if (flow.step === 'phone') {
       flow.phone = isSkip(text) ? '' : text;
       flow.step = 'location';
-      return ctx.reply('Location yuboring (masalan 41.123,69.123) yoki - yozing:');
+      return ctx.reply('Location yuboring (masalan 41.123,69.123) yoki - yozing (oldingi lokatsiya qoladi):');
     }
 
     if (flow.step === 'location') {
       flow.location = isSkip(text) ? '' : text;
+      flow.step = 'fio';
+      return ctx.reply('FIO yuboring:');
+    }
+
+    if (flow.step === 'fio') {
+      flow.fio = text;
 
       const region = await dataStore.readRegion(flow.regionKey);
       const district = region.districts && region.districts[flow.districtName];
@@ -891,13 +1388,22 @@ bot.on('text', async (ctx) => {
       const neighborhood = district.neighborhoods[flow.neighborhoodName];
       if (!Array.isArray(neighborhood.employees)) neighborhood.employees = [];
 
+      if (flow.location) {
+        neighborhood.location = flow.location;
+        neighborhood.employees.forEach((emp) => {
+          emp.location = flow.location;
+        });
+      }
+
+      const finalLocation = flow.location || neighborhood.location || '';
       const employee = {
         fio: flow.fio,
         phone: flow.phone,
-        location: flow.location,
+        location: finalLocation,
         province: region.name || flow.regionKey,
         district: flow.districtName,
         neighborhood: flow.neighborhoodName,
+        lavozimi: flow.lavozimi || ROLE_YOSHLAR,
         id: generateId(),
       };
 
@@ -911,12 +1417,6 @@ bot.on('text', async (ctx) => {
   }
 
   if (flow.type === 'edit_employee') {
-    if (flow.step === 'fio') {
-      flow.fio = isSkip(text) ? null : text;
-      flow.step = 'phone';
-      return ctx.reply('Yangi telefon nomer (namuna: +998913553122) yuboring yoki - yozing (o\'zgarmaydi):');
-    }
-
     if (flow.step === 'phone') {
       flow.phone = isSkip(text) ? null : text;
       flow.step = 'location';
@@ -925,6 +1425,12 @@ bot.on('text', async (ctx) => {
 
     if (flow.step === 'location') {
       flow.location = isSkip(text) ? null : text;
+      flow.step = 'fio';
+      return ctx.reply('Yangi FIO yuboring yoki - yozing (o\'zgarmaydi):');
+    }
+
+    if (flow.step === 'fio') {
+      flow.fio = isSkip(text) ? null : text;
 
       const region = await dataStore.readRegion(flow.regionKey);
       const district = region.districts && region.districts[flow.districtName];
@@ -941,9 +1447,16 @@ bot.on('text', async (ctx) => {
       }
 
       const emp = neighborhood.employees[idx];
-      if (flow.fio !== null) emp.fio = flow.fio;
+      if (flow.lavozimi !== null && flow.lavozimi !== undefined) emp.lavozimi = flow.lavozimi;
       if (flow.phone !== null) emp.phone = flow.phone;
-      if (flow.location !== null) emp.location = flow.location;
+      if (flow.location !== null) {
+        neighborhood.location = flow.location;
+        neighborhood.employees.forEach((e) => {
+          e.location = flow.location;
+        });
+        emp.location = flow.location;
+      }
+      if (flow.fio !== null) emp.fio = flow.fio;
 
       await dataStore.writeRegion(flow.regionKey, region);
 

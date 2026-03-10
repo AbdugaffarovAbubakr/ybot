@@ -17,6 +17,11 @@ function mergeSuperAdmins(list) {
   return Array.from(new Set([...base, ...env]));
 }
 
+function stripRootSuperAdmins(list) {
+  const env = new Set((SUPER_ADMINS || []).map(normalizeId).filter(Boolean));
+  return (list || []).map(normalizeId).filter((id) => id && !env.has(id));
+}
+
 async function getAdminsCollection() {
   if (!MONGO_URL) return null;
   if (adminsCollection) return adminsCollection;
@@ -40,7 +45,7 @@ async function ensureAdminsDoc(col) {
     doc = await col.findOne({ superAdmins: { $exists: true }, admins: { $exists: true } });
   }
   if (!doc) {
-    doc = { _id: 'admin_config', superAdmins: SUPER_ADMINS, admins: {} };
+    doc = { _id: 'admin_config', superAdmins: stripRootSuperAdmins(SUPER_ADMINS), admins: {} };
     await col.insertOne(doc);
   }
   adminDocId = doc._id;
@@ -56,7 +61,7 @@ async function ensureAdminsFile() {
   try {
     await fs.access(ADMINS_FILE);
   } catch (err) {
-    const data = { superAdmins: SUPER_ADMINS, admins: {} };
+    const data = { superAdmins: stripRootSuperAdmins(SUPER_ADMINS), admins: {} };
     await fs.writeFile(ADMINS_FILE, JSON.stringify(data, null, 2), 'utf8');
   }
 }
@@ -88,13 +93,22 @@ async function saveAdmins(data) {
     await ensureAdminsDoc(col);
     await col.updateOne(
       { _id: adminDocId || 'admin_config' },
-      { $set: { superAdmins: data.superAdmins || [], admins: data.admins || {} } },
+      { $set: { superAdmins: stripRootSuperAdmins(data.superAdmins || []), admins: data.admins || {} } },
       { upsert: true }
     );
     return;
   }
 
-  await fs.writeFile(ADMINS_FILE, JSON.stringify(data, null, 2), 'utf8');
+  const payload = {
+    superAdmins: stripRootSuperAdmins(data.superAdmins || []),
+    admins: data.admins || {},
+  };
+  await fs.writeFile(ADMINS_FILE, JSON.stringify(payload, null, 2), 'utf8');
+}
+
+function isRootSuperAdmin(userId) {
+  const id = normalizeId(userId);
+  return SUPER_ADMINS.includes(id);
 }
 
 async function isSuperAdmin(userId) {
@@ -116,6 +130,20 @@ async function setAdmin(userId, regionKey) {
   await saveAdmins(data);
 }
 
+async function setSuperAdmin(userId) {
+  const data = await loadAdmins();
+  const id = normalizeId(userId);
+  if (!id) return false;
+  if (isRootSuperAdmin(id)) return false;
+
+  const list = (data.superAdmins || []).map(normalizeId).filter(Boolean);
+  if (list.includes(id)) return false;
+  list.push(id);
+  data.superAdmins = list;
+  await saveAdmins(data);
+  return true;
+}
+
 async function removeAdmin(userId) {
   const data = await loadAdmins();
   const id = normalizeId(userId);
@@ -127,6 +155,19 @@ async function removeAdmin(userId) {
   return false;
 }
 
+async function removeSuperAdmin(userId) {
+  const data = await loadAdmins();
+  const id = normalizeId(userId);
+  if (!id) return false;
+  if (isRootSuperAdmin(id)) return false;
+  const list = (data.superAdmins || []).map(normalizeId).filter(Boolean);
+  const next = list.filter((entry) => entry !== id);
+  if (next.length === list.length) return false;
+  data.superAdmins = next;
+  await saveAdmins(data);
+  return true;
+}
+
 async function listAdmins() {
   const data = await loadAdmins();
   return { superAdmins: data.superAdmins || [], admins: data.admins || {} };
@@ -134,9 +175,12 @@ async function listAdmins() {
 
 module.exports = {
   ensureAdminsFile,
+  isRootSuperAdmin,
   isSuperAdmin,
   getAdminRegion,
   setAdmin,
   removeAdmin,
+  setSuperAdmin,
+  removeSuperAdmin,
   listAdmins,
 };
